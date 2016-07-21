@@ -20,7 +20,7 @@ environmental_hazards.owl | An export used by the Sustainable Development Goals 
 # Which subsets are in the pipeline?
 
 Subset file|subset label|Description
----|---
+---|---|---
 envoCesab.owl |cesab| An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
 envoOmics.owl |omics| A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
 envoPolar.owl |polar| A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
