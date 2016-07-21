@@ -1,6 +1,6 @@
 # What are subsets?
 
-ENVO is quite a large ontology, and many users don't want or need to work with the whole thing. We thus create subsets 
+ENVO is quite a large ontology, and many users don't want or need to work with the whole thing. We thus create 'subsets' or extracts of the ontology which contain only those terms that a user group asks for. We can export these subsets in OWL, but exporting in other formats (e.g. CSV, OBO, GraphML) is possible on request.
 
 # Can I request a subset for my project?
 
