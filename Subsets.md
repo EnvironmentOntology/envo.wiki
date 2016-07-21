@@ -1,0 +1,26 @@
+# What are subsets?
+
+ENVO is quite a large ontology, and many users don't want or need to work with the whole thing. We thus create subsets 
+
+# Can I request a subset for my project?
+
+Yes! We'd be happy to engineer an export for your purposes. Please create an issue on [our tracker](https://github.com/EnvironmentOntology/envo/issues) (you'll need a GitHub account) and we'll prepare the file for you. You can also tweet your request to us [@envoTweets](https://twitter.com/envoTweets) or e-mail our publicly archived [mailing list](https://lists.sourceforge.net/lists/listinfo/obo-envo).
+
+# Which subsets exist?
+
+You can see the current subsets [here](https://github.com/EnvironmentOntology/envo/tree/master/subsets)
+The primary ones are described below.
+
+Subset|Description
+---|---
+EnvO-Lite-GSC.owl | An export used by the Genomics Standards Consortium to tag 'omic data into broad categories.
+EnvO-Lite-GSC.obo | Just like EnvO-Lite-GSC.owl, but in the simpler, OBO format
+environmental_hazards.owl | An export used by the Sustainable Development Goals Interface Ontology and related projects to handle classes which correspond to natural disasters like earthquakes, flooding, etc.
+
+# Which subsets are in the pipeline?
+
+Subset|Description
+---|---
+envo-cesab.owl | An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
+envo-omics.owl | A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
+
