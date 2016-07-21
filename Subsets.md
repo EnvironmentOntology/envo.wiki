@@ -21,6 +21,6 @@ environmental_hazards.owl | An export used by the Sustainable Development Goals 
 
 Subset|Description
 ---|---
-envo-cesab.owl | An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
-envo-omics.owl | A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
+envoCesab.owl | An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
+envoOmics.owl | A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
 
