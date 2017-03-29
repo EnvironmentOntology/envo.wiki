@@ -18,14 +18,14 @@ Subset|Description
 EnvO-Lite-GSC.owl | An export used by the Genomics Standards Consortium to tag 'omic data into broad categories.
 EnvO-Lite-GSC.obo | Just like EnvO-Lite-GSC.owl, but in the simpler, OBO format
 environmental_hazards.owl | An export used by the Sustainable Development Goals Interface Ontology and related projects to handle classes which correspond to natural disasters like earthquakes, flooding, etc.
-wwfBiome.owl |wwfBiome| A subset to address [#196](https://github.com/EnvironmentOntology/envo/issues/196)
-nlcd2011.owl |nlcd2011| A subset to address [#458](https://github.com/EnvironmentOntology/envo/issues/458)
+wwfBiome.owl | A subset to address [#196](https://github.com/EnvironmentOntology/envo/issues/196)
+nlcd2011.owl | A subset to address [#458](https://github.com/EnvironmentOntology/envo/issues/458)
 
 # Which subsets are in the pipeline?
 
 Subset file|subset label|Description
 ---|---|---
-envoCesab.owl |cesab| An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
-envoOmics.owl |omics| A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
-envoPolar.owl |polar| A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
+envoCesab.owl |envoCesab| An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
+envoOmics.owl |envoOmics| A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
+envoPolar.owl |envoPolar| A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
 
