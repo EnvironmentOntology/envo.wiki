@@ -30,7 +30,7 @@ envoOmics.owl |envoOmics| A successor to EnvO-Lite-GSC.owl tuned to the quickly 
 envoPolar.owl |envoPolar| A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
 
 
-# Terms in subsets
+# Key terms in subsets
 
 ## NLCD 2011
 
