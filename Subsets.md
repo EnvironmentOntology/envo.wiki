@@ -25,6 +25,7 @@ nlcd2011.owl | A subset to address [#458](https://github.com/EnvironmentOntology
 
 Subset file|subset label|Description
 ---|---|---
+envoAgronomy.owl | envoAgronomy | An export that feeds the [Agronomy Ontology](https://github.com/AgriculturalSemantics/agro) with terms related to agronomic environments
 envoCesab.owl |envoCesab| An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
 envoOmics.owl |envoOmics| A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
 envoPolar.owl |envoPolar| A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
