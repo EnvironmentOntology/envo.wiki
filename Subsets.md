@@ -20,6 +20,7 @@ EnvO-Lite-GSC.obo | Just like EnvO-Lite-GSC.owl, but in the simpler, OBO format
 environmental_hazards.owl | An export used by the Sustainable Development Goals Interface Ontology and related projects to handle classes which correspond to natural disasters like earthquakes, flooding, etc.
 wwfBiome.owl | A subset to address [#196](https://github.com/EnvironmentOntology/envo/issues/196)
 nlcd2011.owl | A subset to address [#458](https://github.com/EnvironmentOntology/envo/issues/458)
+envoPolar.owl |A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
 
 # Which subsets are in the pipeline?
 
@@ -28,7 +29,6 @@ Subset file|subset label|Description
 envoAgronomy.owl | envoAgronomy | An export that feeds the [Agronomy Ontology](https://github.com/AgriculturalSemantics/agro) with terms related to agronomic environments
 envoCesab.owl |envoCesab| An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
 envoOmics.owl |envoOmics| A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
-envoPolar.owl |envoPolar| A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
 
 
 # Key terms in subsets
