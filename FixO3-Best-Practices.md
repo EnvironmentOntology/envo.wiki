@@ -70,3 +70,55 @@ To perform this adjustment in situ profile at the deployment is needed (right pa
 Figure 5.2.1 c: Oxygen saturation measured from optode (floats) compared to oxygen climatology dataset from
 Takeshita et al. 2013 (WOA climatology comparison is not working in high latitudes areas).
 
+
+### 5.2.2 Nitrate data correction
+
+The nitrate concentrations (NO 3 ) in seawater can be obtained from optical sensors by using
+UV absorption technology (e.g. ISUS, SUNA, Johnson and Coletti, 2002). Currently, several
+methods are available for the deconvolution of the NO 3 from the observed spectrum. The
+most widely used is the Temperature Compensated Salinity Subtracted (TCSS) algorithm
+which take into account the observed salinity and subtracted to the total absorbance and a
+temperature-dependant correction of seawater extinction coefficient (Sakamoto et al. 2009).
+Recently, a Temperature Compensated Salinity Subtracted (TCSS) algorithm has been
+developed for the deconvolution of nitrate concentration from the observed spectrum, taking
+into account the observed salinity and subtracted to the total absorbance and a temperature-
+dependant correction of seawater extinction coefficient (Sakamoto et al. 2009).
+
+A(λ) − S x ESWtis(λ) = NO 3 x ENO 3 (λ) + α 1 + α 2 x λ
+
+S x ESWtis(λ) = seawater absorption with T correction
+
+NO 3 x ENO 3 (λ) = nitrate absorption
+
+However, this method is sensitive and problematic in the Mediterranean Sea where low NO 3
+(0-9μM) and high salinity content (37-38.6) are observed (D’ortenzio et al., 2012; Pasqueron
+de Fommervault et al. 2015). Recently, an improved algorithm was developed and
+substantially improved the NO 3 estimation in the Mediterranean Sea (Pasqueron de
+Fommervault et al., 2015). Major changes in the algorithm are:
+
+1. Treating the wavelength offset (wl, see Sakamoto et al., 2009 for details) as a
+tuneable parameter (Johnson, 2014): correction of bias in NO 3 above about 20°C
+2. Considering the vertical lag between the CTD and the NO 3 sensor (only in the case
+of the SUNA) by interpolating T and S at the depth of the SUNA (~ 1.5m): spikes
+removal in the thermocline
+3. Application of a pressure-dependent correction to the bromide spectrum: better
+estimation of NO 3 at depth
+Regarding item (3) it was, indeed, observed that NO 3 at 1000m could be underestimated up
+to 60% in the Eastern Mediterranean. An empirical correction of 2% per 1000 dbar on the
+seawater absorption coefficient was decided:
+
+ESW(λ,Tis,P) = ESW(λ,Tis,P)x [1−0.02 x P/1000]
+
+The SUNA sensor still undergo offset and temporal drift which can be corrected by
+comparing with climatological values at depth (http://www.seasiderendezvous.eu)
+
+D'Ortenzio F, Antoine D, Martinez R, d'Alcala MR (2012) Phenological changes of oceanic phytoplankton in the
+1980s and 2000s as revealed by remotely sensed ocean-color observations. Global Biogeochem Cy 26 | doi:
+10.1029/2011gb004269.
+
+Pasqueron de Fommervault O, et aL. (2015) Seasonal variability of nutrient concentrations in the Mediterranean
+Sea: Contribution of Bio-Argo floats. J Geophys Res-Oceans 120 | doi: 10.1002/2015JC011103.
+
+Sakamoto, C. M. K. S. Johnson, and L. J. Coletti, (2009) An improved algorithm for the computation of nitrate
+concentrations in seawater using an in situ ultraviolet spectrophotometer. Limnol. Ocean- ogr. Methods, 7, 132–
+143.
