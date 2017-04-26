@@ -96,12 +96,12 @@ de Fommervault et al. 2015). Recently, an improved algorithm was developed and
 substantially improved the NO 3 estimation in the Mediterranean Sea (Pasqueron de
 Fommervault et al., 2015). Major changes in the algorithm are:
 
-1. Treating the wavelength offset (wl, see Sakamoto et al., 2009 for details) as a
+* Treating the wavelength offset (wl, see Sakamoto et al., 2009 for details) as a
 tuneable parameter (Johnson, 2014): correction of bias in NO 3 above about 20°C
-2. Considering the vertical lag between the CTD and the NO 3 sensor (only in the case
+* Considering the vertical lag between the CTD and the NO 3 sensor (only in the case
 of the SUNA) by interpolating T and S at the depth of the SUNA (~ 1.5m): spikes
 removal in the thermocline
-3. Application of a pressure-dependent correction to the bromide spectrum: better
+* Application of a pressure-dependent correction to the bromide spectrum: better
 estimation of NO 3 at depth
 Regarding item (3) it was, indeed, observed that NO 3 at 1000m could be underestimated up
 to 60% in the Eastern Mediterranean. An empirical correction of 2% per 1000 dbar on the
@@ -111,6 +111,11 @@ ESW(λ,Tis,P) = ESW(λ,Tis,P)x [1−0.02 x P/1000]
 
 The SUNA sensor still undergo offset and temporal drift which can be corrected by
 comparing with climatological values at depth (http://www.seasiderendezvous.eu)
+
+Figure 5.2.2 a.: Example of nitrate measurements from Argo float in the NW Mediterranean Sea (lovbio068d) at
+cycle 73 (15 March 2015). The black line represents the raw data transmitted in real-time (RT). The blue line, the
+nitrate adjusted in RT (offset correction) and finally the red line the nitrate adjusted in delayed mode (pressure,
+offset and drift correction).
 
 D'Ortenzio F, Antoine D, Martinez R, d'Alcala MR (2012) Phenological changes of oceanic phytoplankton in the
 1980s and 2000s as revealed by remotely sensed ocean-color observations. Global Biogeochem Cy 26 | doi:
@@ -122,3 +127,86 @@ Sea: Contribution of Bio-Argo floats. J Geophys Res-Oceans 120 | doi: 10.1002/20
 Sakamoto, C. M. K. S. Johnson, and L. J. Coletti, (2009) An improved algorithm for the computation of nitrate
 concentrations in seawater using an in situ ultraviolet spectrophotometer. Limnol. Ocean- ogr. Methods, 7, 132–
 143.
+
+### 5.2.3 Field data correction of pCO 2 optodes
+
+
+pCO2 optodes from Aanderaa have been used in a wide range of applications from shallow
+water lake, coastal and aquaculture measurements to deep water deployments on fixed or
+moving (gliders) platforms. The main advantages of these sensors include good long term
+stability once they have been deployed, compact size and low power consumption, 6000 m
+pressure rated and low pressure hysteresis. The main disadvantages are the difficulty to get
+them well calibrated, relatively slow response time and unknown stability over longer
+deployment period than 12 months. Before start using these sensors there are limitations
+that the end user need to be aware of including:
+
+* They cannot be used in environments where there is H 2 S which is normally found in
+anoxic (no O 2 ) environments. H 2 S will irreversibly contaminate the sensor foils.
+* The sensor cannot be allowed to dry out. A cap with water in it will have to be placed
+on the sensor whenever it is in air.
+* The sensor has slow response (5 min) and has to be used with caution in profiling
+applications.
+
+To obtain high accuracy data the end user will have to take high quality water samples for
+field adjustment sometime during the deployment. Preferably DIC and Alkalinity to calculate
+pCO2. It is recommended to always measure O2 (with optode) in parallel, this give quality
+control and a better understanding of the ongoing processes. As can be seen from the
+calibration figure below (example from Atamanchuk et al., 2014) pCO2 optodes, just like
+68other optodes, does not have a linear response with respect to solute concentration and
+temperature. For field correction, if a multipoint calibration has been performed, the whole
+calibration plane can however be moved up or down using just one reference point.
+
+Figure 5.2.3a: Typical multipoint calibration curve for pCO 2 optode from Atamanchuk et al. (2014). For field
+adjustments the whole plane can be moved up or down using just one/some reference points.
+
+One simple and approximate field method for single point referencing of a pCO 2 sensor
+before and after deployment is to place the sensors in constantly air-bubbled water, e.g. with
+aquarium pump, with approximately the same salinity as at the deployment site. This should
+be done in an environment that is open to the atmosphere. Doing this inside a laboratory
+should be avoided since there could be large changes in CO 2 depending on the number of
+people and activities in the room. As a reference for the concentration in the bubbled water
+the atmospheric concentration (normally around 400 μatm), which is specific for the region
+and season, can be used.
+
+The recommended steps of sensor handling to obtain higher quality long-term field
+measurements are the following:
+
+1. After calibration put the sensor in water that has similar salinity (±5 psu) as the water
+in which it will be deployed.
+2. Keep the sensor wet at all times until it is submerged. For longer storage the black
+cap + sponge delivered with the sensor can be used. Tape around the lower edges
+of the cap to prevent water from escaping. To keep the sensor wet also just before
+deployment place toilet paper soaked in seawater of the right salinity on the foil. This
+paper will dissolve and be washed away when the sensor enters the water.
+3. Let the sensor acclimatise (possible osmotic effects) for at least three days before
+taking reference water samples for adjustment. If possible, deploy O 2 optode and
+Salinity sensor close to the pCO 2 optode. The normal reverse correlation between O 2
+and pCO 2 will give additional quality control and the possibilities to study on-going
+processes.
+4. If possible, take reference water samples in the proximity of the sensors during at
+least two occasions during the deployment to be analysed for DIC and Alkalinity and
+calculate pCO 2 (with CO 2 sys).
+5. Use CO 2 optode specific Excel sheet, provided with the sensor, that contains the
+equations to convert sensor raw data (Cal Phase) to pCO 2 values taking into account
+the sensors specific calibration coefficients. Please verify that the coefficients in the
+sensor and in sheet are the same. The coefficients are available by connecting the
+sensor to a PC (se manual).
+6. Use adjustment coefficient in the Excel sheet to tune first set of reference data to
+sensor readings.
+7. Verify with reference readings at other occasions that the sensor has been stable
+during the entire deployment.
+8. If it is of interest to study and better understand the on-going processes in the studied
+area pCO 2 should be combined with another parameter in the carbonate system
+(preferably Alkalinity) to obtain DIC (calculated using CO 2 sys).
+9. Changes in molar ratios between DIC and Oxygen can be compared and used to
+quantify and understand the on-going processes. For more information about how
+this can be done se Atamanchuk et al. (2015) Continuous long-term observations of
+the carbonate system dynamics in the water column of a temperate fjord. Journal of
+Marine Systems 148, 272–284.
+
+The step-by-step procedure described above is targeted for pCO 2 optodes. Several of these
+steps should also be applicable to other pCO 2 technologies including: Take reference water
+samples at least two times during a deployment; Measure O 2 and Salinity in parallel with
+pCO 2 ; Establish relation between Salinity and Alkalinity to be able to use measured Salinity
+as a proxy for Alkalinity. Then use Alkalinity + pCO 2 to calculate DIC; Use changes in molar
+ratios of DIC and Oxygen to quantify and understand the on-going processes.
