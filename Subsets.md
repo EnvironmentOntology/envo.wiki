@@ -20,7 +20,8 @@ EnvO-Lite-GSC.obo | Just like EnvO-Lite-GSC.owl, but in the simpler, OBO format
 environmental_hazards.owl | An export used by the Sustainable Development Goals Interface Ontology and related projects to handle classes which correspond to natural disasters like earthquakes, flooding, etc.
 wwfBiome.owl | A subset to address [#196](https://github.com/EnvironmentOntology/envo/issues/196)
 nlcd2011.owl | A subset to address [#458](https://github.com/EnvironmentOntology/envo/issues/458)
-envoPolar.owl |A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
+envoPolar.owl | A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
+envoEmpo.owl | A subset to accommodate categories found to be informative in the [Earth Microbiome Project](http://press.igsb.anl.gov/earthmicrobiome/protocols-and-standards/emp-ontology-empo/)
 
 # Which subsets are in the pipeline?
 
