@@ -22,14 +22,14 @@ wwfBiome.owl | A subset to address [#196](https://github.com/EnvironmentOntology
 nlcd2011.owl | A subset to address [#458](https://github.com/EnvironmentOntology/envo/issues/458)
 envoPolar.owl | A subset for polar projects such as the [FRAM](http://epic.awi.de/32625/) programme
 envoEmpo.owl | A subset to accommodate categories found to be informative in the [Earth Microbiome Project](http://press.igsb.anl.gov/earthmicrobiome/protocols-and-standards/emp-ontology-empo/)
+envoCesab.owl | An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
+envoOmics.owl | A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
 
 # Which subsets are in the pipeline?
 
 Subset file|subset label|Description
 ---|---|---
 envoAgronomy.owl | envoAgronomy | An export that feeds the [Agronomy Ontology](https://github.com/AgriculturalSemantics/agro) with terms related to agronomic environments
-envoCesab.owl |envoCesab| An export tuned to the needs of [CESAB's](http://cesab.org/index.php/fr/) working groups.
-envoOmics.owl |envoOmics| A successor to EnvO-Lite-GSC.owl tuned to the quickly developing needs of the 'omics community.
 
 
 # Key terms in subsets
