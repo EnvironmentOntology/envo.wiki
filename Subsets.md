@@ -27,9 +27,11 @@ envoOmics.owl | A successor to EnvO-Lite-GSC.owl tuned to the quickly developing
 
 # Which subsets are in the pipeline?
 
-Subset file|subset label|Description
----|---|---
-envoAgronomy.owl | envoAgronomy | An export that feeds the [Agronomy Ontology](https://github.com/AgriculturalSemantics/agro) with terms related to agronomic environments
+Subset label|Description
+---|---
+envoAgronomy | An export that feeds the [Agronomy Ontology](https://github.com/AgriculturalSemantics/agro) with terms related to agronomic environments
+envoGeOMe | An export which is being composed for the GeOMe project. Progress is tracked in issue [#548](https://github.com/EnvironmentOntology/envo/issues/548)
+ 
 
 
 # Key terms in subsets
