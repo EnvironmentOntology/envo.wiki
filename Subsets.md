@@ -2,7 +2,9 @@
 
 ENVO is quite a large ontology, and many users don't want or need to work with the whole thing. We thus create 'subsets' or extracts of the ontology which contain only those terms that a user group asks for. We can export these subsets in OWL, but exporting in other formats (e.g. CSV, OBO, GraphML) is possible on request.
 
-You can find our current, released subsets [here](https://github.com/EnvironmentOntology/envo/tree/master/subsets)
+You can find our current, released subsets in OWL format [here](https://github.com/EnvironmentOntology/envo/tree/master/subsets). 
+To view a simple TSV with the terms associated to their subsets and PURLs, pleased see [this report](https://raw.githubusercontent.com/EnvironmentOntology/envo/master/src/envo/reports/envo-subsetTable.tsv)
+
 
 # Can I request a subset for my project?
 
@@ -32,9 +34,3 @@ Subset label|Description
 ---|---
 envoAgronomy | An export that feeds the [Agronomy Ontology](https://github.com/AgriculturalSemantics/agro) with terms related to agronomic environments
 envoGeOMe | An export which is being composed for the GeOMe project. Progress is tracked in issue [#548](https://github.com/EnvironmentOntology/envo/issues/548)
- 
-
-
-# Key terms in subsets
-
-To view a simple TSV with the terms associated to their subsets and PURLs, pleased see [this report](https://raw.githubusercontent.com/EnvironmentOntology/envo/master/src/envo/reports/envo-subsetTable.tsv)
