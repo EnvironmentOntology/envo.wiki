@@ -34,3 +34,4 @@ Subset label|Description
 ---|---
 envoAgronomy | An export that feeds the [Agronomy Ontology](https://github.com/AgriculturalSemantics/agro) with terms related to agronomic environments
 envoGeOMe | An export which is being composed for the GeOMe project. Progress is tracked in issue [#548](https://github.com/EnvironmentOntology/envo/issues/548)
+envoConservation | An export which is being composed for the semantics of conservation processes, in close collaboration with the SDGIO. Progress is tracked in issue [#574](https://github.com/EnvironmentOntology/envo/issues/574) and linked to several others such as [#573](https://github.com/EnvironmentOntology/envo/issues/573), 
