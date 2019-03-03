@@ -1,0 +1,62 @@
+**Under development**
+
+
+# Foreword
+
+This page will brief you on how to add content to ENVO. 
+
+This guide (which is still quite terse) assumes that you already have a good knowledge of how to work with git and GitHub's development patterns. If not, don't worry: there's great documentation and tutorials online to get you up to speed. Once you try that out and feel confident, head back here and continue reading!
+
+Of course, we also assume you know how to edit OWL ontologies using a tool like [Protégé](https://protege.stanford.edu/products.php) and 
+
+# Let us know you're editing!
+
+To avoid conflicting code or development actions, it's a good idea to let us know you're going to send in a revision. Create an issue on our tracker letting us know what you're up to, what your time frame is, and what kind of (if any) support you'll need. 
+
+# Nano-crediting
+
+We like to nanocredit all contributors. If you're adding classes, make sure to add your [ORCID](https://orcid.org) as the value of the `database_cross_reference` (http://www.geneontology.org/formats/oboInOwl#hasDbXref) annotation property. You can also use that property to credit any sources for your term, but please make sure all values of this AP are either URLs/IRIs or CURIEs.
+
+# For external / one-off contributors
+
+If you just need to get one or two contributions (which can have a few or many terms) in to ENVO, you can use GitHub's[fork-and-pull](https://gist.github.com/Chaser324/ce0505fbed06b947d962) approach. 
+
+You don't need to be a "Collaborator" on our GitHub project for this
+
+## Step 1 - Fork ENVO
+
+Fork the latest state of the EnvironmentOntology/envo repo and clone your fork into your working directory. 
+
+Keep in mind that if there are any updates to the main repo (which you should set as your "upstream" remote), you'll have to fetch these and merge the upstream/master with your own master. 
+
+## Step 2 - Create a branch and edit away
+
+On the forked repo, create a branch where you'll do your editing and switch to it with `git checkout`.
+
+Once you're on your branch, start editing! In most cases, you'd probably be working on *envo-edit.owl* in our `src/envo/` directory. 
+
+**Never edit anything that's not in the /src/envo directory!** 
+The release versions of ENVO are not generated manually, keep your edits to the src files.
+
+Before committing any changes you've made to envo-edit.owl, be sure to run the ELK reasoner and check for any unsatisfiable classes (they'll show up under NoThing in the inferred view of the hierarchy). ELK will throw out a few errors, which are expected (about cardinality and other things that ELK can't reason through) which you can dismiss. The main thing is to be sure there are no logical errors in any axioms you've created **before** pushing to your local branch.
+
+## Step - 3 Prepping and sending in a pull request
+
+Once you've made your changes, make sure you check if any edits have been made on `upstream/master` (that should correspond to ENVO's master branch) and, if needed, fetch it and merge it with your own `master` branch before rebasing your branch. Then, go ahead and push your commits to your branch. We don't mind if your commits are granular, so there's usually no need to squash them before making a pull request.
+
+Once you're done, you can use the GitHub web interface to send us a pull request! 
+
+### Check for conflicts
+
+Along the way, you can see if there any conflicts between your branch and the `envo master` through the GitHub web interface. It's a good idea to resolve these early on to make merging straightforward. There should be no conflicts detected before you send in a pull request.
+
+### Review request
+
+In a comment on your pull request, tag one or more the EnvO editorial team (e.g. @pbuttigieg, @cmungall) to look over the changes and provide feedback. When all is well, we'll merge your pull request!
+
+# For editors and sustained contributors
+
+If you're planning to make a whole bunch of contributions or would like to join our editorial team, it's a good idea to request "Collaborator" status on our GitHub repo. This would allow you to use the [branch-and-merge](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) 
+
+https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master
+## 
