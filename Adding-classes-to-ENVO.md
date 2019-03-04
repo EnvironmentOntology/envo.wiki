@@ -21,7 +21,7 @@ We like to nanocredit all contributors. If you're adding classes, make sure to a
 
 # For external / one-off contributors
 
-If you just need to get one or two contributions (which can have a few or many terms) into ENVO, you can use GitHub's[fork-and-pull](https://gist.github.com/Chaser324/ce0505fbed06b947d962) approach. 
+If you just need to get one or two contributions (which can have a few or many terms) into ENVO, you can use GitHub's [fork-and-pull](https://gist.github.com/Chaser324/ce0505fbed06b947d962) approach. 
 
 You don't need to be a "Collaborator" on our GitHub project for this.
 
@@ -38,11 +38,11 @@ On the forked repo, create a branch where you'll do your editing and switch to i
 Once you're on your branch, start editing! In most cases, you'd probably be working on *envo-edit.owl* in our `src/envo/` directory. 
 
 **Never edit anything that's not in the /src/envo directory!** 
-The release versions of ENVO are not generated manually, keep your edits to the src files.
+The release versions of ENVO are not generated manually, so keep your edits to the src files.
 
 Before committing any changes you've made to envo-edit.owl, be sure to run the ELK reasoner and check for any unsatisfiable classes (they'll show up under NoThing in the inferred view of the hierarchy). ELK will throw out a few errors, which are expected (about cardinality and other things that ELK can't reason through) which you can dismiss. The main thing is to be sure there are no logical errors in any axioms you've created **before** pushing to your local branch.
 
-## Step - 3 Prepping and sending in a pull request
+## Step 3 - Prepping and sending in a pull request
 
 Once you've made your changes, make sure you check if any edits have been made on `upstream/master` (that should correspond to ENVO's master branch) and, if needed, fetch it and merge it with your own `master` branch before rebasing your branch. Then, go ahead and push your commits to your branch. We don't mind if your commits are granular, so there's usually no need to squash them before making a pull request.
 
@@ -58,9 +58,9 @@ In a comment on your pull request, tag one or more the EnvO editorial team (e.g.
 
 # For editors and sustained contributors
 
-If you're planning to make a whole bunch of contributions or would like to join our editorial team, it's a good idea to request "Collaborator" status on our GitHub repo. This would allow you to use the [branch-and-merge](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) 
+If you're planning to make a whole bunch of contributions or would like to join our editorial team, it's a good idea to request "Collaborator" status on our GitHub repo. This would allow you to use the [branch-and-merge](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) workflow.
 
-Also, send in a request via our [issue tracker](https://github.com/EnvironmentOntology/envo/issues) to join our [Editor's Slack](https://envoeditors.slack.com/) to have more interactive discussions, .
+Also, send in a request via our [issue tracker](https://github.com/EnvironmentOntology/envo/issues) to join our [Editor's Slack](https://envoeditors.slack.com/) to have more interactive discussions.
 
 
 ## Branching and merging
