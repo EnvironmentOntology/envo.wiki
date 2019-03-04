@@ -1,4 +1,4 @@
-**Under development**
+**Under development** (but still pretty informative)
 
 
 # Foreword
@@ -13,15 +13,17 @@ Of course, we also assume you know how to edit OWL ontologies using a tool like 
 
 To avoid conflicting code or development actions, it's a good idea to let us know you're going to send in a revision. Create an issue on our tracker letting us know what you're up to, what your time frame is, and what kind of (if any) support you'll need. 
 
+If you'd like to join our [Editor's Slack](https://envoeditors.slack.com/) to have more interactive discussions, please let us know via our [issue tracker](https://github.com/EnvironmentOntology/envo/issues).
+
 # Nano-crediting
 
-We like to nanocredit all contributors. If you're adding classes, make sure to add your [ORCID](https://orcid.org) as the value of the `database_cross_reference` (http://www.geneontology.org/formats/oboInOwl#hasDbXref) annotation property. You can also use that property to credit any sources for your term, but please make sure all values of this AP are either URLs/IRIs or CURIEs.
+We like to nanocredit all contributors. If you're adding classes, make sure to add the full URL of your your [ORCID](https://orcid.org) as the value of one `database_cross_reference` (http://www.geneontology.org/formats/oboInOwl#hasDbXref) annotation property. You can also use that property to credit any sources for your term, but please make sure all values of this AP are either URLs/IRIs or CURIEs.
 
 # For external / one-off contributors
 
-If you just need to get one or two contributions (which can have a few or many terms) in to ENVO, you can use GitHub's[fork-and-pull](https://gist.github.com/Chaser324/ce0505fbed06b947d962) approach. 
+If you just need to get one or two contributions (which can have a few or many terms) into ENVO, you can use GitHub's[fork-and-pull](https://gist.github.com/Chaser324/ce0505fbed06b947d962) approach. 
 
-You don't need to be a "Collaborator" on our GitHub project for this
+You don't need to be a "Collaborator" on our GitHub project for this.
 
 ## Step 1 - Fork ENVO
 
@@ -58,5 +60,9 @@ In a comment on your pull request, tag one or more the EnvO editorial team (e.g.
 
 If you're planning to make a whole bunch of contributions or would like to join our editorial team, it's a good idea to request "Collaborator" status on our GitHub repo. This would allow you to use the [branch-and-merge](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) 
 
-https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master
-## 
+Also, send in a request via our [issue tracker](https://github.com/EnvironmentOntology/envo/issues) to join our [Editor's Slack](https://envoeditors.slack.com/) to have more interactive discussions, .
+
+
+## Branching and merging
+
+Before starting, get up to speed on [branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) and read around on good practices (e.g. some [safety tips](https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master))
