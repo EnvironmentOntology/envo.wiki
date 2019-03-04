@@ -1,25 +1,29 @@
 **Under development** (but still pretty informative)
 
 
-# Foreword
+# First things first...
 
+## Intro
 This page will brief you on how to add content to ENVO. Everyone's welcome to suggest additions for review and we're always happy to expand our editorial team. 
 
 This guide assumes that you already have a good knowledge of how to work with git and GitHub's development patterns. If not, don't worry: there's great documentation and tutorials online to get you up to speed. Once you try that out and feel confident, head back here and continue reading!
 
 Of course, we also assume you know how to edit OWL ontologies using a tool like [Protégé](https://protege.stanford.edu/products.php) and foll
 
-# Let us know you're editing!
+## Let us know you're editing!
 
 To avoid conflicting code or development actions, it's a good idea to let us know you're going to send in a revision. Create an issue on our tracker letting us know what you're up to, what your time frame is, and what kind of (if any) support you'll need. 
 
 If you'd like to join our [Editor's Slack](https://envoeditors.slack.com/) to have more interactive discussions, please let us know via our [issue tracker](https://github.com/EnvironmentOntology/envo/issues).
 
-# Nano-crediting
+## Nano-crediting
 
 We like to nanocredit all contributors. If you're adding classes, make sure to add the full URL of your your [ORCID](https://orcid.org) as the value of one `database_cross_reference` (http://www.geneontology.org/formats/oboInOwl#hasDbXref) annotation property. You can also use that property to credit any sources for your term, but please make sure all values of this AP are either URLs/IRIs or CURIEs.
 
-# For external / one-off contributors
+
+
+
+# Steps for one-off contributors by non-editors
 
 If you just need to get one or two contributions (which can have a few or many terms) into ENVO, you can use GitHub's [fork-and-pull](https://gist.github.com/Chaser324/ce0505fbed06b947d962) approach. 
 
@@ -44,7 +48,7 @@ Before committing any changes you've made to envo-edit.owl, be sure to run the E
 
 ## Step 3 - Prepping and sending in a pull request
 
-Once you've made your changes, make sure you check if any edits have been made on `upstream/master` (that should correspond to ENVO's master branch) and, if needed, fetch it and merge it with your own `master` branch before rebasing your branch. Then, go ahead and push your commits to your branch. We don't mind if your commits are granular, so there's usually no need to squash them before making a pull request.
+Once you've made your changes, make sure you check if any edits have been made on `upstream/master` (that should correspond to ENVO's master branch) and, if needed, fetch it and merge it with your own `master` branch before rebasing your branch (careful when rebasing!). Then, go ahead and push your commits to your branch. We don't mind if your commits are granular, so there's usually no need to squash them before making a pull request.
 
 Once you're done, you can use the GitHub web interface to send us a pull request! 
 
@@ -67,7 +71,7 @@ Also, send in a request via our [issue tracker](https://github.com/EnvironmentOn
 
 Before starting, get up to speed on [branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) and read around on good practices (e.g. some [safety tips](https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master)).
 
-After that, editing is pretty straightforward. We'll be looking at an example of adding a new term courtesy of @StevenChong in [this issue](https://github.com/EnvironmentOntology/envo/issues/701).
+After that, editing is pretty straightforward. You can check out an example of adding a new term courtesy of @StevenChong in [this issue](https://github.com/EnvironmentOntology/envo/issues/701). A slightly more involved set of edits can be found in [another of @StevenChong's contributions](https://github.com/EnvironmentOntology/envo/pull/703) and the [discussion/review on the corresponding pull request](https://github.com/EnvironmentOntology/envo/pull/704). 
 
 As a general rule, it's good to keep edits small, of the same kind, and modular: merging a large set of very different edits can make error tracking pretty tough and slow things down.
 
