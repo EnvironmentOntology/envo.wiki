@@ -3,11 +3,11 @@
 
 # Foreword
 
-This page will brief you on how to add content to ENVO. 
+This page will brief you on how to add content to ENVO. Everyone's welcome to suggest additions for review and we're always happy to expand our editorial team. 
 
-This guide (which is still quite terse) assumes that you already have a good knowledge of how to work with git and GitHub's development patterns. If not, don't worry: there's great documentation and tutorials online to get you up to speed. Once you try that out and feel confident, head back here and continue reading!
+This guide assumes that you already have a good knowledge of how to work with git and GitHub's development patterns. If not, don't worry: there's great documentation and tutorials online to get you up to speed. Once you try that out and feel confident, head back here and continue reading!
 
-Of course, we also assume you know how to edit OWL ontologies using a tool like [Protégé](https://protege.stanford.edu/products.php) and 
+Of course, we also assume you know how to edit OWL ontologies using a tool like [Protégé](https://protege.stanford.edu/products.php) and foll
 
 # Let us know you're editing!
 
@@ -65,4 +65,16 @@ Also, send in a request via our [issue tracker](https://github.com/EnvironmentOn
 
 ## Branching and merging
 
-Before starting, get up to speed on [branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) and read around on good practices (e.g. some [safety tips](https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master))
+Before starting, get up to speed on [branching and merging](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) and read around on good practices (e.g. some [safety tips](https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master)).
+
+After that, editing is pretty straightforward. We'll be looking at an example of adding a new term courtesy of @StevenChong in [this issue](https://github.com/EnvironmentOntology/envo/issues/701).
+
+As a general rule, it's good to keep edits small, of the same kind, and modular: merging a large set of very different edits can make error tracking pretty tough and slow things down.
+
+1. Post an issue on our tracker announcing what you're going to work on and your rough timeline. [Here's the issue posted](https://github.com/EnvironmentOntology/envo/issues/701) for a New Term Request for "adfreezing"
+2. Either in the terminal or via the GitHub web interface, create a new branch to do your work on and give it a sensible name. Usually, the name of the issue is fine, e.g. "issue-701"
+3. In your working copy of the EnvO repo, use your GitHub Desktop Client or `git checkout [your branch name]` to switch to your new branch. Your edits will be insulated from the master branch. If the master branch moves forward, you may need to sync up again (another reason to keep edits small and quick).
+4. Make your edits and commit / push to your new branch. Make sure to run ELK if you've made any edits to envo-edit.owl to make sure there are no unsatisfiable classes or similar logical errors. Check the GitHub web interface for the status of your branch - it will typically tell you right away if there are any code conflicts.
+5. When you're done and have cleaned up any residual files, create a pull request and assign one or more reviewers to look over your contributions. There may be a back and forth here to make sure everything's copacetic. 
+  5.1 Note: When you create a pull request, our Travis CI routine will kick off, and let you know if there are any reasoning errors or the like.
+6. When things are reviewed and approved, let the reviewer merge the pull request into master. You can then delete your branch.
