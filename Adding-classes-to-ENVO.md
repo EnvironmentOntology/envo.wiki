@@ -23,7 +23,7 @@ We like to nanocredit all contributors. If you're adding classes, make sure to a
 
 
 
-# Steps for one-off contributors by non-editors
+# Steps for smaller contributions by non-editors
 
 If you just need to get one or two contributions (which can have a few or many terms) into ENVO, you can use GitHub's [fork-and-pull](https://gist.github.com/Chaser324/ce0505fbed06b947d962) approach. 
 
