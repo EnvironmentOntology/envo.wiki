@@ -10,6 +10,8 @@ This guide assumes that you already have a good knowledge of how to work with gi
 
 Of course, we also assume you know how to edit OWL ontologies using a tool like [Protégé](https://protege.stanford.edu/products.php) and foll
 
+We strongly recommend you read [the git daily workflow for the Gene Ontology](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html), as editing ENVO is quite similar (a strength of being in a federation of ontologies that use much the same rules)
+
 ## Let us know you're editing!
 
 To avoid conflicting code or development actions, it's a good idea to let us know you're going to send in a revision. Create an issue on our tracker letting us know what you're up to, what your time frame is, and what kind of (if any) support you'll need. 
