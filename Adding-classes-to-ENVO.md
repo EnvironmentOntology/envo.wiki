@@ -26,7 +26,7 @@ We like to nanocredit all contributors. If you're adding classes, make sure to a
 
 # For editors and sustained contributors
 
-Typically, we'd prefer to add contributors as GitHub collaborators to sustain a broad editorial team. Below, we outline how to work with us to make sure EnvO is shaped to your individual, institutional, and disciplinary needs. If you'd prefer to make a one-off contribution, [see the section on forking below](https://github.com/EnvironmentOntology/envo/wiki/Adding-classes-to-ENVO/_edit#steps-for-smaller-contributions-by-non-editors).
+Typically, we'd prefer to add contributors as GitHub collaborators to sustain a broad editorial team. Below, we outline how to work with us to make sure EnvO is shaped to your individual, institutional, and disciplinary needs. If you'd prefer to make a one-off contribution, [see the section on forking below](https://github.com/EnvironmentOntology/envo/wiki/Adding-classes-to-ENVO#steps-for-smaller-contributions-by-non-editors).
 
 If you're planning to make a whole bunch of contributions or would like to join our editorial team, it's a good idea to request "Collaborator" status on our GitHub repo. This would allow you to use the [branch-and-merge](https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging) workflow.
 
