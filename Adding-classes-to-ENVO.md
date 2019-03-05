@@ -8,7 +8,7 @@ This page will brief you on how to add content to ENVO. Everyone's welcome to su
 
 This guide assumes that you already have a good knowledge of how to work with git and GitHub's development patterns. If not, don't worry: there's great documentation and tutorials online to get you up to speed. Once you try that out and feel confident, head back here and continue reading!
 
-Of course, we also assume you know how to edit OWL ontologies using a tool like [Protégé](https://protege.stanford.edu/products.php) and foll
+Of course, we also assume you know how to edit OWL ontologies using a tool like [Protégé](https://protege.stanford.edu/products.php) and follow some [best practices on writing ontological definitions](http://www.obofoundry.org/principles/fp-006-textual-definitions.html).
 
 We strongly recommend you read [the git daily workflow for the Gene Ontology](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html), as editing ENVO is quite similar (a strength of being in a federation of ontologies that use much the same rules)
 
