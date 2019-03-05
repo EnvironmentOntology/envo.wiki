@@ -1,9 +1,11 @@
-**Under development** (but still pretty informative)
+# Table of Contents 
+* [Introduction](#Introduction)
+* [For co-editors and sustained contributors](#For-co-editors-and-sustained-contributors)
+* [Steps for smaller contributions by non-editors](#Steps-for-smaller-contributions-by-non-editors)
 
+# Introduction
 
-# First things first...
-
-## Intro
+## Initial conditions
 This page will brief you on how to add content to ENVO. Everyone's welcome to suggest additions for review and we're always happy to expand our editorial team. 
 
 This guide assumes that you already have a good knowledge of how to work with git and GitHub's development patterns. If not, don't worry: there's great documentation and tutorials online to get you up to speed. Once you try that out and feel confident, head back here and continue reading!
@@ -24,7 +26,7 @@ We like to nanocredit all contributors. If you're adding classes, make sure to a
 
 
 
-# For editors and sustained contributors
+# For co-editors and sustained contributors
 
 Typically, we'd prefer to add contributors as GitHub collaborators to sustain a broad editorial team. Below, we outline how to work with us to make sure EnvO is shaped to your individual, institutional, and disciplinary needs. If you'd prefer to make a one-off contribution, [see the section on forking below](https://github.com/EnvironmentOntology/envo/wiki/Adding-classes-to-ENVO#steps-for-smaller-contributions-by-non-editors).
 
