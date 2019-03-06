@@ -27,13 +27,13 @@ We like to nano-credit all contributors. If you're adding classes, make sure to 
 ### Configuring Protégé for nano-crediting
 To make the contribution process easier, you can configure Protégé to auto-generate your new term's IRI, a `dc:creator` annotation property with your ORCID, and a `dc:date` annotation property with a time stamp when a new term is created.
 
-**Step 1**: In Protege, click on the 'Protege' menu, then choose 'Preferences'. Select the 'New Entities' tab.
+**Step 1**: In Protégé, click on the 'Protege' menu, then choose 'Preferences'. Select the 'New Entities' tab.
 
-**Step 2**: In the 'Entity IRI, Start with' section, select the 'Specified IRI' radio button and enter "http://purl.obolibrary.org/obo".
+**Step 2**: In the 'Entity IRI' section, 'Start with' subsection, select the 'Specified IRI' radio button and enter "http://purl.obolibrary.org/obo".
 
-**Step 3**: In the 'Followed by:' section, select '/' radio button.
+**Step 3**: In the 'Followed by:' subsection, select the '/' radio button.
 
-**Step 4**: In the 'End with' section, select 'Auto-generated ID'.
+**Step 4**: In the 'End with' subsection, select 'Auto-generated ID'.
 
 **Step 5**: In the 'Auto-generated ID' section (at the bottom), select 'Numeric (iterative). In the 'Prefix' box type in "ENVO_".  For "Digit count" type in "8". The "Start" and "End" boxes indicate the ID range for your terms. You should contact the editing team to be assigned a range of IDs.
 
