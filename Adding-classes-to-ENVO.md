@@ -39,12 +39,15 @@ To make the contribution process easier, you can configure Protégé to auto-gen
 
 After the steps above are completed, your screen should look similar to below:
 
+<img width="883" alt="screen shot 2019-03-06 at 1 39 20 pm" src="https://user-images.githubusercontent.com/4110790/53919670-933e2c80-401f-11e9-8428-24ba05b74e9b.png">
 
 **Step 6**: Switch over to the 'User details' tab.
 
 **Step 7**: Choose 'Use supplied user name' and enter your full name.  In the ORCID box, enter in your ORCID, including dashes.
 
 Your screen should look similar to the following:
+
+<img width="882" alt="screen shot 2019-03-06 at 2 56 19 pm" src="https://user-images.githubusercontent.com/4110790/53919834-0ba4ed80-4020-11e9-8af8-90691c6c3a37.png">
 
 
 **Step 8**: Choose the 'New Entities Metadata' tab.
@@ -58,6 +61,8 @@ Your screen should look similar to the following:
 **Step 12**: In the 'Date value format' section, choose 'ISO-8601'.
  
 Your screen should look like:
+
+<img width="859" alt="screen shot 2019-03-06 at 2 55 20 pm" src="https://user-images.githubusercontent.com/4110790/53919790-eb752e80-401f-11e9-96fa-77640b5a008e.png">
 
 
 # For co-editors and sustained contributors
