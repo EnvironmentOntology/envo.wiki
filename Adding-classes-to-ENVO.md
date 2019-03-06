@@ -22,8 +22,42 @@ If you'd like to join our [Editor's Slack](https://envoeditors.slack.com/) to ha
 
 ## Nano-crediting
 
-We like to nanocredit all contributors. If you're adding classes, make sure to add the full URL of your your [ORCID](https://orcid.org) as the value of one `database_cross_reference` (http://www.geneontology.org/formats/oboInOwl#hasDbXref) annotation property. You can also use that property to credit any sources for your term, but please make sure all values of this AP are either URLs/IRIs or CURIEs.
+We like to nano-credit all contributors. If you're adding classes, make sure to add the full URL of your your [ORCID](https://orcid.org) as the value of one `dc:creator` (http://purl.org/dc/elements/1.1/creator) annotation property. Also add in a `dc:date` (http://purl.org/dc/elements/1.1/date) annotation property to keep track of when the term was created. You can use the `database_cross_reference` (http://www.geneontology.org/formats/oboInOwl#hasDbXref) property to credit any sources for your term, but please make sure all values of this AP are either URLs/IRIs or CURIEs.
 
+### Configuring Protégé for nano-crediting
+To make the contribution process easier, you can configure Protégé to auto-generate your new term's IRI, a `dc:creator` annotation property with your ORCID, and a `dc:date` annotation property with a time stamp when a new term is created.
+
+**Step 1**: In Protege, click on the 'Protege' menu, then choose 'Preferences'. Select the 'New Entities' tab.
+
+**Step 2**: In the 'Entity IRI, Start with' section, select the 'Specified IRI' radio button and enter "http://purl.obolibrary.org/obo".
+
+**Step 3**: In the 'Followed by:' section, select '/' radio button.
+
+**Step 4**: In the 'End with' section, select 'Auto-generated ID'.
+
+**Step 5**: In the 'Auto-generated ID' section (at the bottom), select 'Numeric (iterative). In the 'Prefix' box type in "ENVO_".  For "Digit count" type in "8". The "Start" and "End" boxes indicate the ID range assigned for your terms. You should contact the editing team to be given a range of IDs.
+
+After the steps above are completed, your screen should look similar to below:
+
+
+**Step 6**: Switch over to the 'User details' tab.
+
+**Step 7**: Choose 'Use supplied user name' and enter your full name.  In the ORCID box, enter in your ORCID, including dashes.
+
+Your screen should look similar to the following:
+
+
+**Step 8**: Choose the 'New Entities Metadata' tab.
+
+**Step 9**: Check the box 'Annotate new entities with creator (user)'. The 'Creator property' box should have: `http://purl.org/dc/elements/1.1/creator`.
+
+**Step 10**: For the 'Creator value section' choose 'Use ORCID'.
+
+**Step 11**: Check the box 'Annotate new entities with creation date/time'. The Date property should be: `http://purl.org/dc/elements/1.1/date`.
+
+**Step 12**: In the 'Date value format' section, choose 'ISO-8601'.
+ 
+Your screen should look like:
 
 
 # For co-editors and sustained contributors
