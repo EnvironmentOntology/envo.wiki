@@ -35,7 +35,7 @@ To make the contribution process easier, you can configure Protégé to auto-gen
 
 **Step 4**: In the 'End with' section, select 'Auto-generated ID'.
 
-**Step 5**: In the 'Auto-generated ID' section (at the bottom), select 'Numeric (iterative). In the 'Prefix' box type in "ENVO_".  For "Digit count" type in "8". The "Start" and "End" boxes indicate the ID range assigned for your terms. You should contact the editing team to be given a range of IDs.
+**Step 5**: In the 'Auto-generated ID' section (at the bottom), select 'Numeric (iterative). In the 'Prefix' box type in "ENVO_".  For "Digit count" type in "8". The "Start" and "End" boxes indicate the ID range for your terms. You should contact the editing team to be assigned a range of IDs.
 
 After the steps above are completed, your screen should look similar to below:
 
