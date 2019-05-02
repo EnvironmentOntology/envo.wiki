@@ -1,1 +1,1 @@
-Usage "composed primarily of" relation
+Usage of "composed primarily of" relation
