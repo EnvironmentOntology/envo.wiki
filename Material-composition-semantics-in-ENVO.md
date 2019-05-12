@@ -1,1 +1,0 @@
-Usage of "composed primarily of" relation and the 'some' operator
