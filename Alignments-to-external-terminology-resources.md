@@ -2,6 +2,9 @@ This page documents efforts to align ENVO with other vocabularies, thesauri, ont
 Most 
 
 ## SWEET
+
+ * https://github.com/cmungall/sweet-obo-alignment
+
 ### Automatic mappings
 
 
