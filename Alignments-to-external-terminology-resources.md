@@ -18,3 +18,9 @@ See this [Pull Request](https://github.com/EnvironmentOntology/envo/pull/774) fo
 ## NERC VS
 
 Initial efforts described in [this issue](https://github.com/EnvironmentOntology/envo/issues/731)
+
+## Wikidata
+
+Alignments to ENVO and GAZ from Wikidata are currently in progress. See this repo for details:
+
+ * https://github.com/cmungall/environments2wikidata
