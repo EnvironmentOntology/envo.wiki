@@ -20,6 +20,15 @@ To avoid conflicting code or development actions, it's a good idea to let us kno
 
 If you'd like to join our [Editor's Slack](https://envoeditors.slack.com/) to have more interactive discussions, please let us know via our [issue tracker](https://github.com/EnvironmentOntology/envo/issues).
 
+## Protégé tips
+
+Most editors will be using Protégé. We recommend that: 
+* Enable a view to allow relations to be visible in the hierarchy (View > Display relationships in class hierarchy)
+* Install the [ELK-0.5.0-SNAPSHOT](https://oss.sonatype.org/service/local/artifact/maven/content?r=snapshots&g=org.semanticweb.elk&a=elk-distribution-protege&e=zip&v=LATEST) reasoner to check for logical consistency and avoid overactive warnings 
+  * To install: Place the file org.semanticweb.elk.jar in the plugins directory of your Protégé installation (this can be a little tricky on Mac - right click on the Protege application icon and select “show package contents” to find the right folder (Contents > Java > plugins)
+  * If you are using ELK 0.5, also copy the “puli” jar file to the same place
+
+
 ## Nano-crediting
 
 We like to nano-credit all contributors. If you're adding classes, make sure to add the full URL of your your [ORCID](https://orcid.org) as the value of one `dc:creator` (http://purl.org/dc/elements/1.1/creator) annotation property. Also add in a `dc:date` (http://purl.org/dc/elements/1.1/date) annotation property to keep track of when the term was created. You can use the `database_cross_reference` (http://www.geneontology.org/formats/oboInOwl#hasDbXref) property to credit any sources for your term, but please make sure all values of this AP are either URLs/IRIs or CURIEs.
