@@ -96,8 +96,75 @@ As a general rule, it's good to keep edits small, of the same kind, and modular:
 3. In your working copy of the EnvO repo, use your GitHub Desktop Client or `git checkout [your branch name]` to switch to your new branch. Your edits will be insulated from the master branch. If the master branch moves forward, you may need to sync up again (another reason to keep edits small and quick).
 4. Make your edits and commit / push to your new branch. Make sure to run ELK if you've made any edits to envo-edit.owl to make sure there are no unsatisfiable classes or similar logical errors. Check the GitHub web interface for the status of your branch - it will typically tell you right away if there are any code conflicts.
 5. When you're done and have cleaned up any residual files, create a pull request and assign one or more reviewers to look over your contributions. There may be a back and forth here to make sure everything's copacetic. 
-  5.1 Note: When you create a pull request, our Travis CI routine will kick off, and let you know if there are any reasoning errors or the like.
+5.1 Note: When you create a pull request, our Travis CI routine will kick off, and let you know if there are any reasoning errors or the like.
 6. When things are reviewed and approved, let the reviewer merge the pull request into master. You can then delete your branch.
+
+The following is an example of how to create and merge branches:
+
+## ENVO editors daily work flow
+To make changes to github repository via pull requests [protocol based on GO Daily workflow](https://go-ontology.readthedocs.io/en/latest/DailyWorkflow.html)
+
+1) Make sure you're up to date:
+
+``git pull``
+
+2) Start or address an [issue on envo github](https://github.com/environmentontology/envo/issues):
+
+e.g. ``issue 848`` Much of the work sorting out what the definition axioms and references should be done in the issue thread.
+
+3) checkout a branch corresponding to that issue.
+
+``git checkout -b issue-848``
+
+4) **Make changes**
+
+5) Add/commit changes (-a for all files staged to commit) with a message:
+
+``git commit -am 'Add monsoon season address #848'`` Best to have one commit message per new class added or changed.
+
+You can alternatively do the following to just commit one file (instead of all staged files):
+
+``git add envo-edit.owl``
+
+``git commit envo-edit.owl -m 'Add monsoon season address #848'``
+
+6) Push your branch to origin to create a pull request
+
+``git push origin issue-848``
+
+7) On [envo pull requests page](https://github.com/environmentontology/envo/pulls):
+
+click on ``Compare and Create Pull Request``
+
+
+8) On [envo pull requests page](https://github.com/environmentontology/envo/pulls) editors can view the pull request and check if the build passes.
+
+9) Switch from branch back to master:
+
+``git checkout master``
+
+10) Request reviews of pull request and or make changes as necessary:
+
+**Leave this step for the lead ENVO editors** click ``Merge Pull Request``
+
+11) Delete the branch after the changes are merged:
+
+``git pull`` To get the new origin with the merged branch.
+
+``git branch -d issue-848`` 
+
+### Update Pull Request
+
+If you need to make changes to a branch, which has not yet been merged or deleted you can do the following:
+
+``git checkout issue-848``
+
+**Make your changes**
+
+``git commit -am 'Fix monsoon definition address #848'``
+
+git push --set-upstream origin issue-848
+
 
 
 # Steps for smaller contributions by non-editors
