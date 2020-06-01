@@ -153,7 +153,7 @@ click on ``Compare and Create Pull Request``
 
 ``git branch -d issue-848`` 
 
-### Update Pull Request
+#### Update Pull Request
 
 If you need to make changes to a branch, which has not yet been merged or deleted you can do the following:
 
