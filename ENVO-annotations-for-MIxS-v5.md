@@ -27,33 +27,32 @@ tropical moist broadleaf forest biome [ENVO:01000228] | canopy [ENVO:00000047]\|
 
 # Example annotations
 
-### env_broad_scale	
-Annotating a sample from the Amazon rainforest consider: 
+Consider a sample of leaf litter taken from the understory of the Amazon rainforest. An appropriate annotation would be:
+
 ```
-tropical moist broadleaf forest biome [ENVO:01000228]
+env_broad_scale : tropical moist broadleaf forest biome [ENVO:01000228]
+env_local_scale : understory [01000335]
+env_medium      : plant matter [ENVO:01001121]
+```
+If this was a sample of plant matter pooled from several layers of the forest's vegetation, a valid annotation may resemble: 
+
+```
+env_broad_scale : tropical moist broadleaf forest biome [ENVO:01000228]
+env_local_scale : canopy [ENVO:00000047]|herb and fern layer [ENVO:01000337]|litter layer [ENVO:01000338]|understory [01000335]|shrub layer [ENVO:01000336] 
+env_medium      : plant matter [ENVO:01001121]
 ```
 
-Annotating a water sample from the photic zone in middle of the Atlantic Ocean, consider: 
+Consider the following annotation for a water sample from a seasonal thermocline in the well-lit waters of the Atlantic Ocean: 
 ```
-oceanic epipelagic zone biome [ENVO:01000033]
-```
-
-### env_local_scale	
-
-Annotating a pooled sample taken from various vegetation layers in a forest consider:
-```
-canopy [ENVO:00000047]|herb and fern layer [ENVO:01000337]|litter layer [ENVO:01000338]|understory [01000335]|shrub layer [ENVO:01000336] 
-```
-### env_medium
-
-Annotating a fish swimming in the upper 100 m of the Atlantic Ocean, consider: 
-```
-ocean water [ENVO:00002151]
+env_broad_scale : oceanic epipelagic zone biome [ENVO:01000033]
+env_local_scale : seasonal thermocline [ENVO:01000107]
+env_medium      : ocean water [ENVO:00002151]
 ```
  
-Annotating a duck on a pond consider:
+If one is dealing with larger organisms, multiple env_medium terms may be needed. For example, consider a duck paddling in water:
+
 ```
- pond water [ENVO:00002228]|air [ENVO_00002005]
+env_medium : pond water [ENVO:00002228]|air [ENVO_00002005]
 ```
 
 # Requesting new terms
