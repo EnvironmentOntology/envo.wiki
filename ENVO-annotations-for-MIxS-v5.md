@@ -75,8 +75,8 @@ Many MIxS users will be working with microbial communities. We offer the followi
 
 * When annotating microbial communities living in or on *host organisms*, we recommend the following:
   * Ensure the taxonomic information of the host (e.g. the NCBI TaxID) is filled out in the MIxS host fields.
-  * `env_broad_scale` entries should reflect the ecosystem the host is found in (e.g. an urban biome [ENVO:01000249] or a tundra biome [ENVO:01000180]
-  * `env_local_scale` entries should use terms from an ontology such as [UBERON](http://obofoundry.org/ontology/uberon.html) or [PO](http://obofoundry.org/ontology/po.html) to describe the anatomical parts of the host that, e.g. skin of eyelid [UBERON:0001457] or tepal apex [PO:0025143]
+  * `env_broad_scale` entries should reflect the ecosystem the host is found in (e.g. an urban biome [ENVO:01000249] or a tundra biome [ENVO:01000180])
+  * `env_local_scale` entries should use terms from an ontology such as [UBERON](http://obofoundry.org/ontology/uberon.html) or [PO](http://obofoundry.org/ontology/po.html) to describe the anatomical parts of the host that are most causally influential to the microbial communities sampled (e.g. skin of eyelid [UBERON:0001457] or tepal apex [PO:0025143])
   * `env_medium` should either be a term from the ENVO [environmental material](http://purl.obolibrary.org/obo/ENVO_00010483) hierarchy, or one from the anatomical ontologies relevant to the host organism.
 
 ### Notes on the use of other ontologies in MIxS environment fields
