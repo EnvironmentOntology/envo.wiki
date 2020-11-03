@@ -31,7 +31,7 @@ Consider a sample of leaf litter taken from the understory of the Amazon rainfor
 
 ```
 env_broad_scale : tropical moist broadleaf forest biome [ENVO:01000228]
-env_local_scale : understory [01000335]
+env_local_scale : understory [ENVO:01000335]
 env_medium      : plant matter [ENVO:01001121]
 ```
 If this was a sample of plant matter pooled from several layers of the forest's vegetation, a valid annotation may resemble: 
@@ -64,5 +64,25 @@ Please include a definition of the new term, citing relevant sources.
 
 Many MIxS users will be working with microbial communities. We offer the following recommendations for these users:
 
+## General considerations
+
 * When filling in the `env_broad_scale` field, it's tempting to assume that macroscale environments do not matter to the microbial assemblage sampled. Nonetheless, we strongly encourage these larger scale systems (e.g. urban biomes or subtropical desert biomes) to be identified, in addition to any smaller scale features. These annotations will be instrumental for leveraging data in global analyses and for microbial biogeography. Keep in mind, users can always include any smaller-scale environments using the multi-term format noted above.
 * When filling in the `env_local_scale` field, attempt to add new, more fine-grained information relative to the `env_broad_scale` field. For example, a MIxS entry that includes `env_broad_scale: village biome [ENVO:01000246]` and `env_local_scale: village [ENVO:01000773]` is not as useful as one that includes `env_broad_scale: village biome [ENVO:01000246]` and `env_local_scale: farm [ENVO:00000078]`
+
+## Host-associated microbial samples
+
+### General advice
+
+* When annotating microbial communities living in or on *host organisms*, we recommend the following:
+  * Ensure the taxonomic information of the host (e.g. the NCBI TaxID) is filled out in the MIxS host fields.
+  * `env_broad_scale` entries should reflect the ecosystem the host is found in (e.g. an urban biome [ENVO:01000249] or a tundra biome [ENVO:01000180]
+  * `env_local_scale` entries should use terms from an ontology such as [UBERON](http://obofoundry.org/ontology/uberon.html) or [PO](http://obofoundry.org/ontology/po.html) to describe the anatomical parts of the host that, e.g. skin of eyelid [UBERON:0001457] or tepal apex [PO:0025143]
+  * `env_medium` should either be a term from the ENVO [environmental material](http://purl.obolibrary.org/obo/ENVO_00010483) hierarchy, or one from the anatomical ontologies relevant to the host organism.
+
+### Notes on the use of other ontologies in MIxS environment fields
+
+Using existing terms from other OBO ontologies in the `env_broad_scale`, `env_local_scale`, or `env_medium` fields is advised to prevent the creation of near-duplicate hierarchies (so-called "shadow hierarchies") in ENVO. Such hierarchies would contain terms like ENVO:'liver environment' that shadow UBERON:liver - the semantic precision granted is typically outweighed by overheads of maintaining shadow hierarchies. 
+
+If high semantic precision is needed, we recommend the post-composition following patterns like:
+* 'liver ecosystem' = ecosystem [ENVO:01001110] and [determined by](http://purl.obolibrary.org/obo/RO_0002507) some liver [UBERON:0002107]
+* 'mucus material' = 'environmental material' [ENVO:00010483] and [composed primarily of](http://purl.obolibrary.org/obo/RO_0002473) some mucus [UBERON:0000912]
