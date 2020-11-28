@@ -50,7 +50,8 @@ Note that there are columns for `definition cross reference` and `comment cross 
 
 
 
-**Columns with multiple entries**
+**Columns with multiple entries:**
+
 Any columns with `SPLIT=|` at the end of the string in template row allow for multiple `|` delimited inputs each of which is compiled separately. For example a row with the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` with the value `boulbie|buran|purga` will produce three separate synonym annotation properties: 
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
