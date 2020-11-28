@@ -4,7 +4,7 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
 [Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-collaborators)
 
-[Steps for for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-for-ontology-engineers)
+[Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-for-ontology-engineers)
 
 ## Steps for collaborators
 
@@ -60,7 +60,7 @@ Any columns with `SPLIT=|` at the end of the string in template row allow for mu
 
 When adding new content to existing terms don't add anything to the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a comment in the google drive showing what the label is. The same goes for other properties you don't intend to modify. Note that having multiple `definitions` will break the build process. 
 
-## Steps for for ontology engineers
+## Steps for ontology engineers
 
 
 ### 1. Setup
@@ -98,8 +98,7 @@ Note that some special characters, e.g., `°` or `ö` will not be saved properly
 
 ### 5. Compile the robot template
 
-Now that the temporary robot template `csv` file is in place, you'll need to compile it into `owl` format using the following [robot](https://robot.obolibrary.org/) command. Note that the newly created file will be in [OWL Functional](http://www.w3.org/TR/owl2-syntax/) but will have a `.owl` extension. Run the command from `envo/src/envo`.
-
+Now that the temporary robot template `csv` file is in place, you'll need to compile it into `owl` format by running the using the following command from `envo/src/envo`.
 ```
 robot template --template modules/temporary_robot_template.csv -i envo-edit.owl --prefix "RO:http://purl.obolibrary.org/obo/RO_" --prefix "ENVO:http://purl.obolibrary.org/obo/ENVO_"  --ontology-iri "http://purl.obolibrary.org/envo/modules/temporary_robot_template.owl" convert --format ofn -o modules/temporary_robot_template.owl
 ```
@@ -110,8 +109,7 @@ This will create a new file `modules/temporary_robot_template.owl` you can exami
 
 ### 6. Run robot merge
 
-Next, [merge](https://robot.obolibrary.org/merge) the newly generated owl file into the editors file: `envo-edit.owl`. Note that 1) the `--collapse-import-closure false` flag will prevent direct imports from being merged in; 2) By default [robot merge](https://robot.obolibrary.org/merge) will only include the ontology annotations from the first input, `envo-edit.owl` thus preserving its annotations; 3) Like in the template command above, [robot convert](https://robot.obolibrary.org/convert) is chained after the first command, allowing owl functional syntax to be used while maintaining a `.owl` file extension.
-
+Next, [merge](https://robot.obolibrary.org/merge) the newly generated owl file into the editors file: `envo-edit.owl`. 
 
 ```
 robot merge --input envo-edit.owl --input modules/temporary_robot_template.owl --collapse-import-closure false convert --format ofn --output envo-edit.owl
@@ -148,6 +146,11 @@ Once the previous steps completed you can run `git push`. Note that github on th
 
 
 ### Additional Notes:
+
+**On Robot commands:**
+
+Note that the file created from the robot template and merge commands will be in [OWL Functional](http://www.w3.org/TR/owl2-syntax/) but will have `.owl` extensions. Note the following in the robot merge command 1) the `--collapse-import-closure false` flag will prevent direct imports from being merged in; 2) By default [robot merge](https://robot.obolibrary.org/merge) will only include the ontology annotations from the first input, `envo-edit.owl` thus preserving its annotations; 3) Like in the template command above, [robot convert](https://robot.obolibrary.org/convert) is chained after the first command, allowing owl functional syntax to be used while maintaining a `.owl` file extension.
+
 
 **On class expressions:**
 
