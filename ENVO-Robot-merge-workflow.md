@@ -27,11 +27,11 @@ Although many factors are considered when building ontologies, having preprepare
 Robot templates are structured such that the first row are `headers`, these are human-readable labels that are not complied. The second row contains the `templates` which must contain strings formatted as specified in the [template documentation](https://robot.obolibrary.org/template). All subsequent rows are `data` (terms). In order for a term (or row with additions to an existing term) to be compiled it must have an `ID` (see the `ontology ID` column). Use `curie` style ENVO ID's e.g., `ENVO:01000903` that are in an appropriate ID range. New collaborators can request to have their own range ID ranged added within the [envo-idranges.owl](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/envo-idranges.owl) file. Double check that IDs used are either new and in a approved range, or are existing class to which you intend to add new properties. 
 
 
-**On Formulating definitions:** 
+**Formulating definitions:** 
 
 Where possible we encourage our collaborators to help us incorporate their term requests by attempting a first pass a simple definition following a genus-differentia structure. An important part of the work of an ontologist is to determine basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. The genus being the parent term, and the differentia that which makes it different (or more specific than) it's parent. For example in ENVO, example we define [land ice mass](http://purl.obolibrary.org/obo/ENVO_01001547) as `An ice mass which has formed over land.`. Doing this exercise helps both to forulate a concise and simple definition as well as determine the appropriate super class. In cases where there are multiple differentiating factors, they can be written out as a list, for example: `A blizzard which has 1) winds of 35 miles per hour (approximately 56 kilometers per hour), 2) lasts for a period of at least three hours, and 3) occurs in extremely cold temperatures.` For more information about writing ontology definitions please see [this blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/) written by Dr. Chris Mungall.
 
-**On parent classes:** 
+**parent classes:** 
 
 If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition). You can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate super classes. 
 
@@ -40,23 +40,23 @@ If known, add a `parent class` relationship (determined while formulating a genu
 
 If you are not sure just leave this blank or make a comment about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column, e.g., `fog` or `ice fog`.
 
-**On synonyms:** 
+**Synonyms:** 
 
 Note that the template contains four types of synonyms: `exact synonym`, `broad synonym`, `narrow synonym`, `related synonym`. These follow SKOS syle (broader or narrow) conventions. Use `exact synonym` for interchangable term lables, for example `seawater` and `sea water`. Use `broad synonym` when a synonym might reffer to more than just the term of interest, for example the term `acid rainfall` has `acid rain` as a broad synonym because `acid rain` might refer to more than just the raining process. When a synonym refers to someting more specific than the class label use `narrow synonym`, for example `road` has narrow synonym `highway`. If you unsure about a synonym being broader or narrower then use `related synonym`.
 
-**On citations:** 
+**Citations:** 
 
 Note that there are columns for `definition cross reference` and `comment cross reference`, use these to put links to citations. Please do so by adding `def~` or `com~` before the link to a citation e.g., `def~http://glossary.ametsoc.org/wiki/Main_Page`.
 
 
 
-**On columns with multiple entries**
+**Columns with multiple entries**
 Any columns with `SPLIT=|` at the end of the string in template row allow for multiple `|` delimited inputs each of which is compiled separately. For example a row with the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` with the value `boulbie|buran|purga` will produce three separate synonym annotation properties: 
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
 
 
-**On adding to existing terms:**
+**Adding to existing terms:**
 
 When adding new content to existing terms don't add anything to the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a comment in the google drive showing what the label is. The same goes for other properties you don't intend to modify. Note that having multiple `definitions` will break the build process. 
 
@@ -147,7 +147,7 @@ Once the previous steps completed you can run `git push`. Note that github on th
 
 ### Additional Notes:
 
-**On keeping the branch up to date**
+**Keeping the branch up to date**
 
 See this stack overflow post about [keeping-a-branch-up-to-date-with-master](https://stackoverflow.com/questions/19758915/keeping-a-branch-up-to-date-with-master). 
 
@@ -157,19 +157,19 @@ git fetch
 git merge origin/master
 ```
 
-**On adding class expressions with a robot template:**
+**Adding class expressions with a robot template:**
 
 Note that when adding other subclass and equivalence axiom class expressions if there is more than a single term, the class expression will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. This can be prototyped in protege's `class expression editor` to make sure the axiom will compile correctly. Note that this stage of the workflow does **not** reason over the class express to check for mistakes. Proceed with caution when adding object property class expressions via robot templates. These will, however, be checked during the Pull Request's travis build. Also note that the template won't complile if a class expression contains a term not referenced in `envo-edit.owl`. Ontologists may need to import terms as needed. 
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100489107-5ada5e00-30e0-11eb-88f2-bb81ba1efc11.png">
 
 
-**On reversing mistakes:**
+**Reversing mistakes:**
 
 If at any time you make a mistake after having committed you can always revert the branch back to a previous correct commit with a command like: `git revert --no-commit a206a333d507a6071bb93622163353fe4a46097c..HEAD` Run `git log` to fit the hash id for the commit to revert back to. 
 
 
-**On Robot commands:**
+**Robot commands:**
 
 Note that the file created from the robot template and merge commands will be in [OWL Functional](http://www.w3.org/TR/owl2-syntax/) but will have `.owl` extensions. Note the following in the robot merge command 1) the `--collapse-import-closure false` flag will prevent direct imports from being merged in; 2) By default [robot merge](https://robot.obolibrary.org/merge) will only include the ontology annotations from the first input, `envo-edit.owl` thus preserving its annotations; 3) Like in the template command, [robot convert](https://robot.obolibrary.org/convert) is chained after the first (merge) command, allowing owl functional syntax to be used while maintaining a `.owl` file extension.
 
