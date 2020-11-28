@@ -1,4 +1,4 @@
-In order to encourage domain experts, data curators or others wanting to work with us to more efficiently add material to ENVO, we have created the following **robot template and merge** workflow. This workflow involves using a shared `google sheet` as the input for a [Robot template](https://robot.obolibrary.org/template) in which ontologists and domain experts can collaboratively edit and revise a batch of new term requests. This workflow could be modified for use within other OBO ontologies. 
+In order to encourage domain experts, data curators or others wanting to work with us to more efficiently add material to ENVO, we have created the following **robot template and merge** workflow. This workflow involves using a shared [google sheet](https://docs.google.com/spreadsheets/d/1K5GWxpSF2s397FMjdb9nGicC8xl10Xd1-M3-4fOnCts/edit?usp=sharing) as the input for a [Robot template](https://robot.obolibrary.org/template) in which ontologists and domain experts can collaboratively edit and revise a batch of new term requests. This workflow could be modified for use within other OBO ontologies. 
 
 # Table of Contents
 
@@ -6,7 +6,7 @@ In order to encourage domain experts, data curators or others wanting to work wi
 
 [Steps for for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-for-ontology-engineers)
 
-# Steps for collaborators
+## Steps for collaborators
 
 
 ### 1. Create an issue 
@@ -20,7 +20,7 @@ Copy or save the contents of this [ENVO template google sheet](https://docs.goog
 
 ### 3. Prepare new terms
 
-Although many factors are considered when building ontologies; having preprepared vocabularies can help expedite the process. As such we ask our collaborators to help us by doing the preliminary task of writing out community-accepted term labels, definitions, synonyms as well as citations to scholarly research, existing controlled vocabularies or other references.
+Although many factors are considered when building ontologies, having preprepared vocabularies can help expedite the process. As such we ask our collaborators to help us by doing the preliminary task of writing out community-accepted `term labels`, `definitions`, `synonyms` as well as `citations` to scholarly research, existing controlled vocabularies or other references.
 
 **On Formulating definitions** 
 
@@ -44,7 +44,7 @@ Where possible we encourage our collaborators to help us incorporate their term 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
 
 
-# Steps for for ontology engineers
+## Steps for for ontology engineers
 
 
 ### 1. Setup
