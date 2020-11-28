@@ -1,40 +1,65 @@
-The following describes the a [robot](https://robot.obolibrary.org/) template and merge workflow within ENVO. 
+In order to encourage domain experts, data curators or others wanting to work with us to more efficiently add material to ENVO, we have created the following **robot template and merge** workflow. This workflow involves using a shared `google sheet` as the input for a [Robot template](https://robot.obolibrary.org/template) in which ontologists and domain experts can collaboratively edit and revise a batch of new term requests. This workflow could be modified for use within other OBO ontologies. 
+
+## 1. Preliminary steps (for ontology engineers)
+
+1. Install [robot](https://robot.obolibrary.org/) following the `Getting Started` instructions.
+
+2. clone ENVO `git clone https://github.com/EnvironmentOntology/envo.git`, (or use `git@github.com:EnvironmentOntology/envo.git` with ssh keys to skip writing out one's username/password). 
 
 
-## Step 0) 
+## 2. Create an issue (for anyone)
 
-Install [robot](https://robot.obolibrary.org/) following the `Getting Started` instructions. 
+If you are interested in submitting a batch of term requests, create a new [ENVO github issue](github.com/environmentontology/envo/issues). In the issue description, thoroughly document the scope and motivation for the new terms including references to appropriate literature or other materials. 
 
-## Step 1) 
 
-Using a google doc as the input for a Robot template, collaboratively edit and revise the new term requests. Here we used [this template](https://docs.google.com/spreadsheets/d/1Xt3BHNz-pP2ggJq_asPPcuKuGEAKtbT3MU2wFLTnCmQ/edit#gid=0), but for the doc page we'll have a template version which people can copy for a new project. Create a new [ENVO github issue](github.com/environmentontology/envo/issues) for this, and link the new template there, making sure to give permission to all necessary parties. 
+## 3. Prepare a template google sheet (for anyone)
 
-Not that subclass and equivalence axiom class expressions can be added using robot templates but if there more than a single term (e.g. `fog` or `ice fog`) they will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. 
+Copy or save the contents of this [ENVO template google sheet](https://docs.google.com/spreadsheets/d/1K5GWxpSF2s397FMjdb9nGicC8xl10Xd1-M3-4fOnCts/edit?usp=sharing) as a **new google sheet**. Make sure to name, as well as share it. Giving appropriate permissions to all necessary parties. Also make sure to add the link to the the new template google sheet in the github issue.
 
-## Step 2) 
+
+**Notes about using robot templates:**
+
+* Robot templates are structured such that the first row are `headers`, these are human-readable labels that are not complied. The second row contains the `templates` which must contain strings formatted as specified in the [template documentation](https://robot.obolibrary.org/template). All subsequent rows are `data` (terms). In order for a term (or row with additions to an existing term) to be compiled it must have an `ID` (see the `ontology ID` column). Use `curie` style ENVO ID's e.g., `ENVO:01000903` that are an appropriate ID range. New collaborators can request to have their own range ID ranged added within the [envo-idranges.owl](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/envo-idranges.owl) file. Double check that IDs used are either new and in a approved range, or are existing class to which you intend to add new properties.  
+
+* When adding new content to an existing term don't add anything to the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a comment in the google drive showing what the label is. The same goes for other properties you don't intend to modify. Note that having multiple `definitions` will break the travis build process. 
+
+* When adding a `parent class` you can simply put the label of the parent class, e.g., `fog` or `ice fog`. Note however that when adding other subclass and equivalence axiom class expressions if there is more than a single term, the class expression will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. This can be prototyped in protege's `class expression editor` to make sure the axiom will complie correctly, after which in the template add enclosing parenthesis. Note that this stage of the workflow does **not** reason over the class express to check for mistakes. Proceed with caution when adding object property class expressions via robot templates. These will, however, be checked during the Pull Request's travis build. 
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100489107-5ada5e00-30e0-11eb-88f2-bb81ba1efc11.png">
+
+* Any columns with `SPLIT=|` at the end of the string in template row allow for multiple `|` delimited inputs each of which is compiled separately. For example a row with the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` with the value `boulbie|buran|purga` will produce three separate synonym annotation properties: 
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
+
+
+
+
+## 5. Download the google sheet
 
 Once the domain experts and ontologists are satisfied with the new additions, download the google spreadsheet as a csv file:
 
-<img width="679" alt="image" src="https://user-images.githubusercontent.com/12255688/100475205-86455480-30b0-11eb-9eb4-58ca42a5a04f.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100475205-86455480-30b0-11eb-9eb4-58ca42a5a04f.png">
 
 
-## Step 3) 
+## 4. Create a new branch
 
 On the command line: 
 
-1) Make sure you're up to date by running `git pull`
+1. Make sure you're up to date by running `git pull`
 
-2) Checkout a branch corresponding to the new github issue, e.g., `git checkout -b issue-xyz`. Proceed with the remaining steps while on that branch. 
+2. Checkout a branch corresponding to the new github issue, e.g., `git checkout -b issue-xyz`. Proceed with the remaining steps while on that branch. You can return to the main branch or back to this branch by running a command like `git checkout master`
 
-## Step 4) 
+
+## 6. Save as csv
 
 Move or save the downloaded csv file to the `envo/src/envo/modules` directory saving the file as `temporary_robot_template.csv`. Make sure to save the file using `UTF-8` formatting. Using excel on a mac select it here:
 
-<img width="269" alt="image" src="https://user-images.githubusercontent.com/12255688/100475958-63b43b00-30b2-11eb-8dd1-40bbd3b8bfe9.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/99596404-31c11b80-29c4-11eb-83fa-62a16877bf73.png">
+
 
 Note that some special characters, e.g., `°` or `ö` will not be saved properly during the google download process. If the template contains such characters, copy and paste the entire google template sheet into the local csv file (making sure to delete the contents of the latter prior to pasting in case the number of columns has changed). 
 
-## Step 5) 
+## 7. 
 
 Now that the temporary robot template `csv` file is in place, you'll need to compile it into `owl` format using the following [robot](https://robot.obolibrary.org/) command. Note that the newly created file will be in [OWL Functional](http://www.w3.org/TR/owl2-syntax/) but will have a `.owl` extension. Run the command from `envo/src/envo`.
 
@@ -46,7 +71,7 @@ This will create a new file `modules/temporary_robot_template.owl` you can exami
 <img width="159" alt="image" src="https://user-images.githubusercontent.com/12255688/100476863-b262d480-30b4-11eb-8f9e-2bccd2b0370a.png">
 
 
-## Step 6) 
+## 8. 
 
 Next, [merge](https://robot.obolibrary.org/merge) the newly generated owl file into the editors file: `envo-edit.owl`. Note that 1) the `--collapse-import-closure false` flag will prevent direct imports from being merged in; 2) By default [robot merge](https://robot.obolibrary.org/merge) will only include the ontology annotations from the first input, `envo-edit.owl` thus preserving its annotations; 3) Like in the template command above, [robot convert](https://robot.obolibrary.org/convert) is chained after the first command, allowing owl functional syntax to be used while maintaining a `.owl` file extension.
 
@@ -62,7 +87,7 @@ git commit envo-edit.owl -m 'Run robot merge to add template terms to edit file'
 ```
 
 
-## Step 7) 
+## 9. 
 
 Finally, in a series of subsequent manual commits in protege, make sure to move all the `database_cross_reference` annotations for definitions and comments as annotation properties to the appropriate annotation properties, and remove the temporary references. 
 
@@ -80,12 +105,12 @@ A Reasonable practice would be to make one commit message per term changed e.g.,
 <img width="512" alt="image" src="https://user-images.githubusercontent.com/12255688/100481767-2ad09200-30c3-11eb-91c6-53e1cd2e0cb6.png">
 
 
-## Step 8) 
+## 10. 
 
 Once completed you can run `git push`. Note that github on the command line will ask you to set origin master the first time to configure how to push correctly.
 
 
-# Note:
+# Notes:
 
 If at any time you make a mistake after having committed you can always revert the branch back to a previous correct commit with a command like: `git revert --no-commit a206a333d507a6071bb93622163353fe4a46097c..HEAD`
 
