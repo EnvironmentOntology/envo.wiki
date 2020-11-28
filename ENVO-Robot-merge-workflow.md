@@ -4,7 +4,7 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
 [Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-collaborators)
 
-[Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-for-ontology-engineers)
+[Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-ontology-engineers)
 
 ## Steps for collaborators
 
