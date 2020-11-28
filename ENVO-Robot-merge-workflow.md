@@ -56,7 +56,7 @@ Any columns with `SPLIT=|` at the end of the string in template row allow for mu
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
 
 
-**On adding upon existing terms:**
+**On adding to existing terms:**
 
 When adding new content to existing terms don't add anything to the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a comment in the google drive showing what the label is. The same goes for other properties you don't intend to modify. Note that having multiple `definitions` will break the build process. 
 
