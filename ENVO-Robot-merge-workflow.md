@@ -50,13 +50,14 @@ Note that there are columns for `definition cross reference` and `comment cross 
 
 * When adding new content to an existing term don't add anything to the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a comment in the google drive showing what the label is. The same goes for other properties you don't intend to modify. Note that having multiple `definitions` will break the travis build process. 
 
+* Any columns with `SPLIT=|` at the end of the string in template row allow for multiple `|` delimited inputs each of which is compiled separately. For example a row with the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` with the value `boulbie|buran|purga` will produce three separate synonym annotation properties: 
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
+
 * For ontolgists and advanced users, note that when adding other subclass and equivalence axiom class expressions if there is more than a single term, the class expression will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. This can be prototyped in protege's `class expression editor` to make sure the axiom will compile correctly. Note that this stage of the workflow does **not** reason over the class express to check for mistakes. Proceed with caution when adding object property class expressions via robot templates. These will, however, be checked during the Pull Request's travis build. Also note that the template won't complile if a class expression contains a term not referenced in `envo-edit.owl`. Ontologists may need to import terms as needed. 
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100489107-5ada5e00-30e0-11eb-88f2-bb81ba1efc11.png">
 
-* Any columns with `SPLIT=|` at the end of the string in template row allow for multiple `|` delimited inputs each of which is compiled separately. For example a row with the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` with the value `boulbie|buran|purga` will produce three separate synonym annotation properties: 
-
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
 
 
 ## Steps for for ontology engineers
