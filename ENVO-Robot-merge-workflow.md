@@ -162,5 +162,5 @@ Note that when adding other subclass and equivalence axiom class expressions if 
 
 **On reversing mistakes:**
 
-If at any time you make a mistake after having committed you can always revert the branch back to a previous correct commit with a command like: `git revert --no-commit a206a333d507a6071bb93622163353fe4a46097c..HEAD`
+If at any time you make a mistake after having committed you can always revert the branch back to a previous correct commit with a command like: `git revert --no-commit a206a333d507a6071bb93622163353fe4a46097c..HEAD` Run `git log` to fit the hash id for the commit to revert back to. 
 
