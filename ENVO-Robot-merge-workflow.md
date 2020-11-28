@@ -35,7 +35,7 @@ Where possible we encourage our collaborators to help us incorporate their term 
 
 * When adding new content to an existing term don't add anything to the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a comment in the google drive showing what the label is. The same goes for other properties you don't intend to modify. Note that having multiple `definitions` will break the travis build process. 
 
-* When adding a `parent class` you can simply put the label of the parent class, e.g., `fog` or `ice fog`. For ontolgists and advanced users, note that when adding other subclass and equivalence axiom class expressions if there is more than a single term, the class expression will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. This can be prototyped in protege's `class expression editor` to make sure the axiom will compile correctly, after which in the template add enclosing parenthesis. Note that this stage of the workflow does **not** reason over the class express to check for mistakes. Proceed with caution when adding object property class expressions via robot templates. These will, however, be checked during the Pull Request's travis build. Also note that the template won't complile if a class expression contains a term not referenced in `envo-edit.owl`. Ontologists may need to import terms as needed. 
+* When adding a `parent class` you can simply put the label of the parent class, e.g., `fog` or `ice fog`. For ontolgists and advanced users, note that when adding other subclass and equivalence axiom class expressions if there is more than a single term, the class expression will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. This can be prototyped in protege's `class expression editor` to make sure the axiom will compile correctly. Note that this stage of the workflow does **not** reason over the class express to check for mistakes. Proceed with caution when adding object property class expressions via robot templates. These will, however, be checked during the Pull Request's travis build. Also note that the template won't complile if a class expression contains a term not referenced in `envo-edit.owl`. Ontologists may need to import terms as needed. 
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100489107-5ada5e00-30e0-11eb-88f2-bb81ba1efc11.png">
 
@@ -114,12 +114,12 @@ Finally, in a series of subsequent manual commits in protege, make sure to move 
 
 For example change:
 
-<img width="371" alt="image" src="https://user-images.githubusercontent.com/12255688/100480267-cc091980-30be-11eb-94ab-f0441bd75e8c.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100480267-cc091980-30be-11eb-94ab-f0441bd75e8c.png">
 
 
 To the following manually in protege. 
 
-<img width="373" alt="image" src="https://user-images.githubusercontent.com/12255688/100484772-b2220380-30cb-11eb-99d6-63ac4935934c.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100484772-b2220380-30cb-11eb-99d6-63ac4935934c.png">
 
 A Reasonable practice would be to make one commit message per term changed e.g., `git commit envo-edit.owl -m 'Fix dbxref for blizzard'`. Make sure to save the database_cross_references as IRIs:
 
