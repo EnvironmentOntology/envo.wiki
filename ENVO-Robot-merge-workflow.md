@@ -147,20 +147,20 @@ Once the previous steps completed you can run `git push`. Note that github on th
 
 ### Additional Notes:
 
-**On Robot commands:**
-
-Note that the file created from the robot template and merge commands will be in [OWL Functional](http://www.w3.org/TR/owl2-syntax/) but will have `.owl` extensions. Note the following in the robot merge command 1) the `--collapse-import-closure false` flag will prevent direct imports from being merged in; 2) By default [robot merge](https://robot.obolibrary.org/merge) will only include the ontology annotations from the first input, `envo-edit.owl` thus preserving its annotations; 3) Like in the template command above, [robot convert](https://robot.obolibrary.org/convert) is chained after the first command, allowing owl functional syntax to be used while maintaining a `.owl` file extension.
-
-
-**On class expressions:**
+**On adding class expressions with a robot template:**
 
 Note that when adding other subclass and equivalence axiom class expressions if there is more than a single term, the class expression will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. This can be prototyped in protege's `class expression editor` to make sure the axiom will compile correctly. Note that this stage of the workflow does **not** reason over the class express to check for mistakes. Proceed with caution when adding object property class expressions via robot templates. These will, however, be checked during the Pull Request's travis build. Also note that the template won't complile if a class expression contains a term not referenced in `envo-edit.owl`. Ontologists may need to import terms as needed. 
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100489107-5ada5e00-30e0-11eb-88f2-bb81ba1efc11.png">
 
 
-
 **On reversing mistakes:**
 
 If at any time you make a mistake after having committed you can always revert the branch back to a previous correct commit with a command like: `git revert --no-commit a206a333d507a6071bb93622163353fe4a46097c..HEAD` Run `git log` to fit the hash id for the commit to revert back to. 
+
+
+**On Robot commands:**
+
+Note that the file created from the robot template and merge commands will be in [OWL Functional](http://www.w3.org/TR/owl2-syntax/) but will have `.owl` extensions. Note the following in the robot merge command 1) the `--collapse-import-closure false` flag will prevent direct imports from being merged in; 2) By default [robot merge](https://robot.obolibrary.org/merge) will only include the ontology annotations from the first input, `envo-edit.owl` thus preserving its annotations; 3) Like in the template command, [robot convert](https://robot.obolibrary.org/convert) is chained after the first (merge) command, allowing owl functional syntax to be used while maintaining a `.owl` file extension.
+
 
