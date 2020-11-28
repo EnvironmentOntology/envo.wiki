@@ -126,12 +126,12 @@ A reasonable practice would be to make one commit message per term changed e.g.,
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/12255688/100481767-2ad09200-30c3-11eb-91c6-53e1cd2e0cb6.png">
 
 
-## 8. Create a Pull Request
+### 8. Create a Pull Request
 
 Once the previous steps completed you can run `git push`. Note that github on the command line will ask you to set origin master the first time to configure how to push correctly. After pushing a new branch return to the ENVO github page where it will ask you to create a pull request based on a recent branch. 
 
 
-# Notes:
+### Notes about reversing mistakes:
 
 If at any time you make a mistake after having committed you can always revert the branch back to a previous correct commit with a command like: `git revert --no-commit a206a333d507a6071bb93622163353fe4a46097c..HEAD`
 
