@@ -122,7 +122,7 @@ git commit envo-edit.owl -m 'Run robot merge to add template terms to edit file'
 ```
 
 
-### 7. Fix command and definition database_cross_references
+### 7. Fix definition and comment database_cross_references
 
 Finally, in a series of subsequent manual commits in protege, make sure to move all the `database_cross_reference` annotations for definitions and comments as annotation properties to the appropriate annotation properties, and remove the temporary references. 
 
