@@ -1,5 +1,13 @@
 In order to encourage domain experts, data curators or others wanting to work with us to more efficiently add material to ENVO, we have created the following **robot template and merge** workflow. This workflow involves using a shared `google sheet` as the input for a [Robot template](https://robot.obolibrary.org/template) in which ontologists and domain experts can collaboratively edit and revise a batch of new term requests. This workflow could be modified for use within other OBO ontologies. 
 
+**Contents**
+
+
+
+# Steps for collaborator
+
+# Steps for for ontology engineers
+
 ## 1. Preliminary steps (for ontology engineers)
 
 1. Install [robot](https://robot.obolibrary.org/) following the `Getting Started` instructions.
