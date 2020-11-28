@@ -147,6 +147,16 @@ Once the previous steps completed you can run `git push`. Note that github on th
 
 ### Additional Notes:
 
+**On keeping the branch up to date**
+
+See this stack overflow post about [keeping-a-branch-up-to-date-with-master](https://stackoverflow.com/questions/19758915/keeping-a-branch-up-to-date-with-master). 
+
+You can run: 
+```
+git fetch
+git merge origin/master
+```
+
 **On adding class expressions with a robot template:**
 
 Note that when adding other subclass and equivalence axiom class expressions if there is more than a single term, the class expression will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. This can be prototyped in protege's `class expression editor` to make sure the axiom will compile correctly. Note that this stage of the workflow does **not** reason over the class express to check for mistakes. Proceed with caution when adding object property class expressions via robot templates. These will, however, be checked during the Pull Request's travis build. Also note that the template won't complile if a class expression contains a term not referenced in `envo-edit.owl`. Ontologists may need to import terms as needed. 
