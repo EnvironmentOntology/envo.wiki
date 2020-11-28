@@ -121,9 +121,9 @@ To the following manually in protege.
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100484772-b2220380-30cb-11eb-99d6-63ac4935934c.png">
 
-A Reasonable practice would be to make one commit message per term changed e.g., `git commit envo-edit.owl -m 'Fix dbxref for blizzard'`. Make sure to save the database_cross_references as IRIs:
+A reasonable practice would be to make one commit message per term changed e.g., `git commit envo-edit.owl -m 'Fix dbxref for blizzard'`. Make sure to save the database_cross_references as IRIs:
 
-<img width="512" alt="image" src="https://user-images.githubusercontent.com/12255688/100481767-2ad09200-30c3-11eb-91c6-53e1cd2e0cb6.png">
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/12255688/100481767-2ad09200-30c3-11eb-91c6-53e1cd2e0cb6.png">
 
 
 ## 8. Create a Pull Request
