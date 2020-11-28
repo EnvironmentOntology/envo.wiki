@@ -114,12 +114,12 @@ Finally, in a series of subsequent manual commits in protege, make sure to move 
 
 For example change:
 
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100480267-cc091980-30be-11eb-94ab-f0441bd75e8c.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100480267-cc091980-30be-11eb-94ab-f0441bd75e8c.png">
 
 
 To the following manually in protege. 
 
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100484772-b2220380-30cb-11eb-99d6-63ac4935934c.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100484772-b2220380-30cb-11eb-99d6-63ac4935934c.png">
 
 A Reasonable practice would be to make one commit message per term changed e.g., `git commit envo-edit.owl -m 'Fix dbxref for blizzard'`. Make sure to save the database_cross_references as IRIs:
 
