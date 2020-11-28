@@ -64,11 +64,13 @@ When adding new content to existing terms don't add anything to the `label` colu
 
 To fill out the `creation date` column you can copy paste the output from [isotimestamp.com](https://www.isotimestamp.com/)
 
-## Steps for ontology engineers
-
 **Created by**
 
 In order to micro-credit collaborators and terms editors, ENVO includes annotation properties reference people's ORCIDs. To fill out the `created by` column, put a `|` delimited list of the ORCIDs of all parties contributing to any given terms development. For example `https://orcid.org/0000-0003-4808-4736|http://orcid.org/0000-0002-4366-3088|http://orcid.org/0000-0002-3410-4655|https://orcid.org/0000-0003-0632-7576|https://orcid.org/0000-0002-0337-8610|https://orcid.org/0000-0002-2282-7215`
+
+
+## Steps for ontology engineers
+
 
 ### 1. Setup
 
