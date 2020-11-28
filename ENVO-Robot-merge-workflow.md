@@ -67,7 +67,7 @@ To fill out the `creation date` column you can copy paste the output from [isoti
 
 **Created by:**
 
-In order to micro-credit collaborators and terms editors, ENVO includes annotation properties reference ORCIDs. To fill out the `created by` column, put a `|` delimited list of the ORCIDs of everyone contributing to the term development. For example: 
+In order to micro-credit collaborators and terms editors, ENVO includes annotation properties reference [ORCIDs](https://orcid.org/). To fill out the `created by` column, put a `|` delimited list of the ORCIDs of everyone contributing to the term development. For example: 
 
 ```
 https://orcid.org/0000-0003-4808-4736|http://orcid.org/0000-0002-4366-3088|http://orcid.org/0000-0002-3410-4655|https://orcid.org/0000-0003-0632-7576|https://orcid.org/0000-0002-0337-8610|https://orcid.org/0000-0002-2282-7215
