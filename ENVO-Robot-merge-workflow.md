@@ -131,7 +131,7 @@ For example change:
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100480267-cc091980-30be-11eb-94ab-f0441bd75e8c.png">
 
 
-To the following manually in protege. 
+to the following manually in protege. 
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100484772-b2220380-30cb-11eb-99d6-63ac4935934c.png">
 
