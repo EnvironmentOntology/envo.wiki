@@ -125,18 +125,13 @@ The `in subset` column is a place to specify if a term should belong within a na
 
 ### Cross references
 
-The `general cross reference` column provides a generic way to link to other resources such as mappings to other vocabularies. If a project leveraging this workflow is mapping ENVO terms to another resource, (e.g. the Semantic Web for Earth and Environment Technology Ontology (SWEET)), the ontology engineers can create a new `cross reference` column for that specific resource. Note that the `definition cross reference` and `comment cross reference` columns use the same `oboInOwl:hasDbXref`, those however are inteneded to serve as citation references for a terms defintion and comment respectively. 
+The `general cross reference` column provides a generic way to link to other resources such as mappings to other vocabularies. If a project leveraging this workflow is mapping ENVO terms to another resource, e.g. the Semantic Web for Earth and Environment Technology Ontology (SWEET). In such cases you can create a new `cross reference` column for that specific resource. Although you can name the column anything you'd like in the header row (first row), the template (2nd row) must be `AI oboInOwl:hasDbXref SPLIT=|`. Note that the `definition cross reference` and `comment cross reference` columns use the same `oboInOwl:hasDbXref`, those however are intended to serve as citation references for a terms definition and comment respectively. 
 
-### Columns with multiple entries
+### Axioms
 
-Any columns with `SPLIT=|` at the end of the string in template row allow for multiple `|` delimited inputs each of which is compiled separately. For example a row with the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` with the value `boulbie|buran|purga` will produce three separate synonym annotation properties: 
+The `subclass axiom` and `equivalence axiom` columns are for the creation of machine-readable links between classes. An example of this is the ENVO term [ocean](http://purl.obolibrary.org/obo/ENVO_00000015) which has the axiom `composed primarily of some sea water`. If there are any relationships you'd like the ontologists to try capture within axioms, make a google sheet comment in the `subclass axiom` column explaining in English to **what** and **how** the term might link to other terms. for example if the new term were `beach` you might say `A beach is part of a shore.`
 
-<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
-
-
-### Adding to existing terms
-
-When adding new content to existing terms don't add anything to the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a comment in the google drive showing what the label is. The same goes for other properties you don't intend to modify. Note that having multiple `definitions` will break the build process. 
+Examples of properties commonly used in ENVO axioms include: `composed primarily of`, `part of`, `has part`, `overlaps`, `occurs in`, `input of`, `output of`, `formed as result of`, `located in`, `location of`, `occurs in`, `determined by`, and `has quality`. Note that within the ontology framework ENVO adhers to, there are strict rules about what types of properties can link what types of classes, however, please still feel free to suggest axioms when appropriate. The ontologists can figure out the details of how to correctly express the suggested relationships. 
 
 ### Creation date
 
@@ -149,6 +144,19 @@ In order to micro-credit collaborators and terms editors, ENVO includes annotati
 ```
 https://orcid.org/0000-0003-4808-4736|http://orcid.org/0000-0002-4366-3088|http://orcid.org/0000-0002-3410-4655|https://orcid.org/0000-0003-0632-7576|https://orcid.org/0000-0002-0337-8610|https://orcid.org/0000-0002-2282-7215
 ```
+
+
+### Columns with multiple entries
+
+Any columns with `SPLIT=|` at the end of the string in template (second row) allow for multiple `|` delimited inputs each of which is compiled separately. For example adding `boulbie|buran|purga` within the `narrow synonym` column, which has the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` will produce three separate synonym annotation properties: 
+
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
+
+
+### Adding to existing terms
+
+It is possible to add onto existing terms using this workflow. However, when doing so, make sure not to retype any existing information that you do not intend to modify. For example **do not** type the existing label into the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a google sheet comment in the slot showing what the label is. If you are requesting to change an existing terms definition, add the new one in the `definition` columand and also add a comment in the `editors note` column saying that you'd like to update the existing definition. For ontology engineers, note that having multiple `definitions` will break the build process so make sure to only have one per term when the pull request is submitted. 
+
 
 
 ***
