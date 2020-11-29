@@ -98,12 +98,15 @@ In the `label` column, put the primary labels for new terms, e.g., `marsh` or `w
 
 ### Parent classes
 
-If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition, see definition section below). You can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate parent classes. For more information about how to browse ENVO, as well as its contents, see our [navigating ENVO](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO) wiki page.
+If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition, see definition section below). For example if you were adding a new class `ice fog`, you'd add the `parent class` `fog`. If you are not sure about what the `parent class` should be, just leave it blank or make a google sheet comment in the `parent class` column about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column.
+
+To discover ENVO terms, you can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate parent classes.
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
 
+For more information about how to browse ENVO, as well as its contents, please familiarize yourself with our [navigating ENVO](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO) wiki page. The navigation page describes how one can go about viewing ENVO, as well as what the main hierarchies are, giving examples of each.
 
-For example if you were adding a new class `ice fog`, you'd add the `parent class` `fog`. If you are not sure about what the `parent class` should be, just leave it blank or make a google sheet comment in the `parent class` column about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column. 
+ 
 
 ### Definitions
 
