@@ -10,19 +10,17 @@ Large ontologies such as ENVO can be difficult to understand or navigate upon fi
 
 ## [ENVO Hierarchies](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#envo-hierarchies-1)
 
-* [Material entity](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#material-entity)
+[Environmental material](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#environmental-material)
 
-  * [Environmental material](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#environmental-material)
+[Astronomical body part](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#astronomical-body-part)
 
-  * [Astronomical body part](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#astronomical-body-part)
+[Biome](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#biome)
 
-  * [Biome](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#biome)
+[Environmental system process](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#environmental-system-process)
 
-* [Environmental system process](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#environmental-system-process)
+[Quality](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#quality)
 
-* [Quality](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#quality)
-
-* [Site](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#site)
+[Site](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#site)
 
 
 ***
@@ -80,16 +78,36 @@ These terms are from the [Basic Formal Ontology (BFO)](https://basic-formal-onto
 
 In order to keep things simple rather than explain more about BFO, the following sections highlight the important hierarchies within ENVO. These are the places to start when searching for ENVO terms. 
 
-## Material entity
-
 ### Environmental material
+
+The ENVO `environmental material` hierarchy contains classes representing materials found within environmental systems. Examples of `material entity` classes include: `soil`, `sea water`, and `snow`.  
 
 ### Astronomical body part
 
+The ENVO `astronomical body part` hierarchy contains classes which represent parts of a planet (such as Earth). Examples of `astronomical body part` classes include: `plain`, `lake`, and `volcano`. 
+
 ### Biome
+
+The ENVO `biome` hierarchy classes represent ecosystems to which resident ecological communities have evolved adaptations. Examples of `biome` classes include: `polar biome`, `marine pelagic biome`, and `tropical savanna biome`.  For more generic `system` classes which do not account for ecological adaptations to a given set of conditions see the ENVO `ecosystem`, and `environmental system` hierarchies. Note that those classes are all under the `system` hierarchy. 
+
+<img width="211" alt="image" src="https://user-images.githubusercontent.com/12255688/100554395-50e06880-3262-11eb-9d51-cf4ab2a0b05d.png">
+
+
 
 ## Environmental system process
 
+The ENVO: `` hierarchy contains classes which 
+
+Examples of `` classes include: ``, ``, and ``. 
+
 ## Quality 
 
+The ENVO: `` hierarchy contains classes which 
+
+Examples of `` classes include: ``, ``, and ``. 
+
 ## Site
+
+The ENVO: `` hierarchy contains classes which 
+
+Examples of `` classes include: ``, ``, and ``. 
