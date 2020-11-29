@@ -32,11 +32,11 @@ Large ontologies such as ENVO can be difficult to understand or navigate upon fi
 
 The simplest way to browse ENVO is through the [Ontology Lookup Service (OLS) envo browser](https://www.ebi.ac.uk/ols/ontologies/envo). In the OLS web browser you can search for terms by their labels (or identifiers). For example, typing in `rock`, one would see the following:
 
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
 
 Next you can navigate to a term such as `rock`:
 
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100550869-eff96600-324a-11eb-8594-fd49bcf60e9c.png">
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/12255688/100550869-eff96600-324a-11eb-8594-fd49bcf60e9c.png">
 
 You can use OLS to further explore a terms subclasses in the `Tree view` tab by expanding it by clicking on the <img width="19" alt="image" src="https://user-images.githubusercontent.com/12255688/100550891-23d48b80-324b-11eb-9ac0-e0cdbc5cbf8b.png"> sign next to a term. From there you can continue to explore the hierarchy by expanding and collapsing sub-hierarchies. 
 
@@ -48,21 +48,21 @@ You can use OLS to further explore a terms subclasses in the `Tree view` tab by 
 
 A more advanced way to browse ENVO, which enables users to view and drill down on the entire file at once is to download [protégé](https://protege.stanford.edu/). Once installed click `File`, then `Open from URL...`.
 
-<img width="225" alt="image" src="https://user-images.githubusercontent.com/12255688/100549212-98093200-323f-11eb-9357-c91e7e5551d4.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/12255688/100549212-98093200-323f-11eb-9357-c91e7e5551d4.png">
 
 Then in the URI box paste in `http://purl.obolibrary.org/obo/envo.owl`, and click `OK`.
 
-<img width="250" alt="image" src="https://user-images.githubusercontent.com/12255688/100549236-d69eec80-323f-11eb-9e59-d9e94f3869a9.png">
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100549236-d69eec80-323f-11eb-9e59-d9e94f3869a9.png">
 
 Next click on the `Entities` tab. 
 
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100549279-04843100-3240-11eb-8a01-856f9edf9e67.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100549279-04843100-3240-11eb-8a01-856f9edf9e67.png">
 
 You can click on the small triangles <img width="21" alt="image" src="https://user-images.githubusercontent.com/12255688/100549315-444b1880-3240-11eb-9e96-5687b72b6204.png"> next to terms in order to expand or collapse them to show or hide their subclasses. 
 
 The top level classes can be a little confusing to follow so see the [ENVO Hierarchies](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#envo-hierarchies-1) section about where to navigate to in order to get started. At any time in protégé you can search for classes by name or ID, by typing `control` and `f` on windows or `command` and `f` on a mac. This will bring up a search box in which you can type into.
 
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100549657-372f2900-3242-11eb-9cc2-228298c6916b.png">
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/12255688/100549657-372f2900-3242-11eb-9cc2-228298c6916b.png">
 
 
 ***
