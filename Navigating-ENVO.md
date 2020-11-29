@@ -38,7 +38,7 @@ Clicking on a term such as `rock` you'll get the following:
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/12255688/100550869-eff96600-324a-11eb-8594-fd49bcf60e9c.png">
 
-You can use OLS to further explore a terms subclasses in the `Tree view` tab by expanding it by clicking on the <img width="19" alt="image" src="https://user-images.githubusercontent.com/12255688/100550891-23d48b80-324b-11eb-9ac0-e0cdbc5cbf8b.png"> sign next to a term. From there you can continue to explore the hierarchy by expanding and collapsing sub-hierarchies. 
+You can use OLS to further explore a terms subclasses in the `Tree view` tab. You can expand or collapse a sub-hierarchy by clicking on the <img width="19" alt="image" src="https://user-images.githubusercontent.com/12255688/100550891-23d48b80-324b-11eb-9ac0-e0cdbc5cbf8b.png"> sign next to a term. From there you can continue to explore the hierarchy by expanding and collapsing sub-hierarchies. 
 
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/12255688/100550906-4f577600-324b-11eb-8a53-3be18ec584f4.png">
 
