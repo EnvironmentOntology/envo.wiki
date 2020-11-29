@@ -82,6 +82,9 @@ In order to keep things simple rather than explain more about BFO, the following
 
 The ENVO `environmental material` hierarchy contains classes representing materials found within environmental systems. Examples of `material entity` classes include: `soil`, `sea water`, and `snow`.  
 
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100554961-943cd600-3266-11eb-9e12-8ddc9da38a38.png">
+
+
 ### Astronomical body part
 
 The ENVO `astronomical body part` hierarchy contains classes which represent parts of a planet (such as Earth). Examples of `astronomical body part` classes include: `plain`, `lake`, and `volcano`. 
