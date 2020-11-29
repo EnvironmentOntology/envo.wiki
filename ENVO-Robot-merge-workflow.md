@@ -4,6 +4,14 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
 [Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-collaborators)
 
+* [Create an issue ](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#1-create-an-issue)
+
+* [Create a template google sheet](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#2-create-a-template-google-sheet)
+
+* [Prepare new terms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#3-prepare-new-terms)
+
+  * [Basics about Robot templates](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#basics-about-robot-templates)
+
 [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-ontology-engineers)
 
 # Steps for collaborators
