@@ -2,52 +2,52 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
 # Table of Contents
 
-## [Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-collaborators-1) 
+## [Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#steps-for-collaborators-1) 
 
-* [Create an issue](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#1-create-an-issue)
+* [Create an issue](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#1-create-an-issue)
 
-* [Create a template google sheet](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#2-create-a-template-google-sheet)
+* [Create a template google sheet](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#2-create-a-template-google-sheet)
 
-* [Prepare new terms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#3-prepare-new-terms)
+* [Prepare new terms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#3-prepare-new-terms)
 
-  * [Basics about Robot templates](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#basics-about-robot-templates)
+  * [Basics about Robot templates](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#basics-about-robot-templates)
 
-  * [Formulating definitions](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#formulating-definitions)
+  * [Formulating definitions](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#formulating-definitions)
 
-  * [Parent classes](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#parent-classes)
+  * [Parent classes](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#parent-classes)
 
-  * [Synonyms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#synonyms)
+  * [Synonyms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#synonyms)
 
-  * [Citations](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#citations) 
+  * [Citations](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#citations) 
 
-  * [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#columns-with-multiple-entries)
+  * [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries)
 
-  * [Adding to existing terms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#adding-to-existing-terms)
+  * [Adding to existing terms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#adding-to-existing-terms)
 
-  * [Creation date](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#creation-date)
+  * [Creation date](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#creation-date)
 
-  * [Created by](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#created-by)
+  * [Created by](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#created-by)
 
 
-## [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-ontology-engineers-1)
+## [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#steps-for-ontology-engineers-1)
 
-* [Setup](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#1-setup)
+* [Setup](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#1-setup)
 
-* [Download the google sheet](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#2-download-the-google-sheet)
+* [Download the google sheet](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#2-download-the-google-sheet)
 
-* [Create a new branch](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#3-create-a-new-branch)
+* [Create a new branch](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#3-create-a-new-branch)
 
-* [Save as csv](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#4-save-as-csv)
+* [Save as csv](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#4-save-as-csv)
 
-* [Compile the robot template](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#5-compile-the-robot-template)
+* [Compile the robot template](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#5-compile-the-robot-template)
 
-* [Run robot merge](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#6-run-robot-merge)
+* [Run robot merge](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#6-run-robot-merge)
 
-* [Fix definition and comment database_cross_references](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#7-fix-definition-and-comment-database_cross_references)
+* [Fix definition and comment database_cross_references](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#7-fix-definition-and-comment-database_cross_references)
 
-* [Create a Pull Request](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#8-create-a-pull-request)
+* [Create a Pull Request](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#8-create-a-pull-request)
 
-* [Additional Notes](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#additional-notes)
+* [Additional Notes](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#additional-notes)
 
 
 
