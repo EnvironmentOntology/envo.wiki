@@ -83,11 +83,11 @@ When submitting a batch of new term requests it is very helpful to the ontology 
 
 ### Basics about Robot templates
 
-Robot templates are structured as follows, the first row contains `headers`, these are human-readable labels that are not complied by robot. These can be renamed as needed. The second row contains the `templates` which must contain strings formatted as specified in the [template documentation](https://robot.obolibrary.org/template). Please do not change these. All subsequent rows are for the addition of new terms or the modification of existing ones. In order for a term to be compiled it must have an `ID` (see the `ontology ID` column). 
+Robot templates are structured as follows, the first row contains `headers`, these are human-readable labels that are not complied by robot. These can be renamed as needed. The second row contains the `templates` which must contain strings formatted as specified in the [template documentation](https://robot.obolibrary.org/template). Please do not change these. All subsequent rows are for the addition of new terms or the modification of existing ones. 
 
 ### Ontology IDs
 
-In the `Ontology ID` column, use `curie` style ENVO ID's e.g., `ENVO:01000903` that are in an appropriate ID range. New collaborators can request to have their own range ID ranged added within the [envo-idranges.owl](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/envo-idranges.owl) file. Double check that IDs used are either new and in a approved range, or correspond to existing classes to which you intend to add new properties. 
+In order for a term to be compiled it must have an entry in the `ontology ID` column. IDs must start with `ENVO:` and be followed by eight digits which is refereed to as the `curie` formatting style) e.g., `ENVO:01000903`. The ID must be within an appropriate numeric ID range. New collaborators can request to have their own range ID ranged added within the [envo-idranges.owl](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/envo-idranges.owl) file. Double check that IDs used are either new and in a approved range, or correspond to existing classes to which you intend to add new properties. 
 
 ### Term labels
 
