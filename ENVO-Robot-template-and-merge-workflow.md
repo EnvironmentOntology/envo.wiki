@@ -91,7 +91,7 @@ In order for a term (a row in the spreadsheet) to be recognized by robot and com
 
 ### Term labels
 
-In the `label` column, put the primary labels for new terms, e.g., `marsh` or `water ice`. ENVO follows lower case name conventions for the most part with exceptions for proper nouns, e.g., `Taylor column` or `WMO blizzard`. 
+In the `label` column, put the primary labels for new terms, e.g., `marsh` or `water ice`. ENVO follows lower case name conventions, with exceptions for proper nouns, e.g., `Taylor column` or `WMO blizzard`. 
 
 ### Parent classes
 
