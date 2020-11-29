@@ -1,37 +1,37 @@
 In order to encourage domain experts, data curators or other collaborators wanting to work with us to more efficiently add material to ENVO, we have created the following **robot template and merge** workflow. This workflow involves using a shared [google sheet](https://docs.google.com/spreadsheets/d/1K5GWxpSF2s397FMjdb9nGicC8xl10Xd1-M3-4fOnCts/edit?usp=sharing) as the input for a [Robot template](https://robot.obolibrary.org/template) in which ontologists and domain experts can collaboratively edit and revise a batch of new term requests prior to merging them into the ontology. This workflow could be modified for use in other OBO ontologies. 
 
-## Table of Contents
+# Table of Contents
 
 [Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-collaborators)
 
 [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-ontology-engineers)
 
-## Steps for collaborators
+# Steps for collaborators
 
 
-### 1. Create an issue 
+## 1. Create an issue 
 
 If you are interested in submitting a batch of term requests, create a new [ENVO github issue](github.com/environmentontology/envo/issues). In the issue description, thoroughly document the scope and motivation for the new terms including references to appropriate literature or other materials. 
 
-### 2. Create a template google sheet
+## 2. Create a template google sheet
 
 
 Copy or save the contents of this [ENVO template google sheet](https://docs.google.com/spreadsheets/d/1K5GWxpSF2s397FMjdb9nGicC8xl10Xd1-M3-4fOnCts/edit?usp=sharing) as a **new google sheet**. Make sure to name, as well as share it. Giving appropriate permissions to all necessary parties. Also make sure to add the link to the new template google sheet in the github issue.
 
-### 3. Prepare new terms
+## 3. Prepare new terms
 
 Although many factors are considered when building ontologies, having preprepared vocabularies can help expedite the process. As such we ask our collaborators to help us by doing the preliminary task of writing out community-accepted `term labels`, `parent classes`, `definitions`, `comments`, `synonyms` as well as `citations` to scholarly research, existing controlled vocabularies or other references.
 
-**Basics about Robot templates:** 
+### Basics about Robot templates
 
 Robot templates are structured such that the first row are `headers`, these are human-readable labels that are not complied. The second row contains the `templates` which must contain strings formatted as specified in the [template documentation](https://robot.obolibrary.org/template). All subsequent rows are `data` (terms). In order for a term (or row with additions to an existing term) to be compiled it must have an `ID` (see the `ontology ID` column). Use `curie` style ENVO ID's e.g., `ENVO:01000903` that are in an appropriate ID range. New collaborators can request to have their own range ID ranged added within the [envo-idranges.owl](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/envo-idranges.owl) file. Double check that IDs used are either new and in a approved range, or are existing class to which you intend to add new properties. 
 
 
-**Formulating definitions:** 
+### Formulating definitions
 
 Where possible we encourage our collaborators to help us incorporate their term requests by attempting a first pass a simple definition following a genus-differentia structure. An important part of the work of an ontologist is to determine basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. The genus being the parent term, and the differentia that which makes it different (or more specific than) it's parent. For example in ENVO, example we define [land ice mass](http://purl.obolibrary.org/obo/ENVO_01001547) as `An ice mass which has formed over land.`. Doing this exercise helps both to forulate a concise and simple definition as well as determine the appropriate super class. In cases where there are multiple differentiating factors, they can be written out as a list, for example: `A blizzard which has 1) winds of 35 miles per hour (approximately 56 kilometers per hour), 2) lasts for a period of at least three hours, and 3) occurs in extremely cold temperatures.` For more information about writing ontology definitions please see [this blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/) written by Dr. Chris Mungall.
 
-**Parent classes:** 
+### Parent classes
 
 If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition). You can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate super classes. 
 
@@ -40,32 +40,32 @@ If known, add a `parent class` relationship (determined while formulating a genu
 
 If you are not sure just leave this blank or make a comment about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column, e.g., `fog` or `ice fog`.
 
-**Synonyms:** 
+### Synonyms
 
 Note that the template contains four types of synonyms: `exact synonym`, `broad synonym`, `narrow synonym`, `related synonym`. These follow SKOS syle (broader or narrow) conventions. Use `exact synonym` for interchangable term lables, for example `seawater` and `sea water`. Use `broad synonym` when a synonym might reffer to more than just the term of interest, for example the term `acid rainfall` has `acid rain` as a broad synonym because `acid rain` might refer to more than just the raining process. When a synonym refers to someting more specific than the class label use `narrow synonym`, for example `road` has narrow synonym `highway`. If you unsure about a synonym being broader or narrower then use `related synonym`.
 
-**Citations:** 
+### Citations
 
 Note that there are columns for `definition cross reference` and `comment cross reference`, use these to put links to citations. Please do so by adding `def~` or `com~` before the link to a citation e.g., `def~http://glossary.ametsoc.org/wiki/Main_Page`.
 
 
 
-**Columns with multiple entries:**
+### Columns with multiple entries
 
 Any columns with `SPLIT=|` at the end of the string in template row allow for multiple `|` delimited inputs each of which is compiled separately. For example a row with the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` with the value `boulbie|buran|purga` will produce three separate synonym annotation properties: 
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
 
 
-**Adding to existing terms:**
+### Adding to existing terms
 
 When adding new content to existing terms don't add anything to the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a comment in the google drive showing what the label is. The same goes for other properties you don't intend to modify. Note that having multiple `definitions` will break the build process. 
 
-**Creation date:**
+### Creation date
 
 To fill out the `creation date` column you can copy paste the output from [isotimestamp.com](https://www.isotimestamp.com/)
 
-**Created by:**
+### Created by
 
 In order to micro-credit collaborators and terms editors, ENVO includes annotation properties reference [ORCIDs](https://orcid.org/). To fill out the `created by` column, put a `|` delimited list of the ORCIDs of everyone contributing to the term development. For example: 
 
@@ -74,7 +74,7 @@ https://orcid.org/0000-0003-4808-4736|http://orcid.org/0000-0002-4366-3088|http:
 ```
 
 
-## Steps for ontology engineers
+# Steps for ontology engineers
 
 
 ### 1. Setup
