@@ -95,24 +95,24 @@ In the `label` column, put the primary labels for new terms, e.g., `marsh` or `w
 
 ### Parent classes
 
-If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition, see definition section below). You can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate super classes. 
+If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition, see definition section below). You can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate parent classes. 
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
 
 
-For example if you were adding a new class `ice fog`, you'd add the parent class `fog`. If you are not sure about what the `parent class` should be, just leave it blank or make a google sheet comment in the `parent class` column about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column. 
+For example if you were adding a new class `ice fog`, you'd add the `parent class` `fog`. If you are not sure about what the `parent class` should be, just leave it blank or make a google sheet comment in the `parent class` column about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column. 
 
 ### Definitions
 
-An important part of the work of an ontologist is to determine basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. Where possible we encourage our collaborators to help us incorporate their term requests by formulating a first pass at a simple definition following this structure. The genus refers the parent term, and the differentia is that which makes a term different (or more specific than) its parent. 
+An important part of the work of an ontologist is to determine basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. Where possible we encourage our collaborators to help us incorporate their term requests by formulating a first pass at a simple definition following this structure. The genus refers the parent term, and the differentia is that which makes a term different (or more specific) than its parent. 
 
 For example in ENVO, example we define [land ice mass](http://purl.obolibrary.org/obo/ENVO_01001547) as:
 
 > An ice mass which has formed over land.
 
-Doing this exercise helps both to formulate a concise and simple definition as well as determine the appropriate super class. In cases where there are multiple differentiating factors, they can be written out as a list, for example:
+Doing this exercise helps both to formulate a concise and simple definition as well as determine the appropriate parent class. In cases where there are multiple differentiating factors, they can be written out as a list, for example:
 
-> A blizzard which has 1) winds of 35 miles per hour (approximately 56 kilometers per hour), 2) lasts for a period of at least three hours, and 3) occurs in extremely cold temperatures.` 
+> A blizzard which has 1) winds of 35 miles per hour (approximately 56 kilometers per hour), 2) lasts for a period of at least three hours, and 3) occurs in extremely cold temperatures. 
 
 For more information about writing ontology definitions please see [this blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/) written by Dr. Chris Mungall.
 
@@ -122,13 +122,13 @@ In the `comment` column add any supporting information which is relevant to the 
 
 ### Citations
 
-To link newly defined terms to scholarly or other references, please use the `definition cross reference` and `comment cross reference`, to link citations for each respectively. Please do so by adding `def~` or `com~` before the link to a citation e.g., `def~http://glossary.ametsoc.org/wiki/Main_Page`.
+To link newly defined terms to scholarly or other references, please use the `definition cross reference` and `comment cross reference`, respectively. Please do so by adding `def~` or `com~` before the link to a citation e.g., `def~http://glossary.ametsoc.org/wiki/Main_Page`.
 
-It is possible to add multiple references to the comment or definition, see the [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries) section for more details. 
+It is possible to add multiple references in a row of the `comment` or `definition` columns, see the [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries) section for more details. 
 
 ### Editors notes
 
-The `editors note` column serves as a place for ontology developers to make notes about how to better engineer the term or for future developments. This can be ignored by standard users. 
+The `editors note` column serves as a place for ontology developers to make notes about how to better engineer the term or for future developments. For the most part this can be ignored by standard users. If you want to replace an existing terms definition please make a note here in the `editors note` column that a new definition was added. 
 
 ### Synonyms
 
