@@ -6,11 +6,11 @@ Large ontologies such as ENVO can be difficult to understand or navigate upon fi
 
 # Viewing ENVO
 
-### Browse ENVO on the web
+## Browse ENVO on the web
 
 The simplest way to browse ENVO is through the [Ontology Lookup Service envo browser](https://www.ebi.ac.uk/ols/ontologies/envo).
 
-### Browse ENVO in protégé
+## Browse ENVO in protégé
 
 A more advanced way to browse ENVO, which enables users to view and drill down on the entire file at once is to download [protégé](https://protege.stanford.edu/). Once installed click `File`, then `Open from URL...` 
 
@@ -31,10 +31,15 @@ The top level classes can be a little confusing to follow so see the X section a
 <img width="695" alt="image" src="https://user-images.githubusercontent.com/12255688/100549657-372f2900-3242-11eb-9cc2-228298c6916b.png">
 
 
-ENVO's classes are all found under the `continuant` (objects that are don't change over time, e.g., a wine glass) and `occurrent` (objects which unfold overtime, e.g., a glass blowing process). 
+# ENVO Hierarchies 
+
+### Top level classes
+
+ENVO's classes are all found under the `continuant` and `occurrent` hierarchies. Continuants are classes that don't change over time, e.g., a wine glass. Occurrents are classes which unfold overtime, e.g., a glass blowing process. 
 
 <img width="208" alt="image" src="https://user-images.githubusercontent.com/12255688/100549457-0b5f7380-3241-11eb-9498-2569745e9ffd.png">
- 
 
-# ENVO Hierarchies 
+
+
+
 
