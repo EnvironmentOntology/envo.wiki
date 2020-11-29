@@ -227,6 +227,7 @@ robot template --template modules/temporary_robot_template.csv -i envo-edit.owl 
 ```
 
 This will create a new file `modules/temporary_robot_template.owl` you can examine it with protege to make sure it is as expected. Note that although this module imports terms used in axioms (such as superclasses), it only "knows" about labels of terms which have been defined in the template. For example here the template will only display `ENVO_01000903` not `blizzard`. Once merged this will no longer be an issue. 
+
 <img width="159" alt="image" src="https://user-images.githubusercontent.com/12255688/100476863-b262d480-30b4-11eb-8f9e-2bccd2b0370a.png">
 
 
