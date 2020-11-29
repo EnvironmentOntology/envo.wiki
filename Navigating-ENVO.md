@@ -60,7 +60,7 @@ Next click on the `Entities` tab.
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100549279-04843100-3240-11eb-8a01-856f9edf9e67.png">
 
-You can click on the small triangles <img width="21" alt="image" src="https://user-images.githubusercontent.com/12255688/100549315-444b1880-3240-11eb-9e96-5687b72b6204.png"> next to terms in order to expand them and see what's below. 
+You can click on the small triangles <img width="21" alt="image" src="https://user-images.githubusercontent.com/12255688/100549315-444b1880-3240-11eb-9e96-5687b72b6204.png"> next to terms in order to expand or collapse them to show or hide their subclasses. 
 
 The top level classes can be a little confusing to follow so see the [ENVO Hierarchies](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#envo-hierarchies-1) section about where to navigate to in order to get started. At any time in protégé you can search for classes by name or ID, by typing `control` and `f` on windows or `command` and `f` on a mac. This will bring up a search box in which you can type into.
 
