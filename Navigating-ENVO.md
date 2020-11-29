@@ -116,7 +116,7 @@ The ENVO `environmental system process` hierarchy contains classes representing 
 
 ## Physical object quality 
 
-The ENVO `physical object quality` hierarchy contains classes which represent characteristics or attributes of physical material. An example of a quality is the `red` color that we perceive when looking at this Red Delicious apple. 
+The ENVO `physical object quality` hierarchy contains classes which represent characteristics or attributes of physical materials. An example of a quality is the `red` color that we perceive when looking at this Red Delicious apple. 
 
 <img width="100" alt="image" src="https://user-images.githubusercontent.com/12255688/100554703-74a4ae00-3264-11eb-9d8e-6bf95d2fe7e6.png">
 
