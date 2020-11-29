@@ -34,7 +34,7 @@ The simplest way to browse ENVO is through the [Ontology Lookup Service (OLS) en
 
 <img width="650" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
 
-Next you can navigate to a term such as `rock`:
+Clicking on a term such as `rock` you'll get the following:
 
 <img width="500" alt="image" src="https://user-images.githubusercontent.com/12255688/100550869-eff96600-324a-11eb-8594-fd49bcf60e9c.png">
 
