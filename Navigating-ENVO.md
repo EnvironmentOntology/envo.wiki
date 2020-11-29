@@ -28,7 +28,7 @@ You can click on the small triangles <img width="21" alt="image" src="https://us
 
 The top level classes can be a little confusing to follow so see the X section about where to navigate to in order to get started. At any time in protégé you can search for classes by name or ID, by typing `control` and `f` on windows or `command` and `f` on a mac. This will bring up a search box in which you can type into.
 
-<img width="695" alt="image" src="https://user-images.githubusercontent.com/12255688/100549657-372f2900-3242-11eb-9cc2-228298c6916b.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100549657-372f2900-3242-11eb-9cc2-228298c6916b.png">
 
 
 # ENVO Hierarchies 
