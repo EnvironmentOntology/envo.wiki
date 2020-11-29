@@ -10,7 +10,21 @@ Large ontologies such as ENVO can be difficult to understand or navigate upon fi
 
 ## [ENVO Hierarchies](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#envo-hierarchies-1)
 
-[Top level classes](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#top-level-classes)
+* [Top level classes](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#top-level-classes)
+
+* [Material entity](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#material-entity)
+
+  * [Environmental material](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#environmental-material)
+
+  * [Astronomical body part](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#astronomical-body-part)
+
+  * [biome](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#biome)
+
+* [environmental system process](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#environmental-system-process)
+
+* [Quality](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#quality)
+
+* [Site](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#site)
 
 
 ***
@@ -66,7 +80,6 @@ There are quite a few details about how BFO represents and divides up various co
 ### biome
 
 ## environmental system process
-
 
 ## Quality 
 
