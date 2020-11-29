@@ -69,21 +69,40 @@ Although many factors are considered when building ontologies, having preprepare
 
 ### Basics about Robot templates
 
-Robot templates are structured such that the first row are `headers`, these are human-readable labels that are not complied. The second row contains the `templates` which must contain strings formatted as specified in the [template documentation](https://robot.obolibrary.org/template). All subsequent rows are `data` (terms). In order for a term (or row with additions to an existing term) to be compiled it must have an `ID` (see the `ontology ID` column). Use `curie` style ENVO ID's e.g., `ENVO:01000903` that are in an appropriate ID range. New collaborators can request to have their own range ID ranged added within the [envo-idranges.owl](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/envo-idranges.owl) file. Double check that IDs used are either new and in a approved range, or are existing class to which you intend to add new properties. 
+Robot templates are structured such that the first row are `headers`, these are human-readable labels that are not complied. The second row contains the `templates` which must contain strings formatted as specified in the [template documentation](https://robot.obolibrary.org/template). All subsequent rows are called `data`, aka terms. In order for a term (or row with additions to an existing term) to be compiled it must have an `ID` (see the `ontology ID` column). 
 
+### Ontology IDs
 
-### Formulating definitions
+In the `Ontology ID` column, use `curie` style ENVO ID's e.g., `ENVO:01000903` that are in an appropriate ID range. New collaborators can request to have their own range ID ranged added within the [envo-idranges.owl](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/envo-idranges.owl) file. Double check that IDs used are either new and in a approved range, or correspond to existing classes to which you intend to add new properties. 
 
-Where possible we encourage our collaborators to help us incorporate their term requests by attempting a first pass a simple definition following a genus-differentia structure. An important part of the work of an ontologist is to determine basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. The genus being the parent term, and the differentia that which makes it different (or more specific than) it's parent. For example in ENVO, example we define [land ice mass](http://purl.obolibrary.org/obo/ENVO_01001547) as `An ice mass which has formed over land.`. Doing this exercise helps both to forulate a concise and simple definition as well as determine the appropriate super class. In cases where there are multiple differentiating factors, they can be written out as a list, for example: `A blizzard which has 1) winds of 35 miles per hour (approximately 56 kilometers per hour), 2) lasts for a period of at least three hours, and 3) occurs in extremely cold temperatures.` For more information about writing ontology definitions please see [this blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/) written by Dr. Chris Mungall.
+### Term labels
+
+In the `label` column, put the primary labels for new terms, e.g., `marsh` or `water ice`. ENVO follows lower case name conventions for the most part with exceptions for proper nouns, e.g., `Taylor column` or `WMO blizzard`. 
 
 ### Parent classes
 
-If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition). You can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate super classes. 
+If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition, see definition section below). You can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate super classes. 
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
 
 
 If you are not sure just leave this blank or make a comment about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column, e.g., `fog` or `ice fog`.
+
+
+### Definitions
+
+An important part of the work of an ontologist is to determine basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. Where possible we encourage our collaborators to help us incorporate their term requests by formulating a first pass at a simple definition following this structure. The genus refers the parent term, and the differentia is that which makes a term different (or more specific than) its parent. 
+
+For example in ENVO, example we define [land ice mass](http://purl.obolibrary.org/obo/ENVO_01001547) as:
+
+> An ice mass which has formed over land.
+
+Doing this exercise helps both to formulate a concise and simple definition as well as determine the appropriate super class. In cases where there are multiple differentiating factors, they can be written out as a list, for example:
+
+> A blizzard which has 1) winds of 35 miles per hour (approximately 56 kilometers per hour), 2) lasts for a period of at least three hours, and 3) occurs in extremely cold temperatures.` 
+
+For more information about writing ontology definitions please see [this blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/) written by Dr. Chris Mungall.
+
 
 ### Synonyms
 
