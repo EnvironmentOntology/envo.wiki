@@ -104,7 +104,7 @@ For example if you were adding a new class `ice fog`, you'd add the `parent clas
 
 ### Definitions
 
-An important part of the work of an ontologist is to determine basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. Where possible we encourage our collaborators to help us incorporate their term requests by formulating a first pass at a simple definition following this structure. The genus refers the parent term, and the differentia is that which makes a term different (or more specific) than its parent. 
+An important part of the work of an ontologist is to determine basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. The genus refers the parent term, and the differentia is that which makes a term different (or more specific) than its parent. Where possible we encourage our collaborators to help us incorporate their term requests by formulating a first pass at a simple definition following this structure.
 
 For example in ENVO, example we define [land ice mass](http://purl.obolibrary.org/obo/ENVO_01001547) as:
 
