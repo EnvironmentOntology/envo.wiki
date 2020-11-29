@@ -18,7 +18,7 @@ Large ontologies such as ENVO can be difficult to understand or navigate upon fi
 
 [Environmental system process](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#environmental-system-process)
 
-[Quality](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#quality)
+[Physical object quality](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#physical-object-quality)
 
 [Site](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#site)
 
