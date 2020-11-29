@@ -122,6 +122,6 @@ Examples of ENVO `physical object quality` classes include: `porosity of soil`, 
 
 ## Site
 
-The ENVO: `` hierarchy contains classes which 
+The ENVO: `site` hierarchy contains classes which refer to spatial areas or regions.  Examples of `` classes include: `protected area`, `desert oasis` and `archeological site`.
 
-Examples of `` classes include: ``, ``, and ``. 
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100555526-1e3a6e00-326a-11eb-88a6-e6e99ab08f3b.png">
