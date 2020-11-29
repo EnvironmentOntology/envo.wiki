@@ -86,9 +86,9 @@ In order to keep things simple rather than explain more about BFO, the following
 
 ### Astronomical body part
 
-### biome
+### Biome
 
-## environmental system process
+## Environmental system process
 
 ## Quality 
 
