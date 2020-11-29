@@ -128,7 +128,7 @@ It is possible to add multiple references in a row of the `comment` or `definiti
 
 ### Editors notes
 
-The `editors note` column serves as a place for ontology developers to make notes about how to better engineer the term or for future developments. For the most part this can be ignored by standard users. If you want to replace an existing terms definition please make a note here in the `editors note` column that a new definition was added. 
+The `editors note` column serves as a place for ontology developers to make notes about how to better engineer the term or discuss future developments. For the most part this can be ignored by common users, however, if you want to replace an existing terms definition please make a note here in the `editors note` column that a new definition was added. 
 
 ### Synonyms
 
