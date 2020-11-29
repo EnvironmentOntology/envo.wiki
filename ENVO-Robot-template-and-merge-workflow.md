@@ -110,6 +110,8 @@ In the `comment` column add any supporting information which is relevant to the 
 
 Note that there are columns for `definition cross reference` and `comment cross reference`, use these to put links to citations. Please do so by adding `def~` or `com~` before the link to a citation e.g., `def~http://glossary.ametsoc.org/wiki/Main_Page`.
 
+It is possible to add multiple references to the comment or definition, see the [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries) section for more details. 
+
 ### Editors notes
 
 The `editors note` column serves as a place for ontology developers to make notes about how to better engineer the term or for future developments. This can be ignored by standard users. 
@@ -151,6 +153,12 @@ https://orcid.org/0000-0003-4808-4736|http://orcid.org/0000-0002-4366-3088|http:
 Any columns with `SPLIT=|` at the end of the string in template (second row) allow for multiple `|` delimited inputs each of which is compiled separately. For example adding `boulbie|buran|purga` within the `narrow synonym` column, which has the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` will produce three separate synonym annotation properties: 
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
+
+When adding multiple citation entries to a definition or comment please make sure to put `def~` or `com~` before each new entry for example:
+
+```
+def~https://www.ec.gc.ca/meteo-weather/|def~http://www.bom.gov.au/lam/glossary/|def~http://glossary.ametsoc.org/wiki/Main_Page|def~http://www.physicalgeography.net/glossary.html
+``` 
 
 
 ### Adding to existing terms
