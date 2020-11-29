@@ -86,6 +86,9 @@ The ENVO `environmental material` hierarchy contains classes representing materi
 
 The ENVO `astronomical body part` hierarchy contains classes which represent parts of a planet (such as Earth). Examples of `astronomical body part` classes include: `plain`, `lake`, and `volcano`. 
 
+![image](https://user-images.githubusercontent.com/12255688/100554812-44a9da80-3265-11eb-802e-309974e54cdc.png)
+
+
 ### Biome
 
 The ENVO `biome` hierarchy classes represent ecosystems to which resident ecological communities have evolved adaptations. Examples of `biome` classes include: `polar biome`, `marine pelagic biome`, and `tropical savanna biome`.  
