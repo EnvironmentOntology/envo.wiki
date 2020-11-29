@@ -12,21 +12,35 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
   * [Basics about Robot templates](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#basics-about-robot-templates)
 
-  * [Formulating definitions](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#formulating-definitions)
+  * [Ontology IDs](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#ontology-ids)
+
+  * [Term labels](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#term-labels)
 
   * [Parent classes](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#parent-classes)
 
-  * [Synonyms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#synonyms)
+  * [Definitions](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#definitions)
+
+  * [Comments](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#comments)
 
   * [Citations](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#citations) 
 
-  * [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries)
+  * [Editors notes](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#editors-notes)
 
-  * [Adding to existing terms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#adding-to-existing-terms)
+  * [Synonyms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#synonyms)
+
+  * [Subsets](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#subsets)
+
+  * [Cross references](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#cross-references)
+
+  * [Axioms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#axioms)
 
   * [Creation date](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#creation-date)
 
   * [Created by](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#created-by)
+
+  * [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries)
+
+  * [Adding to existing terms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#adding-to-existing-terms)
 
 
 ## [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#steps-for-ontology-engineers-1)
@@ -65,11 +79,11 @@ Copy or save the contents of this [ENVO template google sheet](https://docs.goog
 
 ## 3. Prepare new terms
 
-Although many factors are considered when building ontologies, having preprepared vocabularies can help expedite the process. As such we ask our collaborators to help us by doing the preliminary task of writing out community-accepted `term labels`, `parent classes`, `definitions`, `comments`, `synonyms` as well as `citations` to scholarly research, existing controlled vocabularies or other references.
+When submitting a batch of new term requests it is very helpful to the ontology developers if our term-submitting collaborators can do some of the preliminary work by writing out information such as `term labels`, `parent classes`, `definitions`, `comments`, `synonyms` and `citations`. The [template google sheet](https://docs.google.com/spreadsheets/d/1K5GWxpSF2s397FMjdb9nGicC8xl10Xd1-M3-4fOnCts/edit?usp=sharing) contains columns for these as well as other information. The remaining sections explain how and what to add when filling out a new template sheet. 
 
 ### Basics about Robot templates
 
-Robot templates are structured such that the first row are `headers`, these are human-readable labels that are not complied. The second row contains the `templates` which must contain strings formatted as specified in the [template documentation](https://robot.obolibrary.org/template). All subsequent rows are called `data`, aka terms. In order for a term (or row with additions to an existing term) to be compiled it must have an `ID` (see the `ontology ID` column). 
+Robot templates are structured as follows, the first row contains `headers`, these are human-readable labels that are not complied by robot. These can be renamed as needed. The second row contains the `templates` which must contain strings formatted as specified in the [template documentation](https://robot.obolibrary.org/template). Please do not change these. All subsequent rows are for the addition of new terms or the modification of existing ones. In order for a term to be compiled it must have an `ID` (see the `ontology ID` column). 
 
 ### Ontology IDs
 
@@ -108,7 +122,7 @@ In the `comment` column add any supporting information which is relevant to the 
 
 ### Citations
 
-Note that there are columns for `definition cross reference` and `comment cross reference`, use these to put links to citations. Please do so by adding `def~` or `com~` before the link to a citation e.g., `def~http://glossary.ametsoc.org/wiki/Main_Page`.
+To link newly defined terms to scholarly or other references, please use the `definition cross reference` and `comment cross reference`, to link citations for each respectively. Please do so by adding `def~` or `com~` before the link to a citation e.g., `def~http://glossary.ametsoc.org/wiki/Main_Page`.
 
 It is possible to add multiple references to the comment or definition, see the [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries) section for more details. 
 
