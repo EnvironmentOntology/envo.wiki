@@ -141,7 +141,7 @@ The `in subset` column is a place to specify if a term should belong within a na
 
 ### Cross references
 
-The `general cross reference` column provides a generic way to link to other resources such as mappings to other vocabularies. If a project leveraging this workflow is mapping ENVO terms to another resource, e.g. the Semantic Web for Earth and Environment Technology Ontology (SWEET)then you could create a new `cross reference` column for that specific resource. Although you can name the column anything you'd like in the header row (first row), the template (2nd row) must be `AI oboInOwl:hasDbXref SPLIT=|`. Note that the `definition cross reference` and `comment cross reference` columns use the same `oboInOwl:hasDbXref`, those however are intended to serve as citation references for a terms definition and comment respectively. 
+The `general cross reference` column provides a generic way to link to other resources such as mappings to other vocabularies. If a project leveraging this workflow is mapping ENVO terms to another resource, e.g. the Semantic Web for Earth and Environment Technology Ontology (SWEET), you could create a new `cross reference` column for that specific resource. Although you can name the column anything you'd like in the header row (first row), the template (2nd row) must be `AI oboInOwl:hasDbXref SPLIT=|`. Note that the `definition cross reference` and `comment cross reference` columns use the same `oboInOwl:hasDbXref`, those however are intended to serve as citation references for a terms definition and comment respectively. 
 
 ### Axioms
 
