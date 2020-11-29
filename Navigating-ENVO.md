@@ -93,6 +93,9 @@ The ENVO `astronomical body part` hierarchy contains classes which represent par
 
 The ENVO `biome` hierarchy classes represent ecosystems to which resident ecological communities have evolved adaptations. Examples of `biome` classes include: `polar biome`, `marine pelagic biome`, and `tropical savanna biome`.  
 
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/12255688/100554899-15e03400-3266-11eb-9dbf-e8d84ff80c82.png">
+
+
 For more generic `system` classes which do not account for ecological adaptations to a given set of conditions see the ENVO `ecosystem`, and `environmental system` hierarchies. Note that those classes are all under the `system` hierarchy. 
 
 <img width="211" alt="image" src="https://user-images.githubusercontent.com/12255688/100554395-50e06880-3262-11eb-9d51-cf4ab2a0b05d.png">
@@ -109,7 +112,7 @@ The ENVO `physical object quality` hierarchy contains classes which represent ch
 
 <img width="100" alt="image" src="https://user-images.githubusercontent.com/12255688/100554703-74a4ae00-3264-11eb-9d8e-6bf95d2fe7e6.png">
 
-Examples of `physical object quality` classes include: `porosity`, `temperature of air`, and `concentration of phosphate in liquid water`. 
+Examples of ENVO `physical object quality` classes include: `porosity of soil`, `temperature of air`, and `concentration of phosphate in liquid water`. 
 
 ## Site
 
