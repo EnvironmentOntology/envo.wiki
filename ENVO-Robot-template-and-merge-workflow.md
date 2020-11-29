@@ -136,7 +136,7 @@ Note that the template contains four types of synonyms: `exact synonym`, `broad 
 
 ### Subsets
 
-The `in subset` column is a place to specify if a term should belong within a named `subset`, a small extract of the overall ontology pertinent to a specific user community, e.g. `envoPolar`. For more information about subsets see our [subsets wiki page](https://github.com/EnvironmentOntology/envo/wiki/Subsets).
+The `in subset` column is a place to specify if a term should belong within a named `subset`, a small extract of the overall ontology pertinent to a specific user community, e.g. `envoPolar`. For more information see our [subsets wiki page](https://github.com/EnvironmentOntology/envo/wiki/Subsets).
 
 
 ### Cross references
