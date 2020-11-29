@@ -6,7 +6,11 @@ Large ontologies such as ENVO can be difficult to understand or navigate upon fi
 
 # Viewing ENVO
 
+### Browse ENVO on the web
+
 The simplest way to browse ENVO is through the [Ontology Lookup Service envo browser](https://www.ebi.ac.uk/ols/ontologies/envo).
+
+### Browse ENVO in protégé
 
 A more advanced way to browse ENVO, which enables users to view and drill down on the entire file at once is to download [protégé](https://protege.stanford.edu/). Once installed click `File`, then `Open from URL...` 
 
@@ -16,10 +20,21 @@ Then in the URI box paste in `http://purl.obolibrary.org/obo/envo.owl`, and clic
 
 <img width="594" alt="image" src="https://user-images.githubusercontent.com/12255688/100549236-d69eec80-323f-11eb-9e59-d9e94f3869a9.png">
 
-Next click on the `Entities` tab. You can click on the small triangles <img width="21" alt="image" src="https://user-images.githubusercontent.com/12255688/100549315-444b1880-3240-11eb-9e96-5687b72b6204.png"> next to terms in order to expand them and see what's below. 
+Next click on the `Entities` tab. 
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/12255688/100549279-04843100-3240-11eb-8a01-856f9edf9e67.png">
 
+You can click on the small triangles <img width="21" alt="image" src="https://user-images.githubusercontent.com/12255688/100549315-444b1880-3240-11eb-9e96-5687b72b6204.png"> next to terms in order to expand them and see what's below. 
+
+The top level classes can be a little confusing to follow so see the X section about where to navigate to in order to get started. At any time in protégé you can search for classes by name or ID, by typing `control` and `f` on windows or `command` and `f` on a mac. This will bring up a search box in which you can type into.
+
+<img width="695" alt="image" src="https://user-images.githubusercontent.com/12255688/100549657-372f2900-3242-11eb-9cc2-228298c6916b.png">
+
+
+ENVO's classes are all found under the `continuant` (objects that are don't change over time, e.g., a wine glass) and `occurrent` (objects which unfold overtime, e.g., a glass blowing process). 
+
+<img width="208" alt="image" src="https://user-images.githubusercontent.com/12255688/100549457-0b5f7380-3241-11eb-9498-2569745e9ffd.png">
+ 
 
 # ENVO Hierarchies 
 
