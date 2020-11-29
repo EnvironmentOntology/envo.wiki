@@ -2,9 +2,9 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
 # Table of Contents
 
-## [Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-collaborators)
+## [Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-collaborators-1) 
 
-* [Create an issue ](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#1-create-an-issue)
+* [Create an issue](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#1-create-an-issue)
 
 * [Create a template google sheet](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#2-create-a-template-google-sheet)
 
@@ -29,7 +29,27 @@ In order to encourage domain experts, data curators or other collaborators wanti
   * [Created by](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#created-by)
 
 
-## [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-ontology-engineers)
+## [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-ontology-engineers-1)
+
+* [Setup](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#1-setup)
+
+* [Download the google sheet](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#2-download-the-google-sheet)
+
+* [Create a new branch](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#3-create-a-new-branch)
+
+* [Save as csv](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#4-save-as-csv)
+
+* [Compile the robot template](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#5-compile-the-robot-template)
+
+* [Run robot merge](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#6-run-robot-merge)
+
+* [Fix definition and comment database_cross_references](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#7-fix-definition-and-comment-database_cross_references)
+
+* [Create a Pull Request](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#8-create-a-pull-request)
+
+* [Additional Notes](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#additional-notes)
+
+
 
 # Steps for collaborators
 
@@ -97,6 +117,9 @@ In order to micro-credit collaborators and terms editors, ENVO includes annotati
 ```
 https://orcid.org/0000-0003-4808-4736|http://orcid.org/0000-0002-4366-3088|http://orcid.org/0000-0002-3410-4655|https://orcid.org/0000-0003-0632-7576|https://orcid.org/0000-0002-0337-8610|https://orcid.org/0000-0002-2282-7215
 ```
+
+
+***
 
 
 # Steps for ontology engineers
@@ -184,7 +207,7 @@ A reasonable practice would be to make one commit message per term changed e.g.,
 Once the previous steps completed you can run `git push`. Note that github on the command line will ask you to set origin master the first time to configure how to push correctly. After pushing a new branch return to the ENVO github page where it will ask you to create a pull request based on a recent branch. 
 
 
-### Additional Notes:
+### Additional Notes
 
 **Keeping the branch up to date**
 
