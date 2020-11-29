@@ -12,6 +12,23 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
   * [Basics about Robot templates](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#basics-about-robot-templates)
 
+  * [Formulating definitions](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#formulating-definitions)
+
+  * [Parent classes](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#parent-classes)
+
+  * [Synonyms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#synonyms)
+
+  * [Citations](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#citations) 
+
+  * [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#columns-with-multiple-entries)
+
+  * [Adding to existing terms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#adding-to-existing-terms)
+
+  * [Creation date](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#creation-date)
+
+  * [Created by](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#created-by)
+
+
 [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-ontology-engineers)
 
 # Steps for collaborators
