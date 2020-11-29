@@ -16,9 +16,9 @@ Large ontologies such as ENVO can be difficult to understand or navigate upon fi
 
   * [Astronomical body part](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#astronomical-body-part)
 
-  * [biome](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#biome)
+  * [Biome](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#biome)
 
-* [environmental system process](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#environmental-system-process)
+* [Environmental system process](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#environmental-system-process)
 
 * [Quality](https://github.com/EnvironmentOntology/envo/wiki/Navigating-ENVO#quality)
 
