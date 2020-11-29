@@ -88,7 +88,9 @@ The ENVO `astronomical body part` hierarchy contains classes which represent par
 
 ### Biome
 
-The ENVO `biome` hierarchy classes represent ecosystems to which resident ecological communities have evolved adaptations. Examples of `biome` classes include: `polar biome`, `marine pelagic biome`, and `tropical savanna biome`.  For more generic `system` classes which do not account for ecological adaptations to a given set of conditions see the ENVO `ecosystem`, and `environmental system` hierarchies. Note that those classes are all under the `system` hierarchy. 
+The ENVO `biome` hierarchy classes represent ecosystems to which resident ecological communities have evolved adaptations. Examples of `biome` classes include: `polar biome`, `marine pelagic biome`, and `tropical savanna biome`.  
+
+For more generic `system` classes which do not account for ecological adaptations to a given set of conditions see the ENVO `ecosystem`, and `environmental system` hierarchies. Note that those classes are all under the `system` hierarchy. 
 
 <img width="211" alt="image" src="https://user-images.githubusercontent.com/12255688/100554395-50e06880-3262-11eb-9d51-cf4ab2a0b05d.png">
 
@@ -96,15 +98,15 @@ The ENVO `biome` hierarchy classes represent ecosystems to which resident ecolog
 
 ## Environmental system process
 
-The ENVO: `` hierarchy contains classes which 
+The ENVO `environmental system process` hierarchy contains classes representing processes which occur within environmental systems. Examples of `environmental system process` classes include: `erosion`, `ocean acidification`, and `lightning strike`. 
 
-Examples of `` classes include: ``, ``, and ``. 
+## Physical object quality 
 
-## Quality 
+The ENVO `physical object quality` hierarchy contains classes which represent characteristics or attributes of physical material. An example of a quality is the `red` color that we perceive when looking at this Red Delicious apple. 
 
-The ENVO: `` hierarchy contains classes which 
+<img width="100" alt="image" src="https://user-images.githubusercontent.com/12255688/100554703-74a4ae00-3264-11eb-9d8e-6bf95d2fe7e6.png">
 
-Examples of `` classes include: ``, ``, and ``. 
+Examples of `physical object quality` classes include: `porosity`, `temperature of air`, and `concentration of phosphate in liquid water`. 
 
 ## Site
 
