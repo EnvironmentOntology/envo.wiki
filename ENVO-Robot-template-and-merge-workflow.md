@@ -177,7 +177,7 @@ def~https://www.ec.gc.ca/meteo-weather/|def~http://www.bom.gov.au/lam/glossary/|
 
 ### Adding to existing terms
 
-It is possible to add onto existing terms using this workflow. However, when doing so, make sure not to retype any existing information that you do not intend to modify. For example **do not** type the existing label into the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a google sheet comment in the slot showing what the label is. If you are requesting to change an existing terms definition, add the new one in the `definition` columand and also add a comment in the `editors note` column saying that you'd like to update the existing definition. For ontology engineers, note that having multiple `definitions` will break the build process so make sure to only have one per term when the pull request is submitted. 
+It is possible to add onto existing terms using this workflow. When doing so, however, make sure not to retype any existing information that you do not intend to modify. For example **do not** type the existing label into the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a google sheet comment in the slot showing what the label is. If you are requesting to change an existing terms definition, add the new one in the `definition` columand and also add a comment in the `editors note` column saying that you'd like to update the existing definition. For ontology engineers, note that having multiple `definitions` will break the build process so make sure to only have one per term when the pull request is submitted. 
 
 
 
