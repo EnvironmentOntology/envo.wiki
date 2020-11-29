@@ -12,9 +12,9 @@ The simplest way to browse ENVO is through the [Ontology Lookup Service envo bro
 
 ## Browse ENVO in protégé
 
-A more advanced way to browse ENVO, which enables users to view and drill down on the entire file at once is to download [protégé](https://protege.stanford.edu/). Once installed click `File`, then `Open from URL...` 
+A more advanced way to browse ENVO, which enables users to view and drill down on the entire file at once is to download [protégé](https://protege.stanford.edu/). Once installed click `File`, then `Open from URL...`.
 
-<img width="365" alt="image" src="https://user-images.githubusercontent.com/12255688/100549212-98093200-323f-11eb-9357-c91e7e5551d4.png">
+<img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100549212-98093200-323f-11eb-9357-c91e7e5551d4.png">
 
 Then in the URI box paste in `http://purl.obolibrary.org/obo/envo.owl`, and click `OK`.
 
