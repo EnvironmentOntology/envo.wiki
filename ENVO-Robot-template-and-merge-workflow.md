@@ -150,7 +150,7 @@ https://orcid.org/0000-0003-4808-4736|http://orcid.org/0000-0002-4366-3088|http:
 
 ### Columns with multiple entries
 
-Any columns with `SPLIT=|` at the end of the string in template (second row) allow for multiple `|` delimited inputs each of which is compiled separately. For example adding `boulbie|buran|purga` within the `narrow synonym` column, which has the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` will produce three separate synonym annotation properties: 
+Any columns with `SPLIT=|` at the end of the string in template (second row) allow for multiple `|` delimited inputs each of which is compiled separately. For example adding `boulbie|buran|purga` within the `narrow synonym` column, which has the template `AL oboInOwl:hasNarrowSynonym@en SPLIT=|` will produce three separate narrow synonym annotation properties: 
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
 
