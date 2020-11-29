@@ -151,7 +151,7 @@ Examples of properties commonly used in ENVO axioms include: `composed primarily
 
 ### Creation date
 
-To fill out the `creation date` column you can copy paste the output from [isotimestamp.com](https://www.isotimestamp.com/)
+To fill out the `creation date` column you can copy paste the output from [isotimestamp.com](https://www.isotimestamp.com/).
 
 ### Created by
 
