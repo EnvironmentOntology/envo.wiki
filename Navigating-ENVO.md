@@ -82,21 +82,21 @@ In order to keep things simple rather than explain more about BFO, the following
 
 The ENVO `environmental material` hierarchy contains classes representing materials found within environmental systems. Examples of `material entity` classes include: `soil`, `sea water`, and `snow`.  
 
-<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100554961-943cd600-3266-11eb-9e12-8ddc9da38a38.png">
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/12255688/100554961-943cd600-3266-11eb-9e12-8ddc9da38a38.png">
 
 
 ### Astronomical body part
 
 The ENVO `astronomical body part` hierarchy contains classes which represent parts of a planet (such as Earth). Examples of `astronomical body part` classes include: `plain`, `lake`, and `volcano`. 
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/12255688/100554835-95213800-3265-11eb-8702-8e20a057844d.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100554835-95213800-3265-11eb-8702-8e20a057844d.png">
 
 
 ### Biome
 
 The ENVO `biome` hierarchy classes represent ecosystems to which resident ecological communities have evolved adaptations. Examples of `biome` classes include: `polar biome`, `marine pelagic biome`, and `tropical savanna biome`.  
 
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/12255688/100554899-15e03400-3266-11eb-9dbf-e8d84ff80c82.png">
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/12255688/100554899-15e03400-3266-11eb-9dbf-e8d84ff80c82.png">
 
 
 For more generic `system` classes which do not account for ecological adaptations to a given set of conditions see the ENVO `ecosystem`, and `environmental system` hierarchies. Note that those classes are all under the `system` hierarchy. 
@@ -108,6 +108,9 @@ For more generic `system` classes which do not account for ecological adaptation
 ## Environmental system process
 
 The ENVO `environmental system process` hierarchy contains classes representing processes which occur within environmental systems. Examples of `environmental system process` classes include: `erosion`, `ocean acidification`, and `lightning strike`. 
+
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100555042-17f6c280-3267-11eb-9588-050a1bf80d26.png">
+
 
 ## Physical object quality 
 
