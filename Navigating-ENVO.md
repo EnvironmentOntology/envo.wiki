@@ -59,11 +59,15 @@ There are quite a few details about how BFO represents and divides up various co
 
 ## Material entity
 
+### Environmental material
 
-## Process
+### Astronomical body part
+
+### biome
+
+## environmental system process
 
 
 ## Quality 
-
 
 ## Site
