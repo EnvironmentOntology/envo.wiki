@@ -32,7 +32,7 @@ Large ontologies such as ENVO can be difficult to understand or navigate upon fi
 
 The simplest way to browse ENVO is through the [Ontology Lookup Service (OLS) envo browser](https://www.ebi.ac.uk/ols/ontologies/envo). In the OLS web browser you can search for terms by their labels (or identifiers). For example, typing in `rock`, one would see the following:
 
-<img width="550" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
+<img width="650" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
 
 Next you can navigate to a term such as `rock`:
 
