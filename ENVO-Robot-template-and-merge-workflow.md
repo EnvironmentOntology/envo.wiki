@@ -118,7 +118,7 @@ For more information about writing ontology definitions please see [this blog po
 
 ### Comments
 
-In the `comment` column add any supporting information which is relevant to the term but not essential for it's definition. As described in the above [blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/), any information which gets cut out while trying to write a concise genus-differentia style definition can be put into the comment. 
+In the `comment` column add any supporting information which is relevant to the term but not essential for its definition. As described in the above [blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/), any information which gets cut out while trying to write a concise genus-differentia style definition can be put into the comment. 
 
 ### Citations
 
