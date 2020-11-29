@@ -86,8 +86,7 @@ If known, add a `parent class` relationship (determined while formulating a genu
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
 
 
-If you are not sure just leave this blank or make a google sheet comment in the `parent class` column about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column, e.g., `fog` or `ice fog`.
-
+For example if you were adding a new class `ice fog`, you'd add the parent class `fog`. If you are not sure about what the `parent class` should be, just leave it blank or make a google sheet comment in the `parent class` column about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column. 
 
 ### Definitions
 
@@ -103,16 +102,30 @@ Doing this exercise helps both to formulate a concise and simple definition as w
 
 For more information about writing ontology definitions please see [this blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/) written by Dr. Chris Mungall.
 
+### Comments
 
-### Synonyms
-
-Note that the template contains four types of synonyms: `exact synonym`, `broad synonym`, `narrow synonym`, `related synonym`. These follow SKOS syle (broader or narrow) conventions. Use `exact synonym` for interchangable term lables, for example `seawater` and `sea water`. Use `broad synonym` when a synonym might reffer to more than just the term of interest, for example the term `acid rainfall` has `acid rain` as a broad synonym because `acid rain` might refer to more than just the raining process. When a synonym refers to someting more specific than the class label use `narrow synonym`, for example `road` has narrow synonym `highway`. If you unsure about a synonym being broader or narrower then use `related synonym`.
+In the `comment` column add any supporting information which is relevant to the term but not essential for it's definition. As described in the above [blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/), any information which gets cut out while trying to write a concise genus-differentia style definition can be put into the comment. 
 
 ### Citations
 
 Note that there are columns for `definition cross reference` and `comment cross reference`, use these to put links to citations. Please do so by adding `def~` or `com~` before the link to a citation e.g., `def~http://glossary.ametsoc.org/wiki/Main_Page`.
 
+### Editors notes
 
+The `editors note` column serves as a place for ontology developers to make notes about how to better engineer the term or for future developments. This can be ignored by standard users. 
+
+### Synonyms
+
+Note that the template contains four types of synonyms: `exact synonym`, `broad synonym`, `narrow synonym`, `related synonym`. These follow SKOS style (broader or narrow) conventions. Use `exact synonym` for interchangeable term labels, for example `seawater` and `sea water`. Use `broad synonym` when a synonym might refer to more than just the term of interest, for example the term `acid rainfall` has `acid rain` as a broad synonym because `acid rain` might refer to more than just the process of acid rainfall. When a synonym refers to something more specific than the class label use `narrow synonym`, for example `road` has narrow synonym `highway`. If you unsure about a synonym being broader or narrower then use `related synonym`.
+
+### Subsets
+
+The `in subset` column is a place to specify if a term should belong within a named `subset`, a small extract of the overall ontology pertinent to a specific user community, e.g. `envoPolar`. For more information about subsets see our [Subsets wiki page](https://github.com/EnvironmentOntology/envo/wiki/Subsets).
+
+
+### Cross references
+
+The `general cross reference` column provides a generic way to link to other resources such as mappings to other vocabularies. If a project leveraging this workflow is mapping ENVO terms to another resource, (e.g. the Semantic Web for Earth and Environment Technology Ontology (SWEET)), the ontology engineers can create a new `cross reference` column for that specific resource. Note that the `definition cross reference` and `comment cross reference` columns use the same `oboInOwl:hasDbXref`, those however are inteneded to serve as citation references for a terms defintion and comment respectively. 
 
 ### Columns with multiple entries
 
