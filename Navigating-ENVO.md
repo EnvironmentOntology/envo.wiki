@@ -22,7 +22,7 @@ Then in the URI box paste in `http://purl.obolibrary.org/obo/envo.owl`, and clic
 
 Next click on the `Entities` tab. 
 
-<img width="600" alt="image" src="https://user-images.githubusercontent.com/12255688/100549279-04843100-3240-11eb-8a01-856f9edf9e67.png">
+<img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100549279-04843100-3240-11eb-8a01-856f9edf9e67.png">
 
 You can click on the small triangles <img width="21" alt="image" src="https://user-images.githubusercontent.com/12255688/100549315-444b1880-3240-11eb-9e96-5687b72b6204.png"> next to terms in order to expand them and see what's below. 
 
