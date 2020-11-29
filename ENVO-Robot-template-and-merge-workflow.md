@@ -266,7 +266,7 @@ A reasonable practice would be to make one commit message per term changed e.g.,
 
 ### 8. Create a Pull Request
 
-Once the previous steps completed you can run `git push`. Note that github on the command line will ask you to set origin master the first time to configure how to push correctly. After pushing a new branch return to the ENVO github page where it will ask you to create a pull request based on a recent branch. 
+Once the previous steps are completed you can run `git push`. Note that github on the command line will ask you to set origin master the first time to configure how to push correctly. After pushing a new branch return to the ENVO github page where it will ask you to create a pull request based on the recently pushed branch. 
 
 
 ### Additional Notes
