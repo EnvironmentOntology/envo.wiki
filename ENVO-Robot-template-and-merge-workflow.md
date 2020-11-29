@@ -86,7 +86,7 @@ If known, add a `parent class` relationship (determined while formulating a genu
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
 
 
-If you are not sure just leave this blank or make a comment about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column, e.g., `fog` or `ice fog`.
+If you are not sure just leave this blank or make a google sheet comment in the `parent class` column about what you think might be appropriate. You can simply type or copy paste the label of an existing term into the `parent class` column, e.g., `fog` or `ice fog`.
 
 
 ### Definitions
