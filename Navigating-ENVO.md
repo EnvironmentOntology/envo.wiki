@@ -35,7 +35,7 @@ The top level classes can be a little confusing to follow so see the X section a
 
 ### Top level classes
 
-ENVO's classes are all found under the `continuant` and `occurrent` hierarchies. Continuants are classes that don't change over time, e.g., a wine glass. Occurrents are classes which unfold overtime, e.g., a glass blowing process. 
+ENVO's classes are all found under the `continuant` and `occurrent` hierarchies. `Continuants` are classes that don't change over time, e.g., a wine glass. `Occurrents` are classes which unfold overtime, e.g., a glass blowing process. 
 
 <img width="150" alt="image" src="https://user-images.githubusercontent.com/12255688/100549928-3b5c4600-3244-11eb-9919-299a5209ff04.png">
 
