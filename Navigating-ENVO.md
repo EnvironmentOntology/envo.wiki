@@ -32,7 +32,19 @@ Large ontologies such as ENVO can be difficult to understand or navigate upon fi
 
 ## View ENVO on the web
 
-The simplest way to browse ENVO is through the [Ontology Lookup Service envo browser](https://www.ebi.ac.uk/ols/ontologies/envo).
+The simplest way to browse ENVO is through the [Ontology Lookup Service (OLS) envo browser](https://www.ebi.ac.uk/ols/ontologies/envo). In the OLS web browser you can search for terms by their labels (or identifiers). For example, typing in `rock`, one would see the following:
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
+
+Next you can navigate to a term such as `rock`:
+
+<img width="650" alt="image" src="https://user-images.githubusercontent.com/12255688/100550869-eff96600-324a-11eb-8594-fd49bcf60e9c.png">
+
+You can use OLS to further explore a terms subclasses in the `Tree view` tab by expanding it by clicking on the <img width="19" alt="image" src="https://user-images.githubusercontent.com/12255688/100550891-23d48b80-324b-11eb-9ac0-e0cdbc5cbf8b.png"> sign next to a term. From there you can continue to explore the hierarchy by expanding and collapsing sub-hierarchies. 
+
+<img width="219" alt="image" src="https://user-images.githubusercontent.com/12255688/100550906-4f577600-324b-11eb-8a53-3be18ec584f4.png">
+
+
 
 ## View ENVO in protégé
 
