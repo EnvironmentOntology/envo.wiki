@@ -2,7 +2,7 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
 # Table of Contents
 
-[Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-collaborators)
+## [Steps for collaborators](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-collaborators)
 
 * [Create an issue ](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#1-create-an-issue)
 
@@ -29,7 +29,7 @@ In order to encourage domain experts, data curators or other collaborators wanti
   * [Created by](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#created-by)
 
 
-[Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-ontology-engineers)
+## [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-merge-workflow#steps-for-ontology-engineers)
 
 # Steps for collaborators
 
