@@ -95,7 +95,7 @@ In the `label` column, put the primary labels for new terms, e.g., `marsh` or `w
 
 ### Parent classes
 
-If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition, see definition section below). You can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate parent classes. 
+If known, add a `parent class` relationship (determined while formulating a genus-differentia style definition, see definition section below). You can browse ENVO from [here](https://www.ebi.ac.uk/ols/ontologies/envo) in order to discover appropriate parent classes. See this (upcoming) post about navigating ENVO.
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/12255688/100492959-1959ab00-3100-11eb-87a2-a53454297d16.png">
 
