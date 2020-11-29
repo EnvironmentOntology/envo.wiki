@@ -124,7 +124,7 @@ In the `comment` column add any supporting information which is relevant to the 
 
 To link newly defined terms to scholarly or other references, please use the `definition cross reference` and `comment cross reference`, respectively. Please do so by adding `def~` or `com~` before the link to a citation e.g., `def~http://glossary.ametsoc.org/wiki/Main_Page`.
 
-It is possible to add multiple references in a row of the `comment` or `definition` columns, see the [Columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries) section for more details. 
+It is possible to add multiple references in a row of the `comment` or `definition` columns, see the [columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries) section for more details. 
 
 ### Editors notes
 
