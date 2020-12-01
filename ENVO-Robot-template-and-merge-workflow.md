@@ -128,11 +128,11 @@ In the `comment` column add any supporting information which is relevant to the 
 
 ### Citations
 
-To link newly defined terms to scholarly or other references, please use the `definition cross reference` and `comment cross reference`, columns respectively. Note that these fields expect URLs e.g.,  `http://glossary.ametsoc.org/wiki/Main_Page`. If a reference is not a url for example a book ISBN number, then add a comment in the editors note mentioning that particular reference (naming it) is not a url. This way the engineers will know to change the field from an IRI to a string. 
+To link newly defined terms to scholarly or other references, please use the `definition cross reference` and `comment cross reference`, columns respectively. Note that these fields expect URLs e.g.,  `http://glossary.ametsoc.org/wiki/Main_Page`. If a reference is not a URL e.g., a book ISBN number, then add a comment in the editors note mentioning that particular reference (naming it) is not a URL. This way the engineers will know to change the field from an URL to a string. 
 
 It is possible to add multiple references in a row of the `comment` or `definition` columns, see the [columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries) section for more details. 
 
-Note the `definition cross reference` and `comment cross reference` columns won't add add onto an existing term which already has a definition. If you wish to add references to an existing term's definition or comment you can either 1) Add editors notes saying to add the following references onto the definition or comment, or 2) copy the exiting comment or definition and add the new reference(s) in the `definition cross reference` and or `comment cross reference` columns, making an editors note explaining about what was done. 
+Note the `definition cross reference` and `comment cross reference` columns won't add add onto an existing term which already has a definition or comment. If you wish to add references to an existing term's definition or comment you can either 1) Add editors notes saying to add the following references onto the definition or comment, or 2) copy the exiting comment or definition and add the new reference(s) in the `definition cross reference` and or `comment cross reference` columns, making an editors note explaining about what was done. Use option 1 if the existing definition or comment already has `definition cross reference` annotations on it. 
 
 ### Editors notes
 
