@@ -130,7 +130,11 @@ In the `comment` column add any supporting information which is relevant to the 
 
 To link newly defined terms to scholarly or other references, please use the `definition cross reference` and `comment cross reference`, columns respectively. Note that these fields expect URLs e.g.,  `http://glossary.ametsoc.org/wiki/Main_Page`. If a reference is not a URL e.g., a book ISBN number, then add a comment in the editors note mentioning that particular reference (naming it) is not a URL. This way the engineers will know to change the field from an URL to a string. 
 
-It is possible to add multiple references into the `definition cross reference` or `comment cross reference` columns, see the [columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries) section for more details. 
+It is possible and encouraged to add multiple references into the `definition cross reference` or `comment cross reference` columns you can do so by typing all the references in a single cell delimited by a `|` character and not spaces, For example:
+
+```
+https://www.ec.gc.ca/meteo-weather/|http://www.bom.gov.au/lam/glossary/|http://glossary.ametsoc.org/wiki/Main_Page|http://www.physicalgeography.net/glossary.html
+``` 
 
 Note that when adding definition or comment references to an existing ENVO term which already has a definition or comment, you won't be able to use the `definition cross reference` and `comment cross reference` columns alone. You can either 1) add an editors note saying to add the following references onto the definition or comment, or 2) copy the exiting comment or definition into the google sheets `comment` or `definition` columns and add the new reference(s) in the `definition cross reference` and or `comment cross reference` columns, making an editors note explaining about what was done. Use option 1 if the existing definition or comment already has `definition cross reference` annotations on it within ENVO. 
 
@@ -176,11 +180,6 @@ Any columns with `SPLIT=|` at the end of the string in the template (second) row
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
 
-This is encouraged in the `definition cross reference` and `comment cross reference` columns, where you can (and if possible should) link to multiple references for a new comment or definition. For example:
-
-```
-https://www.ec.gc.ca/meteo-weather/|http://www.bom.gov.au/lam/glossary/|http://glossary.ametsoc.org/wiki/Main_Page|http://www.physicalgeography.net/glossary.html
-``` 
 
 
 ### Adding to existing terms
