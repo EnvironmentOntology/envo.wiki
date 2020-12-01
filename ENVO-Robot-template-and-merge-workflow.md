@@ -132,7 +132,7 @@ To link newly defined terms to scholarly or other references, please use the `de
 
 It is possible to add multiple references into the `definition cross reference` or `comment cross reference` columns, see the [columns with multiple entries](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#columns-with-multiple-entries) section for more details. 
 
-Note that when adding definition or comment references to an existing ENVO term which already has a definition or comment, you won't be able to use the `definition cross reference` and `comment cross reference` columns alone. You can either 1) Add an editors note saying to add the following references onto the definition or comment, or 2) copy the exiting comment or definition and add the new reference(s) in the `definition cross reference` and or `comment cross reference` columns, making an editors note explaining about what was done. Use option 1 if the existing definition or comment already has `definition cross reference` annotations on it. 
+Note that when adding definition or comment references to an existing ENVO term which already has a definition or comment, you won't be able to use the `definition cross reference` and `comment cross reference` columns alone. You can either 1) Add an editors note saying to add the following references onto the definition or comment, or 2) copy the exiting comment or definition into the google sheets `comment` or `definition` columns and add the new reference(s) in the `definition cross reference` and or `comment cross reference` columns, making an editors note explaining about what was done. Use option 1 if the existing definition or comment already has `definition cross reference` annotations on it. 
 
 ### Editors notes
 
