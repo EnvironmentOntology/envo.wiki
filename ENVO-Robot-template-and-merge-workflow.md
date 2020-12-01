@@ -57,7 +57,7 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
 * [Run robot merge](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#6-run-robot-merge)
 
-* [Manually address issues in editors note](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#7-fix-definition-and-comment-database_cross_references)
+* [Manually address issues in editors note](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#7-manually-address-issues-in-editors-note)
 
 * [Create a Pull Request](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#8-create-a-pull-request)
 
