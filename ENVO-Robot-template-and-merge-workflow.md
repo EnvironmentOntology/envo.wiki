@@ -57,7 +57,7 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
 * [Run robot merge](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#6-run-robot-merge)
 
-* [Fix definition and comment database_cross_references](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#7-fix-definition-and-comment-database_cross_references)
+* [Manually address issues in editors note](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#7-fix-definition-and-comment-database_cross_references)
 
 * [Create a Pull Request](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#8-create-a-pull-request)
 
@@ -254,20 +254,11 @@ git commit envo-edit.owl -m 'Run robot merge to add template terms to edit file'
 ```
 
 
-### 7. Fix definition and comment database_cross_references
+### 7. Manually address issues in editors note
 
-In a series of subsequent manual commits in protege, make sure to move all the `database_cross_reference` annotations for definitions and comments as annotation properties to the appropriate annotation properties, and remove the temporary references. 
+In a series of subsequent manual commits in protege, make sure to address all possible comments made in the editors note. Examples may include adding `database_cross_reference` annotations to existing definitions or comments, changing `database_cross_reference` from IRIs to strings (for books), or removing duplicated definitions or comments. 
 
-For example change:
-
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100480267-cc091980-30be-11eb-94ab-f0441bd75e8c.png">
-
-
-to the following manually in protege. 
-
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100484772-b2220380-30cb-11eb-99d6-63ac4935934c.png">
-
-A reasonable practice would be to make one commit message per term changed e.g., `git commit envo-edit.owl -m 'Fix dbxref for blizzard'`. Make sure to save the `database_cross_references` as IRIs:
+A reasonable practice would be to make one commit message per term changed e.g., `git commit envo-edit.owl -m 'Fix dbxref for blizzard'`. Make sure to save manually added `database_cross_references` as IRIs (when appropriate):
 
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/12255688/100481767-2ad09200-30c3-11eb-91c6-53e1cd2e0cb6.png">
 
