@@ -176,7 +176,7 @@ Any columns with `SPLIT=|` at the end of the string in the template (second) row
 
 <img width="200" alt="image" src="https://user-images.githubusercontent.com/12255688/100488568-008bce00-30dd-11eb-8c83-45324df24f0f.png">
 
-This is encouraged in the `definition cross reference` and `comment cross reference` columns, where you can (and if possible should) link to multiple references for a new comment. For example:
+This is encouraged in the `definition cross reference` and `comment cross reference` columns, where you can (and if possible should) link to multiple references for a new comment or definition. For example:
 
 ```
 https://www.ec.gc.ca/meteo-weather/|http://www.bom.gov.au/lam/glossary/|http://glossary.ametsoc.org/wiki/Main_Page|http://www.physicalgeography.net/glossary.html
