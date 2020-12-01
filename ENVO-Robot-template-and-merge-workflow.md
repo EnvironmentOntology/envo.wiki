@@ -130,7 +130,7 @@ In the `comment` column add any supporting information which is relevant to the 
 
 To link newly defined terms to scholarly or other references, please use the `definition cross reference` and `comment cross reference`, columns respectively. Note that these fields expect URLs e.g.,  `http://glossary.ametsoc.org/wiki/Main_Page`. If a reference is not a URL e.g., a book ISBN number, then add a comment in the editors note mentioning that particular reference (naming it) is not a URL. This way the engineers will know to change the field from an URL to a string. 
 
-It is possible and encouraged to add multiple references into the `definition cross reference` or `comment cross reference` columns. You can do so by typing all the references in a single cell delimited by a `|` character and not spaces, for example:
+It is possible and encouraged to add multiple references into the `definition cross reference` or `comment cross reference` columns. You can do so by typing all the references in a single cell delimited by a `|` character without spaces, for example:
 
 ```
 https://www.ec.gc.ca/meteo-weather/|http://www.bom.gov.au/lam/glossary/|http://glossary.ametsoc.org/wiki/Main_Page|http://www.physicalgeography.net/glossary.html
