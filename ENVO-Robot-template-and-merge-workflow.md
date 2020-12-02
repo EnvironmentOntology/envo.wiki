@@ -140,7 +140,7 @@ Note that when adding definition or comment references to an existing ENVO term 
 
 ### Editors notes
 
-The `editors note` column serves as a place for ontology developers to make notes about how to better engineer the term or discuss future developments. For the most part this can be ignored by common users, however, if you want to replace an existing terms definition please make a note here in the `editors note` column that a new definition was added. If one of the references provided was not a URL then please also note it here. 
+The `editors note` column serves as a place for ontology developers to make notes about how to better engineer the term or discuss future developments. For the most part this can be ignored, however, if you want to replace an existing terms definition please make a note here in the `editors note` column that a new definition was added. If one of the references provided was not a URL then please also note it here. 
 
 ### Synonyms
 
