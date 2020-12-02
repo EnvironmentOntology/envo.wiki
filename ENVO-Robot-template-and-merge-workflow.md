@@ -281,14 +281,14 @@ git merge origin/master
 
 **Adding class expressions with a robot template:**
 
-Note that when adding other subclass and equivalence axiom class expressions if there is more than a single term, the class expression will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. This can be prototyped in protege's `class expression editor` to make sure the axiom will compile correctly. Note that this stage of the workflow does **not** reason over the class express to check for mistakes. Proceed with caution when adding object property class expressions via robot templates. These will, however, be checked during the Pull Request's travis build. Also note that the template won't complile if a class expression contains a term not referenced in `envo-edit.owl`. Ontologists may need to import terms as needed. 
+Note that when adding other subclass and equivalence axiom class expressions if there is more than a single term, the class expression will need to be wrapped in parenthesis. For example, in the `subclass axiom` column we can add: `('composed primarily of' some 'water ice')`. This can be prototyped in protege's `class expression editor` to make sure the axiom will compile correctly. Note that this stage of the workflow does **not** reason over the class expression to check for mistakes. Proceed with caution when adding object property class expressions via robot templates. These will, however, be checked during the Pull Request's travis build. Also note that the template won't compile if a class expression contains a term not referenced in `envo-edit.owl`. Ontologists may need to import terms as needed. 
 
 <img width="300" alt="image" src="https://user-images.githubusercontent.com/12255688/100489107-5ada5e00-30e0-11eb-88f2-bb81ba1efc11.png">
 
 
 **Reversing mistakes:**
 
-If at any time you make a mistake after having committed you can always revert the branch back to a previous correct commit with a command like: `git revert --no-commit a206a333d507a6071bb93622163353fe4a46097c..HEAD` Run `git log` to fit the hash id for the commit to revert back to. 
+If after committing, you realize that you've made a mistake you can always revert the branch back to a previous correct commit with a command like: `git revert --no-commit a206a333d507a6071bb93622163353fe4a46097c..HEAD` Run `git log` to find the hash id for the commit to revert back to. 
 
 **Multiple definitions:**
 
