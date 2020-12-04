@@ -42,6 +42,9 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
   * [Adding to existing terms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#adding-to-existing-terms)
 
+  * [Example robot template](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#example-robot-template)
+
+
 
 ## [Steps for ontology engineers](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#steps-for-ontology-engineers-1)
 
@@ -185,6 +188,18 @@ Any columns with `SPLIT=|` at the end of the string in the template (second) row
 ### Adding to existing terms
 
 It is possible to add onto existing terms using this workflow. When doing so, however, make sure not to retype any existing information that you do not intend to modify. For example **do not** type the existing label into the `label` column. Doing so will create a duplicate of the label which will need to be deleted later. Instead, put a google sheet comment in the slot showing what the label is. If you are requesting to change an existing terms definition, add the new one in the `definition` column and also add a short message in the `editors note` column saying that you'd like to update the existing definition.
+
+### Example robot template
+
+The following is an example row of a completed template. 
+
+Ontology   ID | label | parent   class | definition | definition   cross reference | comment | comment   cross reference | editors   note | exact   synonym | broad   synonym | narrow   synonym | related   synonym | in   subset | cross   reference | subclass   axiom | creation   date | created   by
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+ENVO:03000138 | grain   of snow | ice   mass | An   ice mass which is 1) on the order of 1 milimeter or less, 2) has a white and   opaque appearance, and 3) is formed as a result of water droplets freezing   during precipitation. | https://orcid.org/0000-0003-4808-4736 | Precipitation   in the form of very small, white opaque particles of ice; the solid   equivalent of drizzle. … | https://orcid.org/0000-0003-4808-4736 | Need   to add a computable size constraint. | snow   grain |   |   | granular   snow | envoPolar |   | ('has   quality' some (opaque and white))\|('formed as result of' some 'freezing of   water into water ice')\|('participates in' some 'precipitation process') | 2020-11-18T20:22:03.870Z | https://orcid.org/0000-0003-4808-4736\|http://orcid.org/0000-0002-4366-3088\|http://orcid.org/0000-0002-3410-4655\|https://orcid.org/0000-0003-0632-7576\|https://orcid.org/0000-0002-0337-8610\|https://orcid.org/0000-0002-2282-7215
+
+
+
+
 
 
 ***
