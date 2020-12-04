@@ -191,7 +191,7 @@ It is possible to add onto existing terms using this workflow. When doing so, ho
 
 ### Example robot template
 
-The following is an example row of a completed template. 
+The following is an example row of a completed template. Note that subclass axioms can be complicated, hence we **do not** ask our collaborators to provide them only to give suggestions in English (see the [Axioms](https://github.com/EnvironmentOntology/envo/wiki/ENVO-Robot-template-and-merge-workflow#axioms) section). 
 
 Ontology   ID | label | parent   class | definition | definition   cross reference | comment | comment   cross reference | editors   note | exact   synonym | broad   synonym | narrow   synonym | related   synonym | in   subset | cross   reference | subclass   axiom | creation   date | created   by
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
