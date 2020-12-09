@@ -89,7 +89,7 @@ The ENVO `environmental material` hierarchy contains classes representing materi
 
 ### Astronomical body part
 
-The ENVO `astronomical body part` hierarchy contains classes which represent parts of a planet (such as Earth). Examples of `astronomical body part` classes include: `plain`, `lake`, and `volcano`. 
+The ENVO `astronomical body part` hierarchy contains classes which represent parts of astronomical bodies which includes planets (such as Earth), stars or moons. Examples of (Earth-centric) `astronomical body part` classes include: `plain`, `lake`, and `volcano`. 
 
 <img width="400" alt="image" src="https://user-images.githubusercontent.com/12255688/100554835-95213800-3265-11eb-8702-8e20a057844d.png">
 
