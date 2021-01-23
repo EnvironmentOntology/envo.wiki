@@ -93,7 +93,7 @@ Robot templates are structured as follows, the first row contains `headers`, the
 
 ### Ontology IDs
 
-In order for a term (a row in the spreadsheet) to be recognized by robot and compiled into owl code, it must have an entry in the `ontology ID` column. IDs must start with `ENVO:` and be followed by eight digits e.g., `ENVO:03000102`. This is refereed to as the `curie` ID formatting style. The ID must be within an appropriate numeric ID range. New collaborators can request to have their own range ID ranged added within the [envo-idranges.owl](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/envo-idranges.owl) file. Double check that IDs used are either new and in a approved range, or correspond to existing classes to which you intend to add new properties. 
+In order for a term (a row in the spreadsheet) to be recognized by robot and compiled into owl code, it must have an entry in the `ontology ID` column. IDs must start with `ENVO:` and be followed by eight digits e.g., `ENVO:03000102`. This is refereed to as the `curie` ID formatting style. The ID must be within an appropriate numeric ID range. New collaborators can request to have their own range ID ranged added within the [envo-idranges.owl](https://github.com/EnvironmentOntology/envo/blob/master/src/envo/envo-idranges.owl) file. Double check that IDs used are either new and in a approved range, or correspond to existing classes to which you intend to add new properties. If you do not yet have an ID range or only want to add a few terms you can leave this column blank for new terms and one of the main editors can fill it in. 
 
 ### Term labels
 
