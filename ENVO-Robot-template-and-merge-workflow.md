@@ -76,7 +76,7 @@ In order to encourage domain experts, data curators or other collaborators wanti
 
 ## 1. Create an issue 
 
-If you are interested in submitting a batch of term requests, create a new [ENVO github issue](github.com/environmentontology/envo/issues). In the issue description, thoroughly document the scope and motivation for the new terms including references to appropriate literature or other materials. 
+If you are interested in submitting a batch of term requests, create a new [ENVO github issue](https://github.com/environmentontology/envo/issues). In the issue description, thoroughly document the scope and motivation for the new terms including references to appropriate literature or other materials. 
 
 ## 2. Create a template google sheet
 
