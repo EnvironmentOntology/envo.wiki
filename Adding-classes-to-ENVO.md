@@ -130,7 +130,7 @@ You can alternatively do the following to just commit one file (instead of all s
 
 6) Push your branch to origin to create a pull request
 
-``git push origin issue-848``
+For example the command would be something like ``git push origin issue-848``. However you can just run `git push` and it should prompt you with the line to run. 
 
 7) On [envo pull requests page](https://github.com/environmentontology/envo/pulls):
 
