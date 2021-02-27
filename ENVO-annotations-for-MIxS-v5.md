@@ -60,7 +60,7 @@ env_medium : pond water [ENVO:00002228]|air [ENVO_00002005]
 If needed, request new terms on the [ENVO tracker](https://github.com/EnvironmentOntology/envo/issues).
 Please include a definition of the new term, citing relevant sources.
 
-# Resolving environmental context from sample processing
+# Differentiating between environmental context and sample processing
 
 At times, the sampling method used can enrich or deplete certain organisms or otherwise modify the environmental material (env_medium) in the sample. For example, a filtration net dragged through seawater to enrich organisms larger than the spaces in the net weave. 
 
