@@ -60,6 +60,20 @@ env_medium : pond water [ENVO:00002228]|air [ENVO_00002005]
 If needed, request new terms on the [ENVO tracker](https://github.com/EnvironmentOntology/envo/issues).
 Please include a definition of the new term, citing relevant sources.
 
+# Resolving environmental context from sample processing
+
+At times, the sampling method used can enrich or deplete certain organisms or otherwise modify the environmental material (env_medium) in the sample. For example, a filtration net dragged through seawater to enrich organisms larger than the spaces in the net weave. 
+
+The env_medium field is meant to capture the original material sampled, rather than what subsequently happened to that material during or after sampling.
+Please add information or links to protocols on the effects of sampling on the original material sampled, to MIxS fields such as:
+
+```
+samp_collect_device
+samp_mat_process
+size_frac
+samp_size 
+```
+
 # Notes on annotating microscale or microbial samples
 
 Many MIxS users will be working with microbial communities. We offer the following recommendations for these users:
