@@ -1,3 +1,5 @@
+🚧 ** UNDER CONSTRUCTION **🚧 
+
 # Preamble
 
 To maintain consistency and clarity of textual definitions, ENVO aligns to the [OBO Foundry & Library's sixth principle](http://obofoundry.org/principles/fp-006-textual-definitions.html). 
