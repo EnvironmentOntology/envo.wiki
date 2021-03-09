@@ -102,8 +102,10 @@ Many MIxS users will be working with microbial communities. We offer the followi
 
 # Notes on the use of other ontologies in MIxS environment fields
 
-Using existing terms from other OBO ontologies in the `env_broad_scale`, `env_local_scale`, or `env_medium` fields is advised to prevent the creation of near-duplicate hierarchies (so-called "shadow hierarchies") in ENVO. Such hierarchies would contain terms like ENVO:'liver environment' that shadow UBERON:liver - the semantic precision granted is typically outweighed by overheads of maintaining shadow hierarchies. 
+ENVO won't have every term that you need, and we wouldn't import terms from other ontologies that we already interoperate with.
+Thus, you can use terms from other [OBO ontologies](http://obofoundry.org/) in MIxS `env_broad_scale`, `env_local_scale`, or `env_medium` fields, **as long as they fit the same logic described in ""**.
 
-If high semantic precision is needed, we recommend the post-composition following patterns like:
+### Advanced usage
+If you're writing code that needs precise environmental semantics using terms from outside of ENVO, we recommend that you post-compose such semantics using patterns like:
 * 'liver ecosystem' = ecosystem [ENVO:01001110] and [determined by](http://purl.obolibrary.org/obo/RO_0002507) some liver [UBERON:0002107]
 * 'mucus material' = 'environmental material' [ENVO:00010483] and [composed primarily of](http://purl.obolibrary.org/obo/RO_0002473) some mucus [UBERON:0000912]
