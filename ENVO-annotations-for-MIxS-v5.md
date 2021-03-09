@@ -100,7 +100,7 @@ Many MIxS users will be working with microbial communities. We offer the followi
   * `env_local_scale` entries should use terms from an ontology such as [UBERON](http://obofoundry.org/ontology/uberon.html) or [PO](http://obofoundry.org/ontology/po.html) to describe the anatomical parts of the host that are most causally influential to the microbial communities sampled (e.g. skin of eyelid [UBERON:0001457] or tepal apex [PO:0025143])
   * `env_medium` should either be a term from the ENVO [environmental material](http://purl.obolibrary.org/obo/ENVO_00010483) hierarchy, or one from the anatomical ontologies relevant to the host organism.
 
-### Notes on the use of other ontologies in MIxS environment fields
+# Notes on the use of other ontologies in MIxS environment fields
 
 Using existing terms from other OBO ontologies in the `env_broad_scale`, `env_local_scale`, or `env_medium` fields is advised to prevent the creation of near-duplicate hierarchies (so-called "shadow hierarchies") in ENVO. Such hierarchies would contain terms like ENVO:'liver environment' that shadow UBERON:liver - the semantic precision granted is typically outweighed by overheads of maintaining shadow hierarchies. 
 
