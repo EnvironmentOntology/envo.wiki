@@ -1,3 +1,8 @@
+⚠️ **This page is deprecated as of 2021-03-09 **⚠️ 
+
+**We've consolidated our ENVO and MIxS guidance across each subsequent version of MIxS [here](https://github.com/EnvironmentOntology/envo/wiki/Using-ENVO-with-MIxS).**
+
+
 # General notes and guidance
 The [Minimum Information about any (x) Sequence (MIxS)](https://gensc.org/mixs/) is a checklist from the [Genomic Standards Consortium](https://gensc.org/mixs/). This checklist features three mandatory fields for environmental description using ENVO classes. 
 
