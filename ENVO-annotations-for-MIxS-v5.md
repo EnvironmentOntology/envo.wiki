@@ -103,7 +103,7 @@ Many MIxS users will be working with microbial communities. We offer the followi
 # Notes on the use of other ontologies in MIxS environment fields
 
 ENVO won't have every term that you need, and we wouldn't import terms from other ontologies that we already interoperate with.
-Thus, you can use terms from other [OBO ontologies](http://obofoundry.org/) in MIxS `env_broad_scale`, `env_local_scale`, or `env_medium` fields, **as long as they fit the same logic described in ""**.
+Thus, you can use terms from other [OBO ontologies](http://obofoundry.org/) in MIxS `env_broad_scale`, `env_local_scale`, or `env_medium` fields, **as long as they fit the same logic described in [Finding the right terms for each MIxS field](https://github.com/EnvironmentOntology/envo/wiki/ENVO-annotations-for-MIxS-v5#finding-the-right-terms-for-each-mixs-field)**.
 
 ### Advanced usage
 If you're writing code that needs precise environmental semantics using terms from outside of ENVO, we recommend that you post-compose such semantics using patterns like:
