@@ -9,7 +9,7 @@ env_broad_scale | broad-scale environmental context | In this field, report whic
 env_local_scale	| local environmental context | In this field, report the entity or entities which are in your sample or specimen’s local vicinity and which you believe have significant causal influences on your sample or specimen. | Please use terms that are present in ENVO and which are of smaller spatial grain than your entry for env_broad_scale
 env_medium | environmental medium | In this field, report which environmental material or materials (pipe separated) immediately surrounded your sample or specimen prior to sampling | Please use one or more subclasses of ENVO’s environmental material class: http://purl.obolibrary.org/obo/ENVO_00010483.
 
-# General considerations
+# Finding the right terms for each MIxS field
 
 * `env_broad_scale` should really focus on the big, contextualising environment. Was the sample from a desert or the tundra?
 * `env_local_scale` should include those environmental entities that surround your sample material and are likely to causally influence it.
