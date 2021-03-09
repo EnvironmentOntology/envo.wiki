@@ -11,8 +11,8 @@ env_medium | environmental medium | In this field, report which environmental ma
 
 # Finding the right terms for each MIxS field
 
-* `env_broad_scale` should really focus on the big, contextualising environment. Was the sample from a desert or the tundra?
-* `env_local_scale` should include those environmental entities that surround your sample material and are likely to causally influence it.
+* `env_broad_scale` should really focus on the big, contextualising environment. Was the sample from a desert or the tundra? This term should describe an environmental system or an ecosystem, not a process, material, or single object (e.g. a tree) or a group of objects (e.g. a stand of trees).
+* `env_local_scale` should include those environmental entities that surround your sample material and are likely to causally influence it. The terms used here should be countable things (e.g. a rock, a snow crystal, a cave, a hydrothermal vent.)
 * `env_material` should always refer to the materials that compose your sample or which your entity of interest are surrounded by. These should always be mass/volume nouns (e.g. a mass/volume of "soil", "water", or "tissue") and **not** terms that refer to countable entities (e.g. a "cuticle", "microbial mat", "tree").
 
 If you need to use a class from another ontology (e.g. a type of tissue material from an anatomy ontology), see "Notes on the use of other ontologies in MIxS environment fields", below.
@@ -103,7 +103,9 @@ Many MIxS users will be working with microbial communities. We offer the followi
 # Notes on the use of other ontologies in MIxS environment fields
 
 ENVO won't have every term that you need, and we wouldn't import terms from other ontologies that we already interoperate with.
-Thus, you can use terms from other [OBO ontologies](http://obofoundry.org/) in MIxS `env_broad_scale`, `env_local_scale`, or `env_medium` fields, **as long as they fit the same logic described in [Finding the right terms for each MIxS field](https://github.com/EnvironmentOntology/envo/wiki/ENVO-annotations-for-MIxS-v5#finding-the-right-terms-for-each-mixs-field)**.
+Thus, you can use terms from other [OBO ontologies](http://obofoundry.org/) (such as [PO](http://obofoundry.org/ontology/po.html) and [UBERON](http://obofoundry.org/ontology/uberon.html)) in MIxS `env_broad_scale`, `env_local_scale`, or `env_medium` fields, **as long as they fit the same logic described in [Finding the right terms for each MIxS field](https://github.com/EnvironmentOntology/envo/wiki/ENVO-annotations-for-MIxS-v5#finding-the-right-terms-for-each-mixs-field)**.
+
+However, note that some resources in the OBO catalogue are not appropriate for these MIxS fields. For example, OBO's port of the [NCBI Taxonomy](http://obofoundry.org/ontology/ncbitaxon.html) is not appropriate, as taxonomic information can and should be contained in other MIxS fields. We also do not recommend using ports of thesauri and glossaries such as the [NCIT](http://obofoundry.org/ontology/ncit.html)
 
 ### Advanced usage
 If you're writing code that needs precise environmental semantics using terms from outside of ENVO, we recommend that you post-compose such semantics using patterns like:
