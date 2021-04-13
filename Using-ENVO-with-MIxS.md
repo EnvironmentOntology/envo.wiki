@@ -68,7 +68,9 @@ env_medium : pond water [ENVO:00002228]|air [ENVO_00002005]
 ## Requesting new terms
 
 If needed, request new terms on the [ENVO tracker](https://github.com/EnvironmentOntology/envo/issues).
-Please include a definition of the new term, citing relevant sources.
+Please include a definition of the new term (see our guidance on definitions, [here](https://github.com/EnvironmentOntology/envo/wiki/Creating-good-definitions)), citing relevant sources.
+
+If you plan to add a lot of new terms, please consult [this page](https://github.com/EnvironmentOntology/envo/wiki/Adding-classes-to-ENVO).
 
 ## Differentiating between environmental context and sample processing
 
