@@ -113,9 +113,7 @@ For more information about how to browse ENVO, as well as its contents, please f
 
 ### Definitions
 
-Please thoroughly consult our [Creating good definitions](https://github.com/EnvironmentOntology/envo/wiki/Creating-good-definitions) page, paying close attention to the details described there in order to formulate definitions. 
-
-Definitions are very important to the ENVO curation team, and are useful in determining basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. The genus refers the parent term, and the differentia is that which makes a term different (or more specific) than its parent. Where possible we encourage our collaborators to help us incorporate their term requests by formulating a first pass at a simple definition following this structure.
+Please thoroughly consult our [Creating good definitions](https://github.com/EnvironmentOntology/envo/wiki/Creating-good-definitions) page, paying close attention to the details described there in order to formulate definitions. Definitions are very important to the ENVO curation team, and are useful in determining basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. The genus refers the parent term, and the differentia is that which makes a term different (or more specific) than its parent. Where possible we encourage our collaborators to help us incorporate their term requests by formulating a first pass at a simple definition following this structure.
 
 For example in ENVO, example we define [land ice mass](http://purl.obolibrary.org/obo/ENVO_01001547) as:
 
