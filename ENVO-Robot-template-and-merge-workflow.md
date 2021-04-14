@@ -113,7 +113,9 @@ For more information about how to browse ENVO, as well as its contents, please f
 
 ### Definitions
 
-An important part of the work of an ontologist is to determine basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. The genus refers the parent term, and the differentia is that which makes a term different (or more specific) than its parent. Where possible we encourage our collaborators to help us incorporate their term requests by formulating a first pass at a simple definition following this structure.
+Please thoroughly consult our [Creating good definitions](https://github.com/EnvironmentOntology/envo/wiki/Creating-good-definitions) page, paying close attention to the details described there in order to formulate definitions. 
+
+Definitions are very important to the ENVO curation team, and are useful in determining basic parent/child (superclass/subclass) relationships between concepts. When writing definitions we follow a genus-differentia structure, i.e., `An A is a B which C's`. The genus refers the parent term, and the differentia is that which makes a term different (or more specific) than its parent. Where possible we encourage our collaborators to help us incorporate their term requests by formulating a first pass at a simple definition following this structure.
 
 For example in ENVO, example we define [land ice mass](http://purl.obolibrary.org/obo/ENVO_01001547) as:
 
@@ -122,7 +124,7 @@ For example in ENVO, example we define [land ice mass](http://purl.obolibrary.or
 Doing this exercise helps both to formulate a concise and simple definition as well as determine the appropriate parent class. In cases where there are multiple differentiating factors, they can be written out as a list, for example:
 
 > A blizzard which has 1) winds of 35 miles per hour (approximately 56 kilometers per hour), 2) lasts for a period of at least three hours, and 3) occurs in extremely cold temperatures. 
-
+ 
 For more information about writing ontology definitions please see [this blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/) written by Dr. Chris Mungall.
 
 ### Comments
