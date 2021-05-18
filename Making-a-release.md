@@ -12,6 +12,8 @@ docker pull obolibrary/odkfull
 
 # Running the ENVO release
 
+**TODO** add step if needed to generate release notes @Chris should have a script for this.
+
 ## On linux/unix:
 
 From `envo/src/envo` run the following command:
