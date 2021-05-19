@@ -61,3 +61,12 @@ Fill out the required fields:
 
 **3) Release title:** If you are feeling inspired come up with a cleaver release title such as `Polar express`, or `Protected planet` otherwise simply use the date, for example `2020-06-10 release`
 
+**4 Release description:** begin with the line 
+
+```
+:warning: As always, the new terms will be available after a few days as they percolate through the ether :warning: 
+```
+
+Next, optionally add Release notes. This could involve mentioning new editors, new subests, as well descriptions of the new terms sets and their relevance to any appropriate research projects, funding agencies or other activities, e.g., UNESCO, UNEP etc. 
+
+Finally paste the output of the release artifact generating script (@Chris TODO). 
