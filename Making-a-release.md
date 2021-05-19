@@ -46,3 +46,7 @@ Double check warnings and error messages, make sure to manually fix any merge co
 Click on the [Releases](https://github.com/EnvironmentOntology/envo/releases) text on the main ENVO github page. 
 
 <img width="340" alt="image" src="https://user-images.githubusercontent.com/12255688/118802647-a9ec9900-b8a2-11eb-8432-6c81417b925d.png">
+
+Click on the `Draft a new release` button:
+
+<img width="1407" alt="image" src="https://user-images.githubusercontent.com/12255688/118802883-f932c980-b8a2-11eb-8849-50e85e2371f4.png">
