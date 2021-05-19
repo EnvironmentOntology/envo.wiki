@@ -10,7 +10,12 @@ Step 2) Following the instructions described in the [ODK](https://github.com/INC
 docker pull obolibrary/odkfull
 ```
 
-# Running the ENVO release
+# Create an issue for a new release
+
+Following the ENVO [Branching and merging](https://github.com/EnvironmentOntology/envo/wiki/Adding-classes-to-ENVO#branching-and-merging) workflow create an issue for a new release and accompanying branch in which to run the following. 
+
+
+# Run make prepare release
 
 **TODO** add step if needed to generate release notes @Chris should have a script for this.
 
@@ -28,3 +33,10 @@ From `envo/src/envo` run the following command:
 ```
 //todo
 ```
+
+
+# Create and Verify Pull Request
+
+Push the branch and submit the new Pull Request on the ENVO github page. 
+
+Double check warnings and error messages, make sure to manually fix any merge conflicts, see this [tutorial](https://stackoverflow.com/questions/36475657/is-it-possible-to-resolve-merge-conflicts-in-githubs-web-interface) about the latter. 
