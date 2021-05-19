@@ -57,3 +57,7 @@ Fill out the required fields:
 
 **1) Tag version:** This should be filled out in the format `vYYYY-MM-DD` for example `v2020-06-10`
 
+**2) Target:master** Leave this as is. 
+
+**3) Release title:** If you are feeling inspired come up with a cleaver release title such as `Polar express`, or `Protected planet` otherwise simply use the date, for example `2020-06-10 release`
+
