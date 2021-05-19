@@ -40,3 +40,9 @@ From `envo/src/envo` run the following command:
 Push the branch and submit the new Pull Request on the ENVO github page. 
 
 Double check warnings and error messages, make sure to manually fix any merge conflicts, see this [tutorial](https://stackoverflow.com/questions/36475657/is-it-possible-to-resolve-merge-conflicts-in-githubs-web-interface) about the latter. 
+
+# Create Github Release
+
+Click on the [Releases](https://github.com/EnvironmentOntology/envo/releases) text on the main ENVO github page. 
+
+<img width="340" alt="image" src="https://user-images.githubusercontent.com/12255688/118802647-a9ec9900-b8a2-11eb-8432-6c81417b925d.png">
