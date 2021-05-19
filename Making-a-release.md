@@ -50,3 +50,10 @@ Click on the [Releases](https://github.com/EnvironmentOntology/envo/releases) te
 Click on the `Draft a new release` button:
 
 <img width="1407" alt="image" src="https://user-images.githubusercontent.com/12255688/118802883-f932c980-b8a2-11eb-8849-50e85e2371f4.png">
+
+Fill out the required fields:
+
+<img width="1063" alt="image" src="https://user-images.githubusercontent.com/12255688/118803168-52026200-b8a3-11eb-905f-c2796b2b81ac.png">
+
+**1) Tag version:** This should be filled out in the format `vYYYY-MM-DD` for example `v2020-06-10`
+
