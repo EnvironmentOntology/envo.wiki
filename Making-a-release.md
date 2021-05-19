@@ -1,4 +1,4 @@
-❗  //Docs in progress ❗ 
+:warning: //Docs in progress :warning:
 
 # Setup
 
