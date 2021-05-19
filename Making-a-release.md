@@ -67,6 +67,6 @@ Fill out the required fields:
 :warning: As always, the new terms will be available after a few days as they percolate through the ether :warning: 
 ```
 
-Next, optionally add Release notes. This could involve mentioning new editors, new subests, as well descriptions of the new terms sets and their relevance to any appropriate research projects, funding agencies or other activities, e.g., UNESCO, UNEP etc. 
+Next, optionally add Release notes. This could involve sections for items such as `New editors`, `New subsets`, as well as `Description` the latter providing a brief explanation of the new terms sets and their relevance to any appropriate research projects, funding agencies or other activities, e.g., UNESCO, UNEP etc. 
 
 Finally paste the output of the release artifact generating script (@Chris TODO). 
