@@ -2,9 +2,9 @@
 Authored by [Raïssa Meyer](https://orcid.org/0000-0002-2996-719X), reviewed by [PL Buttigieg](https://orcid.org/0000-0002-4366-3088)
 
 # Table of Contents
-* [What are annotation properties?](#What-are-annotation-properties?)
-* [Which annotation properties do we use in ENVO?](#Which-annotation-properties-do-we-use-in-ENVO?)
-* [How do you add annotation properties to ENVO?](#How-do-you-add-annotation-properties-to-ENVO?)
+* [What are annotation properties?](https://github.com/EnvironmentOntology/envo/wiki/A-guide-to-annotations-on-ENVO-classes-and-relations#what-are-annotation-properties)
+* [Which annotation properties do we use in ENVO?](https://github.com/EnvironmentOntology/envo/wiki/A-guide-to-annotations-on-ENVO-classes-and-relations#which-annotation-properties-do-we-use-in-envo)
+* [How do you add annotation properties to ENVO?](https://github.com/EnvironmentOntology/envo/wiki/A-guide-to-annotations-on-ENVO-classes-and-relations#how-do-you-add-annotation-properties-to-envo)
 
 
 # What are annotation properties?
@@ -58,7 +58,7 @@ This annotation may be used in different ways. Option (1) is used more often and
 1) The AP may be used as an AP on other APs (e.g., on a definition, or comment) to reference material consulted when formulating content for the AP it adorns (e.g., sources for a definition).
    * This source may be given as a URL (preferred; e.g., https://cloudatlas.wmo.int/en/clouds-genera-altocumulus.html to cite the WMO cloud atlas definition), as a literal (e.g., a book ISBN number).
    * In certain cases, this AP can also refer to specific people, e.g., `MA:ma` (deprecated format) for Micheal Ashburner (who created most of ENVO's early classes), or links to [ORCIDs](https://orcid.org) (preferred format). 
-2) The AP may be used on the class itself, in which case it would refer to the entire classe. As an example, we're currently using that for mapping ENVO classes to other terminology resources. Please see the outcomes of [issue #1129](https://github.com/EnvironmentOntology/envo/issues/1129) for more information on existing mapping efforts. The mapped term may be referenced through
+2) The AP may be used on the class itself, in which case it would refer to the entire class. As an example, we're currently using that for mapping ENVO classes to other terminology resources. Please see the outcomes of [issue #1129](https://github.com/EnvironmentOntology/envo/issues/1129) for more information on existing mapping efforts. The mapped term may be referenced through
    * its term ID (e.g., `http://sweetontology.net/matrWater/SnowGrain` for mapping to the Snow Grain class in the Semantic Web for Earth and Environmental Technology (SWEET) Ontology).
    * a CURIE style code (e.g., EcoLexicon:abyssal_hill, FFT:1020 for a specific entry the Feature Type Thesaurus, or a generic pointer to a resource like ADL:FTT for the Alexandra Digital Library's Feature Type Thesaurus). These latter references are typically legacy annotations from ENVO's early days, and are being deprecated in favour of URIs or URLs if they are available.
 
