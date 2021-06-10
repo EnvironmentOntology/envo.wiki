@@ -34,7 +34,7 @@ Each class in ENVO has a label (e.g., "piece of plastic"). Because they are huma
 The class labels within ENVO should be unique (no two classes should have the same label). Because some terms are used loosely, or are ambiguous, you will notice that some labels inside ENVO are verbose. To make sure the more commonly used terms are associated with the class, we make frequent use of annotation properties that feature different kinds of synonymy (see below). For its labels, ENVO follows lowercase naming conventions, with exceptions for proper nouns, e.g., `Antarctic front`. 
 
 #### `definition`
-Each class in ENVO should have a human-readable definition. These definitions follow the genus/differentia format, i.e., `an A is a B which Cs`, where the genus (`B`) refers to the parent term, and the differentia (`which Cs`) is that which makes a term more specific than its parent and different from its siblings. Please consult the wiki page on [Creating good definitions](https://github.com/EnvironmentOntology/envo/wiki/Creating-good-definitions) for detailed guidance on how to write good definitions for ENVO. For additional perspective, please also see this [blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/) by Chris Mungall.
+Each class in ENVO should have a human-readable definition. These definitions follow the genus/differentia format, i.e., `an A is a B which Cs`, where the genus (`B`) refers to the parent term, and the differentia (`which Cs`) is that which makes a term more specific than its parent and different from its siblings. Please consult the wiki page on [Creating good definitions](https://github.com/EnvironmentOntology/envo/wiki/Creating-good-definitions) for detailed guidance on how to write good definitions for ENVO. For additional perspectives, please also see this [blog post](https://douroucouli.wordpress.com/2019/07/08/ontotip-write-simple-concise-clear-operational-textual-definitions/) by Chris Mungall.
 
 You may notice that some classes in ENVO lack a definition, or do not follow the genus/differentia format. We are continuously working on updating those to offer appropriate definitions. Please open an issue or a pull request if you can help spot and fix these (e.g. issue [#1159](https://github.com/EnvironmentOntology/envo/issues/1159)) In some cases, classes imported from other ontologies (e.g., PATO, GO, CHEBI, etc.) may not show the definitions in ENVO due to the minimal import process used. You can find all the APs on imported terms by following their URIs/IRIs.
 
@@ -68,7 +68,7 @@ The use of multiple `database_cross_reference` annotation properties is encourag
 
 This AP is from the IAO: `http://purl.obolibrary.org/obo/IAO_0000116`
 
-The editor note serves as a place for ontology developers to make notes about how to better engineer a class or note the need for future developments. It may note the need for further axiomatisation, the lack of a better parent class, etc. For an example, see the editor note on [cirrus cloud](http://purl.obolibrary.org/obo/ENVO_01001160).
+The editor note serves as a place for ontology developers to make notes about how to better engineer a class or note the need for future developments. It may note the need for further axiomatisation, the lack of a better parent class, etc. For an example, see the editor note on [cirrus cloud](https://www.ebi.ac.uk/ols/ontologies/envo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FENVO_01001160).
 
 #### synonyms
 
@@ -137,13 +137,13 @@ From there on, you may add further APs by
 
 To further edit the AP, you can click on the `(O)` icon on that AP (which will show "Edit" if you hover over it), make your edits as described above, and click `OK` to save it.
 
-To delete an existing AP, you can click on the `(X)` icon on that AP (which will show "Remove entity annotation" if you hover over it) and click `OK` to save it
+To delete an existing AP, you can click on the `(X)` icon on that AP (which will show "Remove entity annotation" if you hover over it) and click `OK` to save it.
 
 
 ## Adding annotation properties on another annotation property
 
 To add an AP on an already existing AP (e.g., for adding the source of a definition, or a comment on a specific AP, rather than the class itself), 
-1. click on the (@) icon on the existing AP (which will show "Annotations" if you hover over it). This will open a pop-up window giving the class label of the class you are adding to, and the dc:creator (if given), as well as an `Annotations (+)` button. 
+1. click on the `(@)` icon on the existing AP (which will show "Annotations" if you hover over it). This will open a pop-up window giving the class label of the class you are adding to, and the dc:creator (if given), as well as an `Annotations (+)` button. 
 2. If you click on the `(+)` icon it will open the same pop-up window as we have seen when adding annotations on the class level. 
 3. Again, you'll have to find the type of AP you would like to add in the left panel of the pop-up window, click on it, select the appropriate type (`Literal` for literal text, `IRI editor` for links and URIs), and enter your annotation. For free-text, select or enter the language if needed (following the ISO 639-1 Language code, e.g., `en` for English, `de` for German, `zh` for Mandarin).
 4. If you are done click `OK` to close the big window. 
