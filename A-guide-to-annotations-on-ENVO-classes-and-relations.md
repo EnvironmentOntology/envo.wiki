@@ -121,11 +121,11 @@ This guide assumes that you have already consulted the wiki page on [Adding clas
 
 ## Adding annotation properties on the class level
 
-Adding class-level APs will be relevant for adding most of the APs introduced above (except for `database_cross_reference`, see section below).
+Adding class-level APs will be relevant for adding most of the APs introduced above (except for e.g., `database_cross_reference`, see section below).
 
 The `rdfs:label` AP is automatically set up when you add a new class (it is the `Name` that you enter as part of that process).
 
-If you have successfully configured Protégé for nano-crediting (see [here](https://github.com/EnvironmentOntology/envo/wiki/Adding-classes-to-ENVO#nano-crediting)), your ORCID (as `dc:creator`) and the time stamp (as `dc:date) will automatically be added when you create a new class.
+If you have successfully configured Protégé for nano-crediting (see [here](https://github.com/EnvironmentOntology/envo/wiki/Adding-classes-to-ENVO#nano-crediting)), your ORCID (as `dc:creator`) and the time stamp (as `dc:date`) will automatically be added when you create a new class.
 
 From there on, you may add further APs by 
 1. clicking the `Annotations (+)` button, which you can find in the top right panel of the Protégé window on the top left side. This will open a pop-up window with all AP options. 
