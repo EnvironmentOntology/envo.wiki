@@ -105,7 +105,7 @@ Please see our wiki page on [Making a new subset](https://github.com/Environment
 #### `rdfs:comment` 
 This AP can be used to add notes about your class which e.g., are not necessarily true of all subclasses, or specify further details about parts of the definition which are not deemed as essential (and should thus not be added in the definition), but are still useful. 
 
-For examples, note the definition and comment on [`cirrus cloud`](http://purl.obolibrary.org/obo/ENVO_01001160) or on [microplastic particle](http://purl.obolibrary.org/obo/ENVO_01000944).
+For examples, note the definition and comment on [`cirrus cloud`](https://www.ebi.ac.uk/ols/ontologies/envo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FENVO_01001160) or on [microplastic particle](https://www.ebi.ac.uk/ols/ontologies/envo/terms?iri=http%3A%2F%2Fpurl.obolibrary.org%2Fobo%2FENVO_01000944).
 
 ## Further optional annotation properties
 
