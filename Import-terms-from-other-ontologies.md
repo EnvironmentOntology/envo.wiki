@@ -59,7 +59,7 @@ docker pull obolibrary/odkfull
 
 ### Start the docker container
 
-How much memory and CPUs you need depends on the size of the ontology you are importing. Usually 2 - 4 GB of RAM is more than enough, but if you are dealing  with large ontologies, you might need more (e.g. 12 GB for CHEBI, 2 GB for PATO).
+How much memory and CPUs you need depends on the size of the ontology you are importing. Usually 2 - 4 GB of RAM is more than enough, but if you are dealing  with large ontologies, you might need more (e.g. 16 GB for CHEBI, 2 GB for PATO).
 ```
 # Run a bash terminal in the container interactively with enough memory to handle your task.
 docker run --cpus 5 --memory="12g" -it obolibrary/odkfull /bin/bash
