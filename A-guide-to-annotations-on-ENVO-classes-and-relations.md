@@ -78,7 +78,7 @@ The synonym APs may be used to
 
 In ENVO, we make use of four types of synonyms: `has_broad_synonym`, `has_exact_synonym`, `has_narrow_synonym`, and `has_related_synonym`. 
 
-These follow the Simple Knowledge Organisation System (SKOS) logic. Please see the [SKOS recommendations](https://www.w3.org/TR/skos-reference/) for more information. However, they use oboInOwl URIs due to carry over of OBO legacy conventions. Discussions on replacing these with SKOS counterparts to increase interoperability are underway.
+These follow the Simple Knowledge Organisation System (SKOS) [logic for synonymy](https://www.w3.org/TR/skos-reference/), but - ***unlike the SKOS properties*** - they have literal values rather than IRIs/URIs to another SKOS:concept or OWL class. Thus, they use oboInOwl URIs 
 
 ##### `has_broad_synonym`
 This AP is used when a synonym refers to more than just the term of interest, e.g., the class `acid rainfall` has `acid rain` as a broad synonym because `acid rain` might refer to either the process of acid rainfall or the rain itself. 
