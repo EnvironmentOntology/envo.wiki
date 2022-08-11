@@ -176,6 +176,7 @@ In order to micro-credit collaborators and terms editors, ENVO includes links to
 https://orcid.org/0000-0003-4808-4736|http://orcid.org/0000-0002-4366-3088|http://orcid.org/0000-0002-3410-4655|https://orcid.org/0000-0003-0632-7576|https://orcid.org/0000-0002-0337-8610|https://orcid.org/0000-0002-2282-7215
 ```
 
+Make sure to use the full IRI for the ORCIDs e.g., `https://orcid.org/0000-0003-4808-4736` not just the digits at the end.
 
 ### Columns with multiple entries
 
