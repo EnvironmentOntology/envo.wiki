@@ -16,7 +16,7 @@ env_medium | environmental medium | In this field, report which environmental ma
 
 * `env_broad_scale` should really focus on the big, contextualising environment. Was the sample from a desert or the tundra? This term should describe an environmental system or an ecosystem, not a process, material, or single object (e.g. a tree) or a group of objects (e.g. a stand of trees).
 * `env_local_scale` should include those environmental entities that surround your sample material and are likely to causally influence it. The terms used here should be countable things (e.g. a rock, a snow crystal, a cave, a hydrothermal vent.)
-* `env_material` should always refer to the materials that compose your sample or which your entity of interest are surrounded by. These should always be mass/volume nouns (e.g. a mass/volume of "soil", "water", or "tissue") and **not** terms that refer to countable entities (e.g. a "cuticle", "microbial mat", "tree").
+* `env_medium` should always refer to the materials that compose your sample or which your entity of interest are surrounded by. These should always be mass/volume nouns (e.g. a mass/volume of "soil", "water", or "tissue") and **not** terms that refer to countable entities (e.g. a "cuticle", "microbial mat", "tree").
 
 If you need to use a class from another ontology (e.g. a type of tissue material from an anatomy ontology), see "Notes on the use of other ontologies in MIxS environment fields", below.
 
