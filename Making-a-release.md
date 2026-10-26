@@ -15,17 +15,20 @@ docker pull obolibrary/odkfull
 Following the ENVO [Branching and merging](https://github.com/EnvironmentOntology/envo/wiki/Adding-classes-to-ENVO#branching-and-merging) workflow create an issue for a new release and accompanying branch in which to run the following. 
 
 
-# Run make prepare release
+# Run make release
 
 **TODO** add step if needed to generate release notes @Chris should have a script for this.
 
 ## On linux/unix:
 
-From `envo/src/envo` run the following command:
+From `envo/src/envo` run the following two commands. The first runs the `all` target, which builds the imports, the main files, the subsets, the SPARQL checks, the reports and the assets. The second runs `all` again and then copies `envo.owl`, `envo.obo`, `envo.json`, `envo-base.owl`, `catalog-v001.xml` and the `subsets`, `mappings` and `imports` directories to the repository root.
 
 ```
-./run.sh make prepare_release
+./run.sh make
+./run.sh make release
 ```
+
+The `release` target depends on `all`, so running `./run.sh make release` on its own builds everything too. There is no `prepare_release` target in `src/envo/Makefile`.
 
 
 ## On windows:
